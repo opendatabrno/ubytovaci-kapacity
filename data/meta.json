@@ -1,10 +1,10 @@
 {
   "datum": "2026-12-14",
-  "zarizeni": 263,
+  "zarizeni": 264,
   "presna_kapacita_zarizeni": 59,
   "presna_kapacita_luzka": 15680,
   "pasmo_csu_zarizeni": 122,
-  "bez_kapacity": 82,
+  "bez_kapacity": 83,
   "luzka_odhad": 25148,
   "telefon": 93,
   "email": 33,
@@ -26,10 +26,10 @@
     },
     {
       "nazev": "ubytovna (dlouhodobé ubytování)",
-      "zarizeni": 43,
+      "zarizeni": 44,
       "luzka_presne": 2373,
       "luzka_odhad": 2702,
-      "bez_kapacity": 7
+      "bez_kapacity": 8
     },
     {
       "nazev": "hotel ***",
@@ -131,19 +131,19 @@
     },
     {
       "nazev": "CELKEM",
-      "zarizeni": 263,
+      "zarizeni": 264,
       "luzka_presne": 15680,
       "luzka_odhad": 25148,
-      "bez_kapacity": 82
+      "bez_kapacity": 83
     }
   ],
   "podle_mc": [
     {
       "nazev": "Brno-Královo Pole",
-      "zarizeni": 32,
+      "zarizeni": 33,
       "luzka_presne": 8525,
       "luzka_odhad": 9460,
-      "bez_kapacity": 6
+      "bez_kapacity": 7
     },
     {
       "nazev": "Brno-střed",
@@ -322,10 +322,10 @@
     },
     {
       "nazev": "CELKEM",
-      "zarizeni": 263,
+      "zarizeni": 264,
       "luzka_presne": 15680,
       "luzka_odhad": 25148,
-      "bez_kapacity": 82
+      "bez_kapacity": 83
     }
   ],
   "zdroje": {

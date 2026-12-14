@@ -53,212 +53,213 @@
 52;Penzion Luna;penzion;Štefánikova 81/12, 60200 Brno;Brno-Královo Pole;;;20 a méně;10 a méně;12.0;+420 541 235 781;luna@penzion-luna.cz;https://www.penzion-luna.cz/;ČSÚ HUZ, OSM;;;49.20873;16.604155
 53;Penzion Patron;penzion;Kociánka 73/25c, 61200 Brno;Brno-Královo Pole;;;21 až 50;11 až 25;35.0;;;;ČSÚ HUZ;;;49.241786;16.609097
 54;Penzion Starý pivovar (VUT);vysokoškolská kolej;Božetěchova 22/1, 61200 Brno;Brno-Královo Pole;35.0;web kam.vutbr.cz (stav 2015);;;35.0;;;;web kam.vutbr.cz (stav 2015);;;49.226112;16.595955
-55;Purkyňovy koleje (VUT);vysokoškolská kolej;Purkyňova 2640/93, 61200 Brno;Brno-Královo Pole;2275.0;web kam.vutbr.cz (stav 2015);;;2275.0;;;http://www.kam.vutbr.cz/?p=arpu;web kam.vutbr.cz (stav 2015), Analýza ETHOS 2025, OSM;Ubytovny Brno | Vysokoškolské koleje Purkyňovy;;49.22401;16.581475
+55;Purkyňovy koleje (VUT);vysokoškolská kolej;Purkyňova 2640/93, 61200 Brno;Brno-Královo Pole;2275.0;web kam.vutbr.cz (stav 2015);;;2275.0;;;;web kam.vutbr.cz (stav 2015);;;49.22401;16.581475
 56;Tauferovy Koleje;vysokoškolská kolej;Jana Babáka 1861/3, 61600 Brno;Brno-Královo Pole;781.0;web skm.mendelu.cz;201 a více;101 a více;781.0;;;https://skm.mendelu.cz/ubytovani/ubytovaci-zarizeni/27988-tauferovy-koleje;ČSÚ HUZ, web skm.mendelu.cz, OSM;Kolej Josefa Taufera (MENDELU) | Kolej Josefa Taufera, Mendelova univerzita;;49.21485;16.589522
 57;Ubytovna Poděbradova;ubytovna (dlouhodobé ubytování);Poděbradova 279/102, 61200 Brno;Brno-Královo Pole;102.0;Analýza ETHOS 2025;;;102.0;602 711 999;;www.ubytovani-prostudenty.cz;Analýza ETHOS 2025, OSM, katalog zivefirmy.cz;UBYTOVÁNÍ PRO STUDENTY;;49.21629;16.600741
-58;Venia;penzion;Riegrova 1077/27, 61200 Brno;Brno-Královo Pole;;;;;;;;http://www.pensionvenia.cz/;OSM;;hvězdy: 3;49.22674;16.589693
-59;mija;penzion;Poděbradova 165/25 , 61200 Brno;Brno-Královo Pole;;;;;;;;;OSM;;;49.221135;16.598625
-60;mija;penzion;Boženy Němcové 1360/31, 61200 Brno;Brno-Královo Pole;;;;;;737 405 844;;;OSM;;;49.228673;16.588849
-61;Hotel Belcredi;hotel ***;Pohankova 34/8, 62800 Brno;Brno-Líšeň;;;21 až 50;11 až 25;35.0;;;http://www.hotelbelcredi.cz/;ČSÚ HUZ, OSM;;;49.205398;16.697215
-62;Kadlcův Mlýn;penzion;Mariánské údolí 2169/3, 62800 Brno;Brno-Líšeň;;;21 až 50;11 až 25;35.0;;;;ČSÚ HUZ;;;49.209927;16.711259
-63;Pension U Libušky;penzion;náměstí Karla IV. 25/29, 62800 Brno;Brno-Líšeň;;;21 až 50;11 až 25;35.0;;;;ČSÚ HUZ, OSM;;;49.205259;16.69435
-64;Ubytovna Hochmanova;ubytovna (dlouhodobé ubytování);Hochmanova 2470/8, 62800 Brno;Brno-Líšeň;20.0;Analýza ETHOS 2025;;;20.0;;;;Analýza ETHOS 2025;;;49.212119;16.683118
-65;Ubytovna Hvězda;ubytovna (dlouhodobé ubytování);Zaoralova 2833/1a, 62800 Brno;Brno-Líšeň;;;;;;;;;Analýza ETHOS 2025;;;49.199565;16.678777
-66;Ubytovna Jedovnická;ubytovna (dlouhodobé ubytování);Jedovnická 2348/10, 62800 Brno;Brno-Líšeň;;;;;;;;;Analýza ETHOS 2025;;;49.199907;16.66705
-67;Ubytovna ROBKA;ubytovna (dlouhodobé ubytování);Hochmanova 2448/23, 62800 Brno;Brno-Líšeň;23.0;Analýza ETHOS 2025;;;23.0;;;;Analýza ETHOS 2025;;;49.211084;16.684712
-68;Ubytovna Šilarova;ubytovna (dlouhodobé ubytování);Šilarova 1351/2, 62800 Brno;Brno-Líšeň;15.0;Analýza ETHOS 2025;;;15.0;;;;Analýza ETHOS 2025;;;49.20253;16.687759
-69;Varadero;penzion;Molákova 2510, 62800 Brno;Brno-Líšeň;;;;;;;;;OSM;;;49.213182;16.686465
-70;ZKL Reality Ubytovací Zařízení;ubytovna (dlouhodobé ubytování);Jedovnická 2346/8, 62800 Brno;Brno-Líšeň;300.0;Analýza ETHOS 2025;21 až 50;11 až 25;300.0;544 135 124;;www.uzb.cz;ČSÚ HUZ, Analýza ETHOS 2025, OSM, katalog zivefirmy.cz;Ubytovna ZKL Reality | ZKL, a.s.;;49.199211;16.66718
-71;ATD invest;hotel;Obřanská 1010/65, 61400 Brno;Brno-Maloměřice a Obřany;;;;;;;;;OSM;;;49.224249;16.644591
-72;Hotel Panská Lícha;hotel ***;Panská lícha 632/6, 61400 Brno;Brno-Maloměřice a Obřany;;;51 až 100;26 až 50;75.0;;;;ČSÚ HUZ, OSM;;hvězdy: 3;49.246542;16.635584
-73;Hotel Zannam;hotel ***;Selská 35/74, 61400 Brno;Brno-Maloměřice a Obřany;;;51 až 100;26 až 50;75.0;+420 601 372 556;;https://www.zannam.cz/;ČSÚ HUZ, OSM;;hvězdy: 3;49.219077;16.643493
-74;Michal Hack;hostel;Borky 552/23, 61400 Brno;Brno-Maloměřice a Obřany;;;;;;;;;OSM;;;49.218012;16.645163
-75;Penzion Hády;penzion;Jarní 27/54, 61400 Brno;Brno-Maloměřice a Obřany;;;21 až 50;10 a méně;35.0;;;;ČSÚ HUZ;;;49.220591;16.653275
-76;Penzion MÁMA;penzion;Mateří 813/16, 61400 Brno;Brno-Maloměřice a Obřany;;;;;;731 112 616;;www.penzionmama.cz;OSM, katalog zivefirmy.cz;;;49.213797;16.645124
-77;Ubytovna AB;ubytovna (dlouhodobé ubytování);Borky 1011/35, 61400 Brno;Brno-Maloměřice a Obřany;14.0;Analýza ETHOS 2025;;;14.0;545 230 931;;www.ubytovani-brno.cz;Analýza ETHOS 2025, OSM, katalog zivefirmy.cz;AB-Brněnská Ubytovací;;49.217782;16.64696
-78;Ubytovna Maloměřice;ubytovna (dlouhodobé ubytování);Podzimní 966/4, 61400 Brno;Brno-Maloměřice a Obřany;50.0;Analýza ETHOS 2025;20 a méně;10 a méně;50.0;;;;ČSÚ HUZ, Analýza ETHOS 2025, OSM;Ubytovna – dříve název BOBY | Ubytovna;;49.221898;16.653732
-79;Ubytovny Brno - TRANSPEX;hostel;Rázusova 617/14, 61400 Brno;Brno-Maloměřice a Obřany;;;;;;777 799 900;;www.brno-ubytovny.cz;OSM, katalog zivefirmy.cz;;;49.217075;16.645042
-80;Victoria;hotel;Cacovice 970/4, 61400 Brno;Brno-Maloměřice a Obřany;;;;;;;;;OSM;;;49.222414;16.63882
-81;Hotel Vista;hotel ****;Hudcova 250/72, 62100 Brno;Brno-Medlánky;;;201 a více;101 a více;250.0;+420 734 523 956;;https://www.vista-hotel.cz/;ČSÚ HUZ, OSM;;;49.23614;16.582312
-82;Pivovarská Restaurace Moravia;penzion;Kytnerova 6/1, 62100 Brno;Brno-Medlánky;;;20 a méně;10 a méně;12.0;;;;ČSÚ HUZ;;;49.241999;16.574135
-83;Prometheus;hotel;Hudcova 367/78, 61200 Brno;Brno-Medlánky;;;;;;;;https://hotel-prometheus.cz/;OSM;;;49.233873;16.583547
-84;Levandule;penzion;Rybnická 541/29, 63400 Brno;Brno-Nový Lískovec;;;;;;+420 774 437 434;;https://www.penzionlevandule.com/;OSM;;;49.183348;16.563699
-85;Ubytovny Brno;ubytovna (dlouhodobé ubytování);Rybnická 88/17, 63400 Brno;Brno-Nový Lískovec;;;;;;;;;Analýza ETHOS 2025;;;49.184129;16.564417
-86;ACCOM - ubytování Brno;ubytovna;Olomoucká 633/182, 62700 Brno;Brno-Slatina;;;;;;604 507 030;;www.svomi-ubytovani.cz;OSM, katalog zivefirmy.cz;ACCOM UBYTOVÁNÍ Olomoucká;;49.183003;16.665783
-87;Elendris - Ubytování u kostela;hotel;Krejčího 550/2, 62700 Brno;Brno-Slatina;;;;;;;;;OSM;;pokojů (OSM): 5;49.177659;16.691809
-88;Hotel Sluneční Dvůr;hotel ***;Přemyslovo náměstí 1325/26, 62700 Brno;Brno-Slatina;;;21 až 50;11 až 25;35.0;;;;ČSÚ HUZ, OSM;;;49.178018;16.684152
-89;Motel Lazza;motel;Tuřanka 574/34, 62700 Brno;Brno-Slatina;;;201 a více;51 až 100;250.0;545 216 483;;lazza.cz;ČSÚ HUZ, katalog zivefirmy.cz;LAZZA, a.s.;;49.175244;16.684865
-90;Penzion Stefanie;penzion;Tuřanka 399/46, 62700 Brno;Brno-Slatina;;;20 a méně;10 a méně;12.0;;;;ČSÚ HUZ;;;49.174471;16.684226
-91;Ubytovna Adra;ubytovna (dlouhodobé ubytování);Hviezdoslavova 1317/53b, 62700 Brno;Brno-Slatina;35.0;Analýza ETHOS 2025;;;35.0;739 809 099;;www.levneubytovnybrno.cz;Analýza ETHOS 2025, katalog zivefirmy.cz;Ubytovna Hviezdoslavova (Roman Ruský);;49.183234;16.686089
-92;Restaurace Cola Transport;penzion;Písníky 409/18, 62000 Brno;Brno-Tuřany;;;21 až 50;11 až 25;35.0;+420545229300;;http://www.colatransport.cz/ubytovani-brno;ČSÚ HUZ, OSM;Penzion Colatransport;;49.142482;16.656271
-93;Ubytovna;ubytovna;Saidova 19/9, 62000 Brno;Brno-Tuřany;;;;;;;;;OSM;;;49.150877;16.652815
-94;Ubytovna Alfa;ubytovna (dlouhodobé ubytování);Saidova 272/5, 62000 Brno;Brno-Tuřany;51.0;Analýza ETHOS 2025;;;51.0;604 925 780;;www.levneubytovny-brno.cz;Analýza ETHOS 2025, katalog zivefirmy.cz;;;49.151154;16.65419
-95;Ubytovna U Rudy;ubytovna (dlouhodobé ubytování);Ivanovické náměstí 4/27, 62000 Brno;Brno-Tuřany;;;;;;;;;Analýza ETHOS 2025;;;49.15356;16.653598
-96;Ubytovny Brno;ubytovna (dlouhodobé ubytování);Jahodová 55/28, 62000 Brno;Brno-Tuřany;;;;;;;;;Analýza ETHOS 2025;;;49.153264;16.655908
-97;Ariana agentura s.r.o.;ubytovna;Valtická 4118/13, 62800 Brno;Brno-Vinohrady;;;;;;603 824 624;;ariana.cz;katalog zivefirmy.cz;;;49.204561;16.658401
-98;Hotel Velká Klajdovka;hotel ***;Jedovnická 3912/7, 62800 Brno;Brno-Vinohrady;;;51 až 100;26 až 50;75.0;+420 544 424 911;ubytovani@klajdovka.cz;https://www.klajdovka.cz/;ČSÚ HUZ, OSM;;;49.216971;16.680743
-99;Bed & Breakfast Penzion Brno;penzion;Hněvkovského 187/13, 61700 Brno;Brno-jih;;;20 a méně;10 a méně;12.0;;;http://www.penzion.orig.cz/;ČSÚ HUZ, OSM;;;49.173956;16.623298
-100;CITY Hotel Brno;hotel;Vídeňská 183/124, 61900 Brno;Brno-jih;;;;;;;;;OSM;;;49.138273;16.602569
-101;City Apart Hotel Brno;hotel;Komárovské nábřeží 405/2, 61700 Brno;Brno-jih;;;;;;+420 5 45427 - 611;book.brno@city-aparthotel.com;http://www.city-aparthotel.com/;OSM;;hvězdy: 3;49.179054;16.619464
-102;Domeq II;hotel;Dornych 487/47c, 61700 Brno;Brno-jih;;;;;;;;;OSM;Domeq III;;49.185335;16.622808
-103;Expres Atack;ubytovna (dlouhodobé ubytování);Černovické nábřeží 423/7, 61800 Brno;Brno-jih;59.0;Analýza ETHOS 2025;51 až 100;26 až 50;59.0;548 210 264;;;ČSÚ HUZ, Analýza ETHOS 2025, katalog zivefirmy.cz;Ubytovna a penzion EXPRES ATACK;;49.182401;16.6286
-104;Guesthouse Nikol;penzion;Pěšina 363/6, 61900 Brno;Brno-jih;;;;;;;;http://www.ubytovaninikol.cz;OSM;;;49.171906;16.616028
-105;H+M Pension;penzion;Staré náměstí 37/37, 61900 Brno;Brno-jih;;;20 a méně;10 a méně;12.0;;;;ČSÚ HUZ, OSM;H+M Penzion Beno;;49.143939;16.622029
-106;Hotel Bílá Růže;ubytovna (dlouhodobé ubytování);Svatopetrská 672/26, 61700 Brno;Brno-jih;30.0;Analýza ETHOS 2025;20 a méně;10 a méně;30.0;;;;ČSÚ HUZ, Analýza ETHOS 2025, OSM;;;49.179536;16.621231
-107;INTERDOOS;ubytovna;Vídeňská 286/116a, 61900 Brno;Brno-jih;;;;;;777 797 725;;www.interdoos.cz;katalog zivefirmy.cz;;;49.143267;16.598747
-108;Koleje Komárov Sladkého (MU);vysokoškolská kolej;Sladkého 537/13, 61700 Brno;Brno-jih;432.0;web skm.muni.cz;;;432.0;549 492 725;koleje.komarov@skm.muni.cz;;web skm.muni.cz;;;49.173728;16.628699
-109;Koleje MUNI - Lomená;kolej / domov mládeže / internát;Lomená 633/48, 61700 Brno;Brno-jih;;;;;;;;;OSM;;;49.173565;16.625775
-110;Pension Malaník;penzion;Komárovská 351/11, 61700 Brno;Brno-jih;;;;;;;;;OSM;;;49.18106;16.619642
-111;Penzion U Leopolda;penzion;Jeneweinova 134/49, 61700 Brno;Brno-jih;;;21 až 50;11 až 25;35.0;;;;ČSÚ HUZ, OSM;;;49.17657;16.618385
-112;Ubytovna ACCOM;ubytovna (dlouhodobé ubytování);K terminálu 718/9a, 61900 Brno;Brno-jih;80.0;Analýza ETHOS 2025;;;80.0;604 507 030;;www.svomi-ubytovani.cz;Analýza ETHOS 2025, katalog zivefirmy.cz;ACCOM UBYTOVÁNÍ K Terminálu;;49.161342;16.610843
-113;Ubytovna ACCOM;ubytovna (dlouhodobé ubytování);Vídeňská 264/120b, 61900 Brno;Brno-jih;90.0;Analýza ETHOS 2025;;;90.0;604 507 030;;www.svomi-ubytovani.cz;Analýza ETHOS 2025, katalog zivefirmy.cz;ACCOM UBYTOVÁNÍ Vídeňská II.;;49.140447;16.601851
-114;Ubytovna ACCOM;ubytovna (dlouhodobé ubytování);Vídeňská 38/116, 61900 Brno;Brno-jih;138.0;Analýza ETHOS 2025;;;138.0;604 507 030;;www.svomi-ubytovani.cz;Analýza ETHOS 2025, katalog zivefirmy.cz;ACCOM UBYTOVÁNÍ Vídeňská;;49.142806;16.599504
-115;Ubytovna DAKARE;ubytovna (dlouhodobé ubytování);Vídeňská 152/117c, 61900 Brno;Brno-jih;68.0;Analýza ETHOS 2025;;;68.0;;;;Analýza ETHOS 2025;;;49.155094;16.605829
-116;Ubytovna Lotto;ubytovna (dlouhodobé ubytování);Moravanská 273/89, 61900 Brno;Brno-jih;33.0;Analýza ETHOS 2025;;;33.0;;;;Analýza ETHOS 2025;;;49.143955;16.598814
-117;Ubytovna OLMAN;ubytovna (dlouhodobé ubytování);Masná 180/7, 60200 Brno;Brno-jih;30.0;Analýza ETHOS 2025;;;30.0;;;;Analýza ETHOS 2025;;;49.187112;16.626427
-118;Ubytovna Výpravní;ubytovna (dlouhodobé ubytování);Výpravní 727/1a, 61900 Brno;Brno-jih;60.0;Analýza ETHOS 2025;;;60.0;;;;Analýza ETHOS 2025;;;49.168054;16.606319
-119;VV Penzion;penzion;Sokolova 264/37, 61900 Brno;Brno-jih;;;20 a méně;10 a méně;12.0;;;;ČSÚ HUZ;;;49.164828;16.611605
-120;Vysokoškolské Koleje Komárov;vysokoškolská kolej;bratří Žůrků 591/5, 61700 Brno;Brno-jih;498.0;web skm.muni.cz;21 až 50;11 až 25;498.0;549 492 715;koleje.komarov@skm.muni.cz;;ČSÚ HUZ, web skm.muni.cz, OSM;Koleje Komárov Bří Žůrků (MU) | Vysokoškolské koleje Komárov Bratří Žůrků, Masarykova univerzita | Vysokoškolské koleje Komárov Sladkého, Masarykova univerzita;;49.173741;16.62956
-121;Albrecht Tkalcovská;penzion;Tkalcovská 874/3a, 60200 Brno;Brno-sever;;;;;;;;;OSM;;;49.200034;16.626771
-122;Amfora;hotel;Dukelská třída 1556/8, 61400 Brno;Brno-sever;;;;;;;;;OSM;;;49.213642;16.634984
-123;Apartia;apartmány;Cejl 533/79, 60200 Brno;Brno-sever;;;;;;;;;OSM;;;49.199781;16.623837
-124;Apartmány Brno;penzion;Francouzská 381/47, 60200 Brno;Brno-sever;;;20 a méně;11 až 25;12.0;;;;ČSÚ HUZ;;;49.202002;16.619515
-125;Hotel Arte;hotel;Drobného 289/6, 60200 Brno;Brno-sever;;;21 až 50;11 až 25;35.0;+420 530 321 281;;https://hotelarte.cz/;ČSÚ HUZ, OSM;;hvězdy: 4;49.204584;16.613689
-126;Hotel Orion;hotel ***;Majdalenky 885/10, 63800 Brno;Brno-sever;;;21 až 50;11 až 25;35.0;+420 607 891 872;;;ČSÚ HUZ, OSM;Hotel JeštěBrno;;49.235148;16.624337
-127;Kolej J. A. Komenského;vysokoškolská kolej;Kohoutova 1550/11, 61300 Brno;Brno-sever;1600.0;web skm.mendelu.cz;51 až 100;26 až 50;1600.0;545 128 340;skm.koleje.jak@mendelu.cz;https://skm.mendelu.cz/ubytovani/ubytovaci-zarizeni/27982-koleje-jak;ČSÚ HUZ, web skm.mendelu.cz, OSM;Koleje J. A. Komenského (MENDELU) | Vysokoškolské koleje Jana Amose Komenského;;49.21621;16.629824
-128;Lipka - Pracoviště Jezírko;turistická ubytovna;Soběšice 97, 64400 Brno;Brno-sever;;;21 až 50;10 a méně;35.0;;;;ČSÚ HUZ;;;49.251204;16.624354
-129;Old Town Hotel;hotel;Francouzská 425/97, 60200 Brno;Brno-sever;;;;;;;;;OSM;;;49.202447;16.6236
-130;Pension Point;penzion;Vranovská 489/58, 61400 Brno;Brno-sever;;;20 a méně;11 až 25;12.0;;;;ČSÚ HUZ, OSM;;;49.208467;16.627924
-131;Penzion Bird's Nest;penzion;Tišnovská 1469/94, 61300 Brno;Brno-sever;;;20 a méně;10 a méně;12.0;;;;ČSÚ HUZ, OSM;;;49.210502;16.625832
-132;Penzion Derivia;penzion;Vranovská 516/68, 61300 Brno;Brno-sever;;;20 a méně;10 a méně;12.0;;;;ČSÚ HUZ, OSM;;;49.208827;16.628125
-133;Penzion U Kašny;penzion;Francouzská 353/15, 60200 Brno;Brno-sever;;;;;;;;;OSM;;;49.201431;16.616854
-134;R.C.P.R. - reality, s. r.o.;hostel;Cejl 469/71, 60200 Brno;Brno-sever;;;;;;;;;OSM;;;49.199012;16.622696
-135;Ruta 80;hostel;Jugoslávská 274/6, 61300 Brno;Brno-sever;;;;;;+420 775 396 382;;;OSM;;;49.204274;16.624658
-136;Twill Apartments;ubytovna (dlouhodobé ubytování);Francouzská 405/70, 60200 Brno;Brno-sever;39.0;Analýza ETHOS 2025;201 a více;51 až 100;250.0;;;;ČSÚ HUZ, Analýza ETHOS 2025, OSM;Ubytování Pyramida;rozpor: Analýza ETHOS 2025 uvádí 39 lůžek, ČSÚ pásmo 201 a více (pro součet použito pásmo ČSÚ);49.201863;16.623176
-137;Ubytování v Brně - Schodová;penzion;Schodová 1288/9, 60200 Brno;Brno-sever;;;;;;+420 777 014 292;info@ubytovanivbrne.eu;https://www.ubytovanivbrne.eu/;OSM;;pokojů (OSM): 5;49.207786;16.612721
-138;A-Austerlitz Hotel ***;hotel ***;Táborského nábřeží 790/3, 63900 Brno;Brno-střed;;;51 až 100;26 až 50;75.0;;;;ČSÚ HUZ, OSM;;;49.18605;16.594392
-139;ACCOM UBYTOVÁNÍ Křenová-Podnásepní;ubytovna;Podnásepní 450/1a, 60200 Brno;Brno-střed;;;;;;604 507 030;;www.svomi-ubytovani.cz;katalog zivefirmy.cz;;;49.194209;16.625002
-140;ADC Design Apartmány;apartmány;Běhounská 4/20, 60200 Brno;Brno-střed;;;21 až 50;11 až 25;35.0;;;;ČSÚ HUZ, OSM;ADC Apartments;;49.197122;16.609217
-141;AMI penzion;penzion;Hroznová 100/67, 60300 Brno;Brno-střed;;;;;;;;;OSM;;;49.197449;16.568693
-142;Antik apartments;hostel;Jana Uhra 170/12, 60200 Brno;Brno-střed;;;;;;;;;OSM;;;49.202425;16.595557
-143;Anybody Hotel;hotel garni;Zelný trh 293/10, 60200 Brno;Brno-střed;;;20 a méně;10 a méně;12.0;;;https://www.anybody.cz/vitejte;ČSÚ HUZ, OSM;;;49.192104;16.607751
-144;Apartmán Voyages;hotel;Jakubské náměstí 128/6, 60200 Brno;Brno-střed;;;;;;+420 722 275 337;;https://www.vcentrubrna.cz/;OSM;;;49.197024;16.608623
-145;Apartmánový Dům Centrum;apartmány;Běhounská 115/4, 60200 Brno;Brno-střed;;;21 až 50;11 až 25;35.0;;;;ČSÚ HUZ, OSM;;;49.195939;16.609077
-146;Apartmánový Dům U Tomana;apartmány;náměstí Svobody 93/22, 60200 Brno;Brno-střed;;;21 až 50;11 až 25;35.0;+ 420 602 615 815;rezervace@utomana.cz;https://www.utomana.cz/index.php/cz/u-tomana;ČSÚ HUZ, OSM;U Tomana;pokojů (OSM): 5;49.195228;16.607127
-147;Apartmány Arte;apartmány;náměstí Svobody 74/10, 60200 Brno;Brno-střed;;;20 a méně;10 a méně;12.0;;;;ČSÚ HUZ;;;49.194691;16.60892
-148;Apartmány Kopečná;apartmány;Kopečná 938/3, 60200 Brno;Brno-střed;;;20 a méně;10 a méně;12.0;+420 722 275 337;;https://www.vcentrubrna.cz/;ČSÚ HUZ, OSM;;;49.189895;16.605859
-149;Augustin;kolej / domov mládeže / internát;Jaselská 1033/16b, 60200 Brno;Brno-střed;;;;;;;;;OSM;;;49.199228;16.600391
-150;BERMONI UBYTOVÁNÍ BRNO;ubytovna;Hybešova 307/59, 60200 Brno;Brno-střed;;;;;;608 055 354;;;katalog zivefirmy.cz;;;49.189058;16.59938
-151;Best Place And Comfort Apartments;apartmány;náměstí Svobody 74/10, 60200 Brno;Brno-střed;;;20 a méně;10 a méně;12.0;;;;ČSÚ HUZ;;;49.194691;16.60892
-152;Best Western Premier Hotel;hotel ****;Husova 200/16, 60200 Brno;Brno-střed;;;201 a více;101 a více;250.0;+420 542 122 111;reservation@hotelinternational.cz;https://www.hotelinternational.cz/;ČSÚ HUZ, OSM;International;hvězdy: 4;49.195012;16.605497
-153;Botanica;hotel;Hlinky 216/28a, 60300 Brno;Brno-střed;;;;;;+420 530 334 330;info@goodnite.cz;https://hotelbotanica.cz/;OSM;;;49.190378;16.59009
-154;Botanická Domov mládeže;kolej / domov mládeže / internát;Botanická 783/16, 60200 Brno;Brno-střed;;;;;;;;;OSM;;;49.204201;16.602973
-155;C7 Studio Industrial;apartmány;Cejl 858/7, 60200 Brno;Brno-střed;;;20 a méně;10 a méně;12.0;;;;ČSÚ HUZ;;;49.197481;16.616272
-156;Clarion Congress Hotel Brno;hotel ****;Dornych 552/3, 60200 Brno;Brno-střed;;;201 a více;101 a více;250.0;+420 543 122 018;;https://www.clarioncongresshotelbrno.com/;ČSÚ HUZ, OSM;;pokojů (OSM): 201;49.190616;16.615188
-157;Courtyard By Mariott Brno;hotel ***;Holandská 1022/12, 63900 Brno;Brno-střed;;;201 a více;101 a více;250.0;+420 515 519 519;;https://www.marriott.com/hotels/travel/brqcy-courtyard-brno/;ČSÚ HUZ, OSM;Hotel Courtyard by Marriott Brno;;49.182274;16.605952
-158;Cyro;hotel;Anenská 9/9, 60200 Brno;Brno-střed;;;;;;;;;OSM;;hvězdy: 3;49.190896;16.602971
-159;Církevní domov mládeže;kolej / domov mládeže / internát;Grohova 107/12, 60200 Brno;Brno-střed;;;;;;;;;OSM;;;49.201098;16.597939
-160;Design Apartments Lužánky;apartmány;Drobného 1836/5, 60200 Brno;Brno-střed;;;21 až 50;11 až 25;35.0;+420 602 710 850;info@design-luzanky.cz;https://design-luzanky.cz;ČSÚ HUZ, OSM;;;49.204578;16.613219
-161;Dům U Pikové 10;penzion;Jakubská 124/7, 60200 Brno;Brno-střed;;;20 a méně;10 a méně;12.0;;;;ČSÚ HUZ, OSM;Dům U pikové desítky;;49.196586;16.607043
-162;EEL accommodation Brno;hotel;Vodní 970/1, 60200 Brno;Brno-střed;;;;;;"+420 775636635; +420 722 275 337";;"http://www.accommodationbrno.cz/; https://www.vcentrubrna.cz/";OSM;Apartmán na Vodní;;49.189612;16.605811
-163;EFI Hotel;hotel ***;Bratislavská 234/52, 60200 Brno;Brno-střed;;;201 a více;51 až 100;250.0;+420 515 555 500;;https://www.efihotel.cz/;ČSÚ HUZ, OSM;;;49.199657;16.620428
-164;EFI SPA;hotel;náměstí 28. října 1903/23, 60200 Brno;Brno-střed;;;;;;;;https://www.efihotel.cz/efispahotel;OSM;;;49.201885;16.613974
-165;Euro Apartments;apartmány;Křenová 274/75, 60200 Brno;Brno-střed;;;;;;;;;OSM;;;49.19138;16.62568
-166;Fairhotel;hotel ****;Rybářská 202/19, 60300 Brno;Brno-střed;;;21 až 50;26 až 50;35.0;+420 530 513 560;;https://www.fairhotel.cz/;ČSÚ HUZ, OSM;;;49.185853;16.587145
-167;Grand Palace Brno;hotel *****;Šilingrovo náměstí 265/2, 60200 Brno;Brno-střed;;;201 a více;101 a více;250.0;;;https://www.grandpalace.cz/;ČSÚ HUZ, OSM;;hvězdy: 5;49.192236;16.605569
-168;Grandhotel Brno;hotel ****;Benešova 605/18, 60200 Brno;Brno-střed;;;201 a více;101 a více;250.0;+420 542 518 111;reservation@grandhotelbrno.cz;https://grandhotelbrno.cz/;ČSÚ HUZ, OSM;;hvězdy: 4;49.192681;16.613054
-169;Hostel Eleven;turistická ubytovna;Dominikánská 347/11, 60200 Brno;Brno-střed;;;21 až 50;10 a méně;35.0;+420734622338;info@hosteleleven.com;https://www.hosteleleven.com/;ČSÚ HUZ, OSM;;;49.193126;16.606315
-170;Hostel Franz Kafka Špitál;penzion;Koliště 71/43, 60200 Brno;Brno-střed;;;51 až 100;11 až 25;75.0;+420 602 580 796;husova10z@gmail.com;https://franzkafkaspital.cz/;ČSÚ HUZ, OSM;;;49.197621;16.614789
-171;Hostel Mitte;hostel;Panská 362/11, 60200 Brno;Brno-střed;;;20 a méně;10 a méně;12.0;;;https://www.hostelmitte.com/;ČSÚ HUZ, OSM;;;49.193406;16.607929
-172;Hostel U Minoritů;turistická ubytovna;Minoritská 473/10, 60200 Brno;Brno-střed;;;21 až 50;10 a méně;35.0;+420 775 534 538;;https://www.hosteluminoritu.cz/;ČSÚ HUZ, OSM;;;49.1939;16.610976
-173;Hotel & Apartments Jacob Brno;hotel ***;Jakubské náměstí 129/7, 60200 Brno;Brno-střed;;;51 až 100;11 až 25;75.0;+420 722 275 337;;"https://www.hosteljacob.cz/; https://www.vcentrubrna.cz/";ČSÚ HUZ, OSM;Apartmán Jakubské nám.;;49.197054;16.608857
-174;Hotel 7 Nights;hotel;Václavská 930/18a, 60300 Brno;Brno-střed;;;;;;;;http://www.7nights.cz/home_en/;OSM;;;49.189532;16.59541
-175;Hotel Amphone;hotel ***;třída Kpt. Jaroše 1942/29, 60200 Brno;Brno-střed;;;101 až 200;51 až 100;150.0;+420 545 428 310;;;ČSÚ HUZ, OSM;;hvězdy: 3;49.202897;16.610369
-176;Hotel Atomový Kryt 10-Z;penzion;Husova, 60200 Brno;Brno-střed;;;101 až 200;11 až 25;150.0;;husova10Z@gmail.com;https://10-z.cz/;ČSÚ HUZ, OSM;10-Z;;49.194016;16.604423
-177;Hotel Avion;hotel ***;Česká 150/20, 60200 Brno;Brno-střed;;;51 až 100;26 až 50;75.0;+420 515 919 701;;https://www.avion-hotel.cz;ČSÚ HUZ, OSM;;;49.196775;16.606144
-178;Hotel Continental;hotel ****;Kounicova 680/6, 60200 Brno;Brno-střed;;;201 a více;101 a více;250.0;+420 541 519 305;;;ČSÚ HUZ, OSM;;;49.20058;16.604657
-179;Hotel Europa;hotel ***;třída Kpt. Jaroše 1941/27, 60200 Brno;Brno-střed;;;51 až 100;26 až 50;75.0;;;;ČSÚ HUZ, OSM;;;49.202752;16.610365
-180;Hotel Garni;hotel;Vinařská 470/5c, 60300 Brno;Brno-střed;;;;;;;;;OSM;;;49.192993;16.579067
-181;Hotel Grandezza;hotel ****;Zelný trh 314/2, 60200 Brno;Brno-střed;;;101 až 200;51 až 100;150.0;"+420542106010;+420603888789";info@grandezzahotel.cz;https://www.grandezzahotel.com/;ČSÚ HUZ, OSM;;;49.192428;16.609704
-182;Hotel Omega;hotel ***;Křídlovická 333/19b, 60300 Brno;Brno-střed;;;21 až 50;11 až 25;35.0;;;;ČSÚ HUZ, OSM;;;49.18822;16.598994
-183;Hotel Passage;hotel ****;Lidická 702/23, 60200 Brno;Brno-střed;;;201 a více;101 a více;250.0;;;https://www.hotelpassage.eu/en/;ČSÚ HUZ, OSM;;;49.202126;16.606956
-184;Hotel Pegas;hotel ****;Jakubská 120/4, 60200 Brno;Brno-střed;;;21 až 50;11 až 25;35.0;;;https://hotelpegas.com;ČSÚ HUZ, OSM;;;49.196141;16.607239
-185;Hotel Pyramida;hotel **;Zahradnická 298/19, 60300 Brno;Brno-střed;;;21 až 50;11 až 25;35.0;;;https://www.goodnite.cz/;ČSÚ HUZ, OSM;Hotel Riverside;;49.186694;16.598175
-186;Hotel Royal Ricc;hotel ****;Starobrněnská 338/10, 60200 Brno;Brno-střed;;;51 až 100;26 až 50;75.0;+420 542 219 262;;https://www.royalricc.cz/;ČSÚ HUZ, OSM;;hvězdy: 4;49.192676;16.607151
-187;Hotel Sharingham;hotel ***;Vídeňská 223/1, 63900 Brno;Brno-střed;;;51 až 100;11 až 25;75.0;+420 539 049 111;;https://www.sharingham.cz/;ČSÚ HUZ, OSM;;hvězdy: 3;49.186113;16.595468
-188;Hotel Slavia;hotel ****;Solniční 243/15, 60200 Brno;Brno-střed;;;101 až 200;51 až 100;150.0;+420 542 321 249;;https://www.slaviabrno.cz/;ČSÚ HUZ, OSM;;hvězdy: 4;49.196366;16.604899
-189;Hotel Voro;hotel;Křížkovského 488/49, 60300 Brno;Brno-střed;;;;;;420 543 142 035;rezervace.voro@orea.cz;https://www.orea.cz/hotel-voro;OSM;;pokojů (OSM): 110;49.184825;16.583483
-190;IVU Centrum Astorka;ostatní HUZ;Novobranská 691/3, 60200 Brno;Brno-střed;;;101 až 200;51 až 100;150.0;;;;ČSÚ HUZ;;;49.194774;16.613233
-191;Industrial Lofts Centrum;apartmány;Cejl 858/7, 60200 Brno;Brno-střed;;;21 až 50;11 až 25;35.0;;;;ČSÚ HUZ;;;49.197481;16.616272
-192;Internesto Apartments Downtown A Špilberk;penzion;Veselá 164/14, 60200 Brno;Brno-střed;30.0;OSM;51 až 100;11 až 25;75.0;+420 605 287 127;;https://www.internesto.com/room/34;ČSÚ HUZ, OSM;internesto.com;rozpor: OSM uvádí 30 lůžek, ČSÚ pásmo 51 až 100 (pro součet použito pásmo ČSÚ);49.195638;16.606212
-193;Internesto Brno Hub;penzion;Vlhká 948/24, 60200 Brno;Brno-střed;;;;;;;;;OSM;;;49.194476;16.617827
-194;Internát Tučkova;kolej / domov mládeže / internát;Tučkova 964/23, 60200 Brno;Brno-střed;;;201 a více;101 a více;250.0;;;;ČSÚ HUZ;;;49.208054;16.597007
-195;John Galt;hostel;Novobranská 550/4, 60200 Brno;Brno-střed;;;;;;;;;OSM;;;49.194529;16.612719
-196;Klafé Bed and Breakfast;penzion;Klácelova 281/1a, 60200 Brno;Brno-střed;;;;;;;;;OSM;;;49.200769;16.582975
-197;Koleje Klácelova (MU);vysokoškolská kolej;Klácelova 282/2, 60200 Brno;Brno-střed;313.0;web skm.muni.cz;;;313.0;;;;web skm.muni.cz, OSM;Vysokoškolské koleje Klácelova;;49.200943;16.582528
-198;Koleje Veveří (MU);vysokoškolská kolej;Veveří 471/29, 60200 Brno;Brno-střed;74.0;web skm.muni.cz;;;74.0;;koleje.veveri@skm.muni.cz;https://www.skm.muni.cz/ubytovani/koleje-muni/koleje-veveri;web skm.muni.cz, OSM;Vysokoškolské koleje Veveří;;49.200897;16.599835
-199;Koleje nám. Míru (MU);vysokoškolská kolej;náměstí Míru 376/4, 60200 Brno;Brno-střed;248.0;web skm.muni.cz;;;248.0;549 492 738;koleje.nam.miru@skm.muni.cz;;web skm.muni.cz, OSM;Vysokoškolské koleje nám. Míru;;49.20227;16.580861
-200;Masarykova N°30;ostatní HUZ;Kapucínské náměstí 307/15, 60200 Brno;Brno-střed;;;21 až 50;11 až 25;35.0;;;;ČSÚ HUZ;;;49.191747;16.610389
-201;Masarykův Studentský Domov;kolej / domov mládeže / internát;Cihlářská 604/21, 60200 Brno;Brno-střed;;;101 až 200;26 až 50;150.0;;;;ČSÚ HUZ;;;49.204689;16.602916
-202;Morávka;hotel;Bidláky 781/2, 63900 Brno;Brno-střed;;;;;;;;;OSM;;;49.176141;16.604191
-203;NSL lidé s.r.o.;ubytovna;Cejl 82/58, 60200 Brno;Brno-střed;;;;;;603 498 994;;;katalog zivefirmy.cz;;;49.198973;16.623599
-204;Nika Centrum;hotel ***;Lipová 449/24, 60200 Brno;Brno-střed;;;21 až 50;11 až 25;35.0;;;;ČSÚ HUZ;;;49.194742;16.577029
-205;Noclehárna – Centrum sociálních služeb Josefa Korbela (Armáda spásy);noclehárna (sociální služba);Mlýnská 316/25, 60200 Brno;Brno-střed;42.0;Analýza ETHOS 2025;;;42.0;;;;Analýza ETHOS 2025;;;49.190228;16.618677
-206;Noclehárna – Dům sociální prevence (Centrum sociálních služeb, p. o.);noclehárna (sociální služba);Podnásepní 384/20, 60200 Brno;Brno-střed;50.0;Analýza ETHOS 2025;;;50.0;;;;Analýza ETHOS 2025;;;49.193719;16.624371
-207;Noclehárna – Městské středisko krizové sociální pomoci (Centrum sociálních služeb, p. o.);noclehárna (sociální služba);Masná 134/3b, 60200 Brno;Brno-střed;50.0;Analýza ETHOS 2025;;;50.0;;;;Analýza ETHOS 2025;;;49.189054;16.626337
-208;Národní Centrum Ošetřovatelství NZO;ostatní HUZ;Vinařská 965/6, 60300 Brno;Brno-střed;;;201 a více;101 a více;250.0;543 559 151;;www.nconzo.cz;ČSÚ HUZ, katalog zivefirmy.cz;Národní centrum ošetřovatelství a nelékařských zdravotnických oborů;;49.191903;16.583588
-209;Orea Congress Hotel Brno;hotel ****;Křížkovského 458/47, 60300 Brno;Brno-střed;;;201 a více;101 a více;250.0;;;;ČSÚ HUZ, OSM;;hvězdy: 4;49.185748;16.585379
-210;Ossko, s.r.o.;hotel;Hlinky 134/66, 60300 Brno;Brno-střed;;;;;;603 513 167;;;OSM;;;49.189839;16.584861
-211;Pension U Heligonky;penzion;Radlas 94/5, 60200 Brno;Brno-střed;;;21 až 50;11 až 25;35.0;+420 545 214 918;info@uheligonky.cz;https://www.uheligonky.cz/;ČSÚ HUZ, OSM;;;49.197948;16.624658
-212;Penzion Dvořákova;penzion;Dvořákova 24/1, 60200 Brno;Brno-střed;;;21 až 50;11 až 25;35.0;;;https://www.penziondvorakova.cz/;ČSÚ HUZ, OSM;Penzion Na Dvořákové;;49.195922;16.609838
-213;Penzion Integrity;penzion;Hlinky 50/128, 60300 Brno;Brno-střed;;;21 až 50;11 až 25;35.0;;;;ČSÚ HUZ, OSM;;;49.191331;16.577961
-214;Penzion Locanda;penzion;Hlinky 36/94, 60300 Brno;Brno-střed;;;20 a méně;10 a méně;12.0;;;;ČSÚ HUZ, OSM;;;49.190248;16.582299
-215;Penzion Placzek;penzion;Minoritská 470/4, 60200 Brno;Brno-střed;;;;;;+420 602 205 555;penzion@penzionplaczek.cz;http://www.penzionplaczek.cz/;OSM;;;49.19405;16.610717
-216;Penzion Zahrada CČSH;penzion;Lipová 166/26, 60200 Brno;Brno-střed;;;21 až 50;11 až 25;35.0;;;;ČSÚ HUZ, OSM;Zahrada;;49.194034;16.576534
-217;Penzion na Starém Brně;penzion;Mendlovo náměstí 907/1a, 60300 Brno;Brno-střed;;;;;;+420 543 247 872;;https://www.penzion-brno.com/;OSM;;;49.192286;16.594268
-218;Quality Hotel Brno Exhibition Centre;hotel ****;Křížkovského 496/20, 60300 Brno;Brno-střed;;;201 a více;101 a více;250.0;420 543 122 111;reception.qbex@q-hotels.cz;https://www.qualityhotelbrnoexhibitioncentre.com/;ČSÚ HUZ, OSM;;"pokojů (OSM): 200; hvězdy: 4; pokojů (OSM): 200";49.184397;16.58054
-219;SVOMI-TRADING s.r.o.;ubytovna;Křenová 292/12, 60200 Brno;Brno-střed;;;;;;"777 945 625; 602 718 599";;www.svomi-ubytovani.cz;katalog zivefirmy.cz;UBYTOVNA ABC;;49.191606;16.616085
-220;Satyam Pension & Restaurant;penzion;Křížkovského 300/33, 60300 Brno;Brno-střed;;;20 a méně;10 a méně;12.0;+420 530 334 330;;https://goodnite.cz/stay/expo-dream-guesthouse-brno;ČSÚ HUZ, OSM;Expo Dream;;49.186923;16.586691
-221;Starobrněnská ubytovna;hostel;Hybešova 437/46, 60200 Brno;Brno-střed;;;;;;;;;OSM;;;49.189269;16.599218
-222;Ubytovna Brno;hostel;Horní 169/19, 63900 Brno;Brno-střed;;;;;;543 555 100;;https://www.ubytovnabrno.cz;OSM, katalog zivefirmy.cz;HOTEL BRNO A UBYTOVNA;;49.175263;16.592356
-223;Ubytovna Havlenova;ubytovna (dlouhodobé ubytování);Havlenova 54/16, 63900 Brno;Brno-střed;122.0;Analýza ETHOS 2025;;;122.0;533 432 111;;www.imos-facility.cz;Analýza ETHOS 2025, katalog zivefirmy.cz;;;49.180197;16.596778
-224;Ubytovna Moravan;ubytovna (dlouhodobé ubytování);Podnásepní 375/1, 60200 Brno;Brno-střed;70.0;Analýza ETHOS 2025;;;70.0;604 507 030;;;Analýza ETHOS 2025, OSM, katalog zivefirmy.cz;;;49.193891;16.624552
-225;Ubytovna POHODA;ubytovna (dlouhodobé ubytování);Cejl 837/10a, 60200 Brno;Brno-střed;100.0;Analýza ETHOS 2025;;;100.0;;;;Analýza ETHOS 2025, OSM;;;49.195711;16.618056
-226;Ubytovna Radlas;ubytovna (dlouhodobé ubytování);Radlas 905/5b, 60200 Brno;Brno-střed;40.0;Analýza ETHOS 2025;;;40.0;;;;Analýza ETHOS 2025, OSM;Radlas.cz ubytovna;;49.198146;16.624394
-227;Ubytovny Brno;ubytovna (dlouhodobé ubytování);Podnásepní 377/4, 60200 Brno;Brno-střed;;;;;;;;;Analýza ETHOS 2025;;;49.194264;16.622768
-228;VV Hotel Garni;hotel garni;Mlýnská 495/8A, 60200 Brno;Brno-střed;;;20 a méně;10 a méně;12.0;;;;ČSÚ HUZ;;;49.190813;16.616043
-229;VŠ Koleje Tvrdého;vysokoškolská kolej;Tvrdého 501/5, 60200 Brno;Brno-střed;298.0;web skm.muni.cz;201 a více;101 a více;298.0;549 492 722;koleje.tvrdeho@skm.muni.cz;;ČSÚ HUZ, web skm.muni.cz, OSM;Koleje Tvrdého (MU) | Vysokoškolské koleje Tvrdého;;49.196897;16.593407
-230;VŠ Koleje Vinařská;vysokoškolská kolej;Vinařská 499/5, 60300 Brno;Brno-střed;1233.0;web skm.muni.cz;201 a více;101 a více;1233.0;549 492 711;koleje.vinarska@skm.muni.cz;https://www.skm.muni.cz/kolej/vinarska;ČSÚ HUZ, web skm.muni.cz, OSM;Koleje Vinařská (MU) | Vysokoškolské koleje Vinařská, Masarykova univerzita;;49.192132;16.581557
-231;Wake Up Hostel;hostel;Křenová 290/8, 60200 Brno;Brno-střed;;;21 až 50;10 a méně;35.0;604702199;;https://www.wakeuphostel.cz/;ČSÚ HUZ, OSM;Wake Up Wellness Hostel;;49.191475;16.615688
-232;Penzion U Elišky;penzion;Elišky Krásnohorské 753/51, 61800 Brno;Brno-Černovice;;;20 a méně;10 a méně;12.0;775 977 577;;www.penzionuelisky.cz;ČSÚ HUZ, katalog zivefirmy.cz;PENZION U ELIŠKY-UBYTOVNA JARDA;;49.1849;16.633595
-233;Ubytovna Stella;hostel;Tržní 144/5, 61800 Brno;Brno-Černovice;;;;;;;;;OSM;;;49.190422;16.630795
-234;Ubytovna – Ekostavby Invest s.r.o.;ubytovna (dlouhodobé ubytování);U Svitavy 1077/2, 61800 Brno;Brno-Černovice;38.0;Analýza ETHOS 2025;;;38.0;;;;Analýza ETHOS 2025;;;49.17409;16.633762
-235;Ubytovna Ječná;ubytovna (dlouhodobé ubytování);Ječná 1225/26, 62100 Brno;Brno-Řečkovice a Mokrá Hora;70.0;Analýza ETHOS 2025;;;70.0;549271298;;http://www.buildingcz.cz;Analýza ETHOS 2025, OSM;Building cz s.r.o. | Ubytovna;;49.242678;16.579699
-236;Apartmán Brno;penzion;Tábor 882/9, 61600 Brno;Brno-Žabovřesky;12.0;OSM;;;12.0;+420 778 753 136;rezervace@1apartman-brno.cz;http://www.1apartman-brno.cz/;OSM;;"pokojů (OSM): 5; hvězdy: 3";49.211054;16.587254
-237;Hotel Kozák;hotel ****;Horova 1622/30, 61600 Brno;Brno-Žabovřesky;;;51 až 100;11 až 25;75.0;;;;ČSÚ HUZ, OSM;;;49.213915;16.574318
-238;Hotel Sono Centrum;hotel ****;Veveří 3219/113, 61600 Brno;Brno-Žabovřesky;;;51 až 100;26 až 50;75.0;;;https://www.sono.cz/;ČSÚ HUZ, OSM;;;49.209531;16.58867
-239;Kaunicovy Studentské Koleje;kolej / domov mládeže / internát;Králova 643/45, 61600 Brno;Brno-Žabovřesky;;;21 až 50;11 až 25;35.0;;;;ČSÚ HUZ;;;49.208185;16.582333
-240;Kounicovy koleje;kolej / domov mládeže / internát;Mučednická 1332/37, 61600 Brno;Brno-Žabovřesky;;;;;;;;;OSM;;;49.20763;16.582987
-241;Lighthouse-apartmány v Žabinách;apartmány;Královopolská 3285/139a, 61200 Brno;Brno-Žabovřesky;;;;;;;;;OSM;;;49.220733;16.581454
-242;Pension Nicol;penzion;Stránského 1283/14a, 61600 Brno;Brno-Žabovřesky;;;;;;;;;OSM;;;49.213646;16.569131
-243;Penzion Černá;penzion;Minská 261/23, 61600 Brno;Brno-Žabovřesky;;;;;;;;;OSM;;;49.210594;16.585114
-244;GRID Hotel;hotel ****;Ostrovačická 936/65, 64100 Brno;Brno-Žebětín;;;101 až 200;51 až 100;150.0;;;;ČSÚ HUZ, OSM;;;49.204439;16.447204
-245;Pension Eliot;penzion;Kohoutovická 177/117, 64100 Brno;Brno-Žebětín;;;21 až 50;11 až 25;35.0;;;;ČSÚ HUZ, OSM;;;49.210614;16.503285
-246;Penzion Cihelna;penzion;Klobouček 296/2, 64100 Brno;Brno-Žebětín;;;20 a méně;10 a méně;12.0;;;;ČSÚ HUZ;;;49.208973;16.484744
-247;Žebětínský Dvůr;hotel ***;Křivánkovo náměstí 641/33a, 64100 Brno;Brno-Žebětín;;;101 až 200;51 až 100;150.0;;;;ČSÚ HUZ;;;49.207549;16.487517
-248;Albellus;hotel;Rokycanova 4358/21, 61500 Brno;Brno-Židenice;;;;;;;;;OSM;;;49.199801;16.64216
-249;Hotel Lazaretní Brno;ubytovna (dlouhodobé ubytování);Lazaretní 902/6, 61500 Brno;Brno-Židenice;32.0;Analýza ETHOS 2025;101 až 200;26 až 50;150.0;+420 608 595 634;;https://hotel-lazaretni.cz/;ČSÚ HUZ, Analýza ETHOS 2025, OSM;;"pokojů (OSM): 30; rozpor: Analýza ETHOS 2025 uvádí 32 lůžek, ČSÚ pásmo 101 až 200 (pro součet použito pásmo ČSÚ)";49.202841;16.632926
-250;Máma;hostel;Gebauerova 588/6, 61500 Brno;Brno-Židenice;;;;;;;;;OSM;;;49.200735;16.637814
-251;Noclehárna pro lidi bez domova (Diecézní charita Brno);noclehárna (sociální služba);Táborská 684/190, 61500 Brno;Brno-Židenice;34.0;Analýza ETHOS 2025;;;34.0;;;;Analýza ETHOS 2025;;;49.193476;16.638686
-252;PENZION LUCIE;ubytovna;Šámalova 1537/60a, 61500 Brno;Brno-Židenice;;;;;;548 216 696;;www.ubytovani-lucie.cz;katalog zivefirmy.cz;;;49.196095;16.636526
-253;Penzion Janka;penzion;Vaníčkova 585/34, 61500 Brno;Brno-Židenice;;;20 a méně;10 a méně;12.0;;;;ČSÚ HUZ;;;49.197463;16.631183
-254;Penzion Slunce;penzion;Podpísečná 2988/6, 61500 Brno;Brno-Židenice;;;20 a méně;11 až 25;12.0;;;;ČSÚ HUZ;;;49.198225;16.646625
-255;Penzion U Doležalů;penzion;Buzkova 1904/44, 61500 Brno;Brno-Židenice;;;;;;;;;OSM;;;49.192147;16.641201
-256;Penzion U Holubů;penzion;Táborská 274/254, 61500 Brno;Brno-Židenice;;;21 až 50;10 a méně;35.0;;;;ČSÚ HUZ;;;49.192801;16.633258
-257;Ubytovna Ekopon;ubytovna (dlouhodobé ubytování);Šámalova 4299/64, 61500 Brno;Brno-Židenice;60.0;Analýza ETHOS 2025;;;60.0;;;;Analýza ETHOS 2025;;;49.197635;16.633137
-258;Ubytovna LUCIE;ubytovna (dlouhodobé ubytování);Filipínského 1517/61, 61500 Brno;Brno-Židenice;30.0;Analýza ETHOS 2025;;;30.0;;;;Analýza ETHOS 2025, OSM;;;49.196735;16.634033
-259;Ubytovna Rokytova;ubytovna (dlouhodobé ubytování);Rokytova 3949/28, 61500 Brno;Brno-Židenice;25.0;Analýza ETHOS 2025;;;25.0;;;;Analýza ETHOS 2025;;;49.206324;16.647174
-260;Ubytovna Táborská;ubytovna (dlouhodobé ubytování);Táborská 186/163, 61500 Brno;Brno-Židenice;7.0;Analýza ETHOS 2025;;;7.0;;;;Analýza ETHOS 2025;;;49.193313;16.63879
-261;Ubytovna při TJ Sokol Brno – Židenice;ubytovna (dlouhodobé ubytování);Gajdošova 1300/22, 61500 Brno;Brno-Židenice;8.0;Analýza ETHOS 2025;;;8.0;;;;Analýza ETHOS 2025;;;49.200916;16.643716
-262;Ubytování Šámalova;ubytovna (dlouhodobé ubytování);Šámalova 1130/62, 61500 Brno;Brno-Židenice;20.0;Analýza ETHOS 2025;;;20.0;;;;Analýza ETHOS 2025, OSM;Ubytování Šámalka;;49.196942;16.633514
-263;KOPR UBYTOVACÍ SLUŽBY;ubytovna;Sokolova 23/51, Brno;neověřeno (adresu se nepodařilo dohledat);;;;;;731 056 856;;www.brno-ubytovani.wz.cz;katalog zivefirmy.cz;;;;
+58;Ubytovny Brno;ubytovna (dlouhodobé ubytování);Purkyňova 2736/95b, 61200 Brno;Brno-Královo Pole;;;;;;;;http://www.kam.vutbr.cz/?p=arpu;Analýza ETHOS 2025, OSM;Vysokoškolské koleje Purkyňovy;;49.222833;16.582271
+59;Venia;penzion;Riegrova 1077/27, 61200 Brno;Brno-Královo Pole;;;;;;;;http://www.pensionvenia.cz/;OSM;;hvězdy: 3;49.22674;16.589693
+60;mija;penzion;Poděbradova 165/25 , 61200 Brno;Brno-Královo Pole;;;;;;;;;OSM;;;49.221135;16.598625
+61;mija;penzion;Boženy Němcové 1360/31, 61200 Brno;Brno-Královo Pole;;;;;;737 405 844;;;OSM;;;49.228673;16.588849
+62;Hotel Belcredi;hotel ***;Pohankova 34/8, 62800 Brno;Brno-Líšeň;;;21 až 50;11 až 25;35.0;;;http://www.hotelbelcredi.cz/;ČSÚ HUZ, OSM;;;49.205398;16.697215
+63;Kadlcův Mlýn;penzion;Mariánské údolí 2169/3, 62800 Brno;Brno-Líšeň;;;21 až 50;11 až 25;35.0;;;;ČSÚ HUZ;;;49.209927;16.711259
+64;Pension U Libušky;penzion;náměstí Karla IV. 25/29, 62800 Brno;Brno-Líšeň;;;21 až 50;11 až 25;35.0;;;;ČSÚ HUZ, OSM;;;49.205259;16.69435
+65;Ubytovna Hochmanova;ubytovna (dlouhodobé ubytování);Hochmanova 2470/8, 62800 Brno;Brno-Líšeň;20.0;Analýza ETHOS 2025;;;20.0;;;;Analýza ETHOS 2025;;;49.212119;16.683118
+66;Ubytovna Hvězda;ubytovna (dlouhodobé ubytování);Zaoralova 2833/1a, 62800 Brno;Brno-Líšeň;;;;;;;;;Analýza ETHOS 2025;;;49.199565;16.678777
+67;Ubytovna Jedovnická;ubytovna (dlouhodobé ubytování);Jedovnická 2348/10, 62800 Brno;Brno-Líšeň;;;;;;;;;Analýza ETHOS 2025;;;49.199907;16.66705
+68;Ubytovna ROBKA;ubytovna (dlouhodobé ubytování);Hochmanova 2448/23, 62800 Brno;Brno-Líšeň;23.0;Analýza ETHOS 2025;;;23.0;;;;Analýza ETHOS 2025;;;49.211084;16.684712
+69;Ubytovna Šilarova;ubytovna (dlouhodobé ubytování);Šilarova 1351/2, 62800 Brno;Brno-Líšeň;15.0;Analýza ETHOS 2025;;;15.0;;;;Analýza ETHOS 2025;;;49.20253;16.687759
+70;Varadero;penzion;Molákova 2510, 62800 Brno;Brno-Líšeň;;;;;;;;;OSM;;;49.213182;16.686465
+71;ZKL Reality Ubytovací Zařízení;ubytovna (dlouhodobé ubytování);Jedovnická 2346/8, 62800 Brno;Brno-Líšeň;300.0;Analýza ETHOS 2025;21 až 50;11 až 25;300.0;544 135 124;;www.uzb.cz;ČSÚ HUZ, Analýza ETHOS 2025, OSM, katalog zivefirmy.cz;Ubytovna ZKL Reality | ZKL, a.s.;;49.199211;16.66718
+72;ATD invest;hotel;Obřanská 1010/65, 61400 Brno;Brno-Maloměřice a Obřany;;;;;;;;;OSM;;;49.224249;16.644591
+73;Hotel Panská Lícha;hotel ***;Panská lícha 632/6, 61400 Brno;Brno-Maloměřice a Obřany;;;51 až 100;26 až 50;75.0;;;;ČSÚ HUZ, OSM;;hvězdy: 3;49.246542;16.635584
+74;Hotel Zannam;hotel ***;Selská 35/74, 61400 Brno;Brno-Maloměřice a Obřany;;;51 až 100;26 až 50;75.0;+420 601 372 556;;https://www.zannam.cz/;ČSÚ HUZ, OSM;;hvězdy: 3;49.219077;16.643493
+75;Michal Hack;hostel;Borky 552/23, 61400 Brno;Brno-Maloměřice a Obřany;;;;;;;;;OSM;;;49.218012;16.645163
+76;Penzion Hády;penzion;Jarní 27/54, 61400 Brno;Brno-Maloměřice a Obřany;;;21 až 50;10 a méně;35.0;;;;ČSÚ HUZ;;;49.220591;16.653275
+77;Penzion MÁMA;penzion;Mateří 813/16, 61400 Brno;Brno-Maloměřice a Obřany;;;;;;731 112 616;;www.penzionmama.cz;OSM, katalog zivefirmy.cz;;;49.213797;16.645124
+78;Ubytovna AB;ubytovna (dlouhodobé ubytování);Borky 1011/35, 61400 Brno;Brno-Maloměřice a Obřany;14.0;Analýza ETHOS 2025;;;14.0;545 230 931;;www.ubytovani-brno.cz;Analýza ETHOS 2025, OSM, katalog zivefirmy.cz;AB-Brněnská Ubytovací;;49.217782;16.64696
+79;Ubytovna Maloměřice;ubytovna (dlouhodobé ubytování);Podzimní 966/4, 61400 Brno;Brno-Maloměřice a Obřany;50.0;Analýza ETHOS 2025;20 a méně;10 a méně;50.0;;;;ČSÚ HUZ, Analýza ETHOS 2025, OSM;Ubytovna – dříve název BOBY | Ubytovna;;49.221898;16.653732
+80;Ubytovny Brno - TRANSPEX;hostel;Rázusova 617/14, 61400 Brno;Brno-Maloměřice a Obřany;;;;;;777 799 900;;www.brno-ubytovny.cz;OSM, katalog zivefirmy.cz;;;49.217075;16.645042
+81;Victoria;hotel;Cacovice 970/4, 61400 Brno;Brno-Maloměřice a Obřany;;;;;;;;;OSM;;;49.222414;16.63882
+82;Hotel Vista;hotel ****;Hudcova 250/72, 62100 Brno;Brno-Medlánky;;;201 a více;101 a více;250.0;+420 734 523 956;;https://www.vista-hotel.cz/;ČSÚ HUZ, OSM;;;49.23614;16.582312
+83;Pivovarská Restaurace Moravia;penzion;Kytnerova 6/1, 62100 Brno;Brno-Medlánky;;;20 a méně;10 a méně;12.0;;;;ČSÚ HUZ;;;49.241999;16.574135
+84;Prometheus;hotel;Hudcova 367/78, 61200 Brno;Brno-Medlánky;;;;;;;;https://hotel-prometheus.cz/;OSM;;;49.233873;16.583547
+85;Levandule;penzion;Rybnická 541/29, 63400 Brno;Brno-Nový Lískovec;;;;;;+420 774 437 434;;https://www.penzionlevandule.com/;OSM;;;49.183348;16.563699
+86;Ubytovny Brno;ubytovna (dlouhodobé ubytování);Rybnická 88/17, 63400 Brno;Brno-Nový Lískovec;;;;;;;;;Analýza ETHOS 2025;;;49.184129;16.564417
+87;ACCOM - ubytování Brno;ubytovna;Olomoucká 633/182, 62700 Brno;Brno-Slatina;;;;;;604 507 030;;www.svomi-ubytovani.cz;OSM, katalog zivefirmy.cz;ACCOM UBYTOVÁNÍ Olomoucká;;49.183003;16.665783
+88;Elendris - Ubytování u kostela;hotel;Krejčího 550/2, 62700 Brno;Brno-Slatina;;;;;;;;;OSM;;pokojů (OSM): 5;49.177659;16.691809
+89;Hotel Sluneční Dvůr;hotel ***;Přemyslovo náměstí 1325/26, 62700 Brno;Brno-Slatina;;;21 až 50;11 až 25;35.0;;;;ČSÚ HUZ, OSM;;;49.178018;16.684152
+90;Motel Lazza;motel;Tuřanka 574/34, 62700 Brno;Brno-Slatina;;;201 a více;51 až 100;250.0;545 216 483;;lazza.cz;ČSÚ HUZ, katalog zivefirmy.cz;LAZZA, a.s.;;49.175244;16.684865
+91;Penzion Stefanie;penzion;Tuřanka 399/46, 62700 Brno;Brno-Slatina;;;20 a méně;10 a méně;12.0;;;;ČSÚ HUZ;;;49.174471;16.684226
+92;Ubytovna Adra;ubytovna (dlouhodobé ubytování);Hviezdoslavova 1317/53b, 62700 Brno;Brno-Slatina;35.0;Analýza ETHOS 2025;;;35.0;739 809 099;;www.levneubytovnybrno.cz;Analýza ETHOS 2025, katalog zivefirmy.cz;Ubytovna Hviezdoslavova (Roman Ruský);;49.183234;16.686089
+93;Restaurace Cola Transport;penzion;Písníky 409/18, 62000 Brno;Brno-Tuřany;;;21 až 50;11 až 25;35.0;+420545229300;;http://www.colatransport.cz/ubytovani-brno;ČSÚ HUZ, OSM;Penzion Colatransport;;49.142482;16.656271
+94;Ubytovna;ubytovna;Saidova 19/9, 62000 Brno;Brno-Tuřany;;;;;;;;;OSM;;;49.150877;16.652815
+95;Ubytovna Alfa;ubytovna (dlouhodobé ubytování);Saidova 272/5, 62000 Brno;Brno-Tuřany;51.0;Analýza ETHOS 2025;;;51.0;604 925 780;;www.levneubytovny-brno.cz;Analýza ETHOS 2025, katalog zivefirmy.cz;;;49.151154;16.65419
+96;Ubytovna U Rudy;ubytovna (dlouhodobé ubytování);Ivanovické náměstí 4/27, 62000 Brno;Brno-Tuřany;;;;;;;;;Analýza ETHOS 2025;;;49.15356;16.653598
+97;Ubytovny Brno;ubytovna (dlouhodobé ubytování);Jahodová 55/28, 62000 Brno;Brno-Tuřany;;;;;;;;;Analýza ETHOS 2025;;;49.153264;16.655908
+98;Ariana agentura s.r.o.;ubytovna;Valtická 4118/13, 62800 Brno;Brno-Vinohrady;;;;;;603 824 624;;ariana.cz;katalog zivefirmy.cz;;;49.204561;16.658401
+99;Hotel Velká Klajdovka;hotel ***;Jedovnická 3912/7, 62800 Brno;Brno-Vinohrady;;;51 až 100;26 až 50;75.0;+420 544 424 911;ubytovani@klajdovka.cz;https://www.klajdovka.cz/;ČSÚ HUZ, OSM;;;49.216971;16.680743
+100;Bed & Breakfast Penzion Brno;penzion;Hněvkovského 187/13, 61700 Brno;Brno-jih;;;20 a méně;10 a méně;12.0;;;http://www.penzion.orig.cz/;ČSÚ HUZ, OSM;;;49.173956;16.623298
+101;CITY Hotel Brno;hotel;Vídeňská 183/124, 61900 Brno;Brno-jih;;;;;;;;;OSM;;;49.138273;16.602569
+102;City Apart Hotel Brno;hotel;Komárovské nábřeží 405/2, 61700 Brno;Brno-jih;;;;;;+420 5 45427 - 611;book.brno@city-aparthotel.com;http://www.city-aparthotel.com/;OSM;;hvězdy: 3;49.179054;16.619464
+103;Domeq II;hotel;Dornych 487/47c, 61700 Brno;Brno-jih;;;;;;;;;OSM;Domeq III;;49.185335;16.622808
+104;Expres Atack;ubytovna (dlouhodobé ubytování);Černovické nábřeží 423/7, 61800 Brno;Brno-jih;59.0;Analýza ETHOS 2025;51 až 100;26 až 50;59.0;548 210 264;;;ČSÚ HUZ, Analýza ETHOS 2025, katalog zivefirmy.cz;Ubytovna a penzion EXPRES ATACK;;49.182401;16.6286
+105;Guesthouse Nikol;penzion;Pěšina 363/6, 61900 Brno;Brno-jih;;;;;;;;http://www.ubytovaninikol.cz;OSM;;;49.171906;16.616028
+106;H+M Pension;penzion;Staré náměstí 37/37, 61900 Brno;Brno-jih;;;20 a méně;10 a méně;12.0;;;;ČSÚ HUZ, OSM;H+M Penzion Beno;;49.143939;16.622029
+107;Hotel Bílá Růže;ubytovna (dlouhodobé ubytování);Svatopetrská 672/26, 61700 Brno;Brno-jih;30.0;Analýza ETHOS 2025;20 a méně;10 a méně;30.0;;;;ČSÚ HUZ, Analýza ETHOS 2025, OSM;;;49.179536;16.621231
+108;INTERDOOS;ubytovna;Vídeňská 286/116a, 61900 Brno;Brno-jih;;;;;;777 797 725;;www.interdoos.cz;katalog zivefirmy.cz;;;49.143267;16.598747
+109;Koleje Komárov Sladkého (MU);vysokoškolská kolej;Sladkého 537/13, 61700 Brno;Brno-jih;432.0;web skm.muni.cz;;;432.0;549 492 725;koleje.komarov@skm.muni.cz;;web skm.muni.cz;;;49.173728;16.628699
+110;Koleje MUNI - Lomená;kolej / domov mládeže / internát;Lomená 633/48, 61700 Brno;Brno-jih;;;;;;;;;OSM;;;49.173565;16.625775
+111;Pension Malaník;penzion;Komárovská 351/11, 61700 Brno;Brno-jih;;;;;;;;;OSM;;;49.18106;16.619642
+112;Penzion U Leopolda;penzion;Jeneweinova 134/49, 61700 Brno;Brno-jih;;;21 až 50;11 až 25;35.0;;;;ČSÚ HUZ, OSM;;;49.17657;16.618385
+113;Ubytovna ACCOM;ubytovna (dlouhodobé ubytování);K terminálu 718/9a, 61900 Brno;Brno-jih;80.0;Analýza ETHOS 2025;;;80.0;604 507 030;;www.svomi-ubytovani.cz;Analýza ETHOS 2025, katalog zivefirmy.cz;ACCOM UBYTOVÁNÍ K Terminálu;;49.161342;16.610843
+114;Ubytovna ACCOM;ubytovna (dlouhodobé ubytování);Vídeňská 264/120b, 61900 Brno;Brno-jih;90.0;Analýza ETHOS 2025;;;90.0;604 507 030;;www.svomi-ubytovani.cz;Analýza ETHOS 2025, katalog zivefirmy.cz;ACCOM UBYTOVÁNÍ Vídeňská II.;;49.140447;16.601851
+115;Ubytovna ACCOM;ubytovna (dlouhodobé ubytování);Vídeňská 38/116, 61900 Brno;Brno-jih;138.0;Analýza ETHOS 2025;;;138.0;604 507 030;;www.svomi-ubytovani.cz;Analýza ETHOS 2025, katalog zivefirmy.cz;ACCOM UBYTOVÁNÍ Vídeňská;;49.142806;16.599504
+116;Ubytovna DAKARE;ubytovna (dlouhodobé ubytování);Vídeňská 152/117c, 61900 Brno;Brno-jih;68.0;Analýza ETHOS 2025;;;68.0;;;;Analýza ETHOS 2025;;;49.155094;16.605829
+117;Ubytovna Lotto;ubytovna (dlouhodobé ubytování);Moravanská 273/89, 61900 Brno;Brno-jih;33.0;Analýza ETHOS 2025;;;33.0;;;;Analýza ETHOS 2025;;;49.143955;16.598814
+118;Ubytovna OLMAN;ubytovna (dlouhodobé ubytování);Masná 180/7, 60200 Brno;Brno-jih;30.0;Analýza ETHOS 2025;;;30.0;;;;Analýza ETHOS 2025;;;49.187112;16.626427
+119;Ubytovna Výpravní;ubytovna (dlouhodobé ubytování);Výpravní 727/1a, 61900 Brno;Brno-jih;60.0;Analýza ETHOS 2025;;;60.0;;;;Analýza ETHOS 2025;;;49.168054;16.606319
+120;VV Penzion;penzion;Sokolova 264/37, 61900 Brno;Brno-jih;;;20 a méně;10 a méně;12.0;;;;ČSÚ HUZ;;;49.164828;16.611605
+121;Vysokoškolské Koleje Komárov;vysokoškolská kolej;bratří Žůrků 591/5, 61700 Brno;Brno-jih;498.0;web skm.muni.cz;21 až 50;11 až 25;498.0;549 492 715;koleje.komarov@skm.muni.cz;;ČSÚ HUZ, web skm.muni.cz, OSM;Koleje Komárov Bří Žůrků (MU) | Vysokoškolské koleje Komárov Bratří Žůrků, Masarykova univerzita | Vysokoškolské koleje Komárov Sladkého, Masarykova univerzita;;49.173741;16.62956
+122;Albrecht Tkalcovská;penzion;Tkalcovská 874/3a, 60200 Brno;Brno-sever;;;;;;;;;OSM;;;49.200034;16.626771
+123;Amfora;hotel;Dukelská třída 1556/8, 61400 Brno;Brno-sever;;;;;;;;;OSM;;;49.213642;16.634984
+124;Apartia;apartmány;Cejl 533/79, 60200 Brno;Brno-sever;;;;;;;;;OSM;;;49.199781;16.623837
+125;Apartmány Brno;penzion;Francouzská 381/47, 60200 Brno;Brno-sever;;;20 a méně;11 až 25;12.0;;;;ČSÚ HUZ;;;49.202002;16.619515
+126;Hotel Arte;hotel;Drobného 289/6, 60200 Brno;Brno-sever;;;21 až 50;11 až 25;35.0;+420 530 321 281;;https://hotelarte.cz/;ČSÚ HUZ, OSM;;hvězdy: 4;49.204584;16.613689
+127;Hotel Orion;hotel ***;Majdalenky 885/10, 63800 Brno;Brno-sever;;;21 až 50;11 až 25;35.0;+420 607 891 872;;;ČSÚ HUZ, OSM;Hotel JeštěBrno;;49.235148;16.624337
+128;Kolej J. A. Komenského;vysokoškolská kolej;Kohoutova 1550/11, 61300 Brno;Brno-sever;1600.0;web skm.mendelu.cz;51 až 100;26 až 50;1600.0;545 128 340;skm.koleje.jak@mendelu.cz;https://skm.mendelu.cz/ubytovani/ubytovaci-zarizeni/27982-koleje-jak;ČSÚ HUZ, web skm.mendelu.cz, OSM;Koleje J. A. Komenského (MENDELU) | Vysokoškolské koleje Jana Amose Komenského;;49.21621;16.629824
+129;Lipka - Pracoviště Jezírko;turistická ubytovna;Soběšice 97, 64400 Brno;Brno-sever;;;21 až 50;10 a méně;35.0;;;;ČSÚ HUZ;;;49.251204;16.624354
+130;Old Town Hotel;hotel;Francouzská 425/97, 60200 Brno;Brno-sever;;;;;;;;;OSM;;;49.202447;16.6236
+131;Pension Point;penzion;Vranovská 489/58, 61400 Brno;Brno-sever;;;20 a méně;11 až 25;12.0;;;;ČSÚ HUZ, OSM;;;49.208467;16.627924
+132;Penzion Bird's Nest;penzion;Tišnovská 1469/94, 61300 Brno;Brno-sever;;;20 a méně;10 a méně;12.0;;;;ČSÚ HUZ, OSM;;;49.210502;16.625832
+133;Penzion Derivia;penzion;Vranovská 516/68, 61300 Brno;Brno-sever;;;20 a méně;10 a méně;12.0;;;;ČSÚ HUZ, OSM;;;49.208827;16.628125
+134;Penzion U Kašny;penzion;Francouzská 353/15, 60200 Brno;Brno-sever;;;;;;;;;OSM;;;49.201431;16.616854
+135;R.C.P.R. - reality, s. r.o.;hostel;Cejl 469/71, 60200 Brno;Brno-sever;;;;;;;;;OSM;;;49.199012;16.622696
+136;Ruta 80;hostel;Jugoslávská 274/6, 61300 Brno;Brno-sever;;;;;;+420 775 396 382;;;OSM;;;49.204274;16.624658
+137;Twill Apartments;ubytovna (dlouhodobé ubytování);Francouzská 405/70, 60200 Brno;Brno-sever;39.0;Analýza ETHOS 2025;201 a více;51 až 100;250.0;;;;ČSÚ HUZ, Analýza ETHOS 2025, OSM;Ubytování Pyramida;rozpor: Analýza ETHOS 2025 uvádí 39 lůžek, ČSÚ pásmo 201 a více (pro součet použito pásmo ČSÚ);49.201863;16.623176
+138;Ubytování v Brně - Schodová;penzion;Schodová 1288/9, 60200 Brno;Brno-sever;;;;;;+420 777 014 292;info@ubytovanivbrne.eu;https://www.ubytovanivbrne.eu/;OSM;;pokojů (OSM): 5;49.207786;16.612721
+139;A-Austerlitz Hotel ***;hotel ***;Táborského nábřeží 790/3, 63900 Brno;Brno-střed;;;51 až 100;26 až 50;75.0;;;;ČSÚ HUZ, OSM;;;49.18605;16.594392
+140;ACCOM UBYTOVÁNÍ Křenová-Podnásepní;ubytovna;Podnásepní 450/1a, 60200 Brno;Brno-střed;;;;;;604 507 030;;www.svomi-ubytovani.cz;katalog zivefirmy.cz;;;49.194209;16.625002
+141;ADC Design Apartmány;apartmány;Běhounská 4/20, 60200 Brno;Brno-střed;;;21 až 50;11 až 25;35.0;;;;ČSÚ HUZ, OSM;ADC Apartments;;49.197122;16.609217
+142;AMI penzion;penzion;Hroznová 100/67, 60300 Brno;Brno-střed;;;;;;;;;OSM;;;49.197449;16.568693
+143;Antik apartments;hostel;Jana Uhra 170/12, 60200 Brno;Brno-střed;;;;;;;;;OSM;;;49.202425;16.595557
+144;Anybody Hotel;hotel garni;Zelný trh 293/10, 60200 Brno;Brno-střed;;;20 a méně;10 a méně;12.0;;;https://www.anybody.cz/vitejte;ČSÚ HUZ, OSM;;;49.192104;16.607751
+145;Apartmán Voyages;hotel;Jakubské náměstí 128/6, 60200 Brno;Brno-střed;;;;;;+420 722 275 337;;https://www.vcentrubrna.cz/;OSM;;;49.197024;16.608623
+146;Apartmánový Dům Centrum;apartmány;Běhounská 115/4, 60200 Brno;Brno-střed;;;21 až 50;11 až 25;35.0;;;;ČSÚ HUZ, OSM;;;49.195939;16.609077
+147;Apartmánový Dům U Tomana;apartmány;náměstí Svobody 93/22, 60200 Brno;Brno-střed;;;21 až 50;11 až 25;35.0;+ 420 602 615 815;rezervace@utomana.cz;https://www.utomana.cz/index.php/cz/u-tomana;ČSÚ HUZ, OSM;U Tomana;pokojů (OSM): 5;49.195228;16.607127
+148;Apartmány Arte;apartmány;náměstí Svobody 74/10, 60200 Brno;Brno-střed;;;20 a méně;10 a méně;12.0;;;;ČSÚ HUZ;;;49.194691;16.60892
+149;Apartmány Kopečná;apartmány;Kopečná 938/3, 60200 Brno;Brno-střed;;;20 a méně;10 a méně;12.0;+420 722 275 337;;https://www.vcentrubrna.cz/;ČSÚ HUZ, OSM;;;49.189895;16.605859
+150;Augustin;kolej / domov mládeže / internát;Jaselská 1033/16b, 60200 Brno;Brno-střed;;;;;;;;;OSM;;;49.199228;16.600391
+151;BERMONI UBYTOVÁNÍ BRNO;ubytovna;Hybešova 307/59, 60200 Brno;Brno-střed;;;;;;608 055 354;;;katalog zivefirmy.cz;;;49.189058;16.59938
+152;Best Place And Comfort Apartments;apartmány;náměstí Svobody 74/10, 60200 Brno;Brno-střed;;;20 a méně;10 a méně;12.0;;;;ČSÚ HUZ;;;49.194691;16.60892
+153;Best Western Premier Hotel;hotel ****;Husova 200/16, 60200 Brno;Brno-střed;;;201 a více;101 a více;250.0;+420 542 122 111;reservation@hotelinternational.cz;https://www.hotelinternational.cz/;ČSÚ HUZ, OSM;International;hvězdy: 4;49.195012;16.605497
+154;Botanica;hotel;Hlinky 216/28a, 60300 Brno;Brno-střed;;;;;;+420 530 334 330;info@goodnite.cz;https://hotelbotanica.cz/;OSM;;;49.190378;16.59009
+155;Botanická Domov mládeže;kolej / domov mládeže / internát;Botanická 783/16, 60200 Brno;Brno-střed;;;;;;;;;OSM;;;49.204201;16.602973
+156;C7 Studio Industrial;apartmány;Cejl 858/7, 60200 Brno;Brno-střed;;;20 a méně;10 a méně;12.0;;;;ČSÚ HUZ;;;49.197481;16.616272
+157;Clarion Congress Hotel Brno;hotel ****;Dornych 552/3, 60200 Brno;Brno-střed;;;201 a více;101 a více;250.0;+420 543 122 018;;https://www.clarioncongresshotelbrno.com/;ČSÚ HUZ, OSM;;pokojů (OSM): 201;49.190616;16.615188
+158;Courtyard By Mariott Brno;hotel ***;Holandská 1022/12, 63900 Brno;Brno-střed;;;201 a více;101 a více;250.0;+420 515 519 519;;https://www.marriott.com/hotels/travel/brqcy-courtyard-brno/;ČSÚ HUZ, OSM;Hotel Courtyard by Marriott Brno;;49.182274;16.605952
+159;Cyro;hotel;Anenská 9/9, 60200 Brno;Brno-střed;;;;;;;;;OSM;;hvězdy: 3;49.190896;16.602971
+160;Církevní domov mládeže;kolej / domov mládeže / internát;Grohova 107/12, 60200 Brno;Brno-střed;;;;;;;;;OSM;;;49.201098;16.597939
+161;Design Apartments Lužánky;apartmány;Drobného 1836/5, 60200 Brno;Brno-střed;;;21 až 50;11 až 25;35.0;+420 602 710 850;info@design-luzanky.cz;https://design-luzanky.cz;ČSÚ HUZ, OSM;;;49.204578;16.613219
+162;Dům U Pikové 10;penzion;Jakubská 124/7, 60200 Brno;Brno-střed;;;20 a méně;10 a méně;12.0;;;;ČSÚ HUZ, OSM;Dům U pikové desítky;;49.196586;16.607043
+163;EEL accommodation Brno;hotel;Vodní 970/1, 60200 Brno;Brno-střed;;;;;;"+420 775636635; +420 722 275 337";;"http://www.accommodationbrno.cz/; https://www.vcentrubrna.cz/";OSM;Apartmán na Vodní;;49.189612;16.605811
+164;EFI Hotel;hotel ***;Bratislavská 234/52, 60200 Brno;Brno-střed;;;201 a více;51 až 100;250.0;+420 515 555 500;;https://www.efihotel.cz/;ČSÚ HUZ, OSM;;;49.199657;16.620428
+165;EFI SPA;hotel;náměstí 28. října 1903/23, 60200 Brno;Brno-střed;;;;;;;;https://www.efihotel.cz/efispahotel;OSM;;;49.201885;16.613974
+166;Euro Apartments;apartmány;Křenová 274/75, 60200 Brno;Brno-střed;;;;;;;;;OSM;;;49.19138;16.62568
+167;Fairhotel;hotel ****;Rybářská 202/19, 60300 Brno;Brno-střed;;;21 až 50;26 až 50;35.0;+420 530 513 560;;https://www.fairhotel.cz/;ČSÚ HUZ, OSM;;;49.185853;16.587145
+168;Grand Palace Brno;hotel *****;Šilingrovo náměstí 265/2, 60200 Brno;Brno-střed;;;201 a více;101 a více;250.0;;;https://www.grandpalace.cz/;ČSÚ HUZ, OSM;;hvězdy: 5;49.192236;16.605569
+169;Grandhotel Brno;hotel ****;Benešova 605/18, 60200 Brno;Brno-střed;;;201 a více;101 a více;250.0;+420 542 518 111;reservation@grandhotelbrno.cz;https://grandhotelbrno.cz/;ČSÚ HUZ, OSM;;hvězdy: 4;49.192681;16.613054
+170;Hostel Eleven;turistická ubytovna;Dominikánská 347/11, 60200 Brno;Brno-střed;;;21 až 50;10 a méně;35.0;+420734622338;info@hosteleleven.com;https://www.hosteleleven.com/;ČSÚ HUZ, OSM;;;49.193126;16.606315
+171;Hostel Franz Kafka Špitál;penzion;Koliště 71/43, 60200 Brno;Brno-střed;;;51 až 100;11 až 25;75.0;+420 602 580 796;husova10z@gmail.com;https://franzkafkaspital.cz/;ČSÚ HUZ, OSM;;;49.197621;16.614789
+172;Hostel Mitte;hostel;Panská 362/11, 60200 Brno;Brno-střed;;;20 a méně;10 a méně;12.0;;;https://www.hostelmitte.com/;ČSÚ HUZ, OSM;;;49.193406;16.607929
+173;Hostel U Minoritů;turistická ubytovna;Minoritská 473/10, 60200 Brno;Brno-střed;;;21 až 50;10 a méně;35.0;+420 775 534 538;;https://www.hosteluminoritu.cz/;ČSÚ HUZ, OSM;;;49.1939;16.610976
+174;Hotel & Apartments Jacob Brno;hotel ***;Jakubské náměstí 129/7, 60200 Brno;Brno-střed;;;51 až 100;11 až 25;75.0;+420 722 275 337;;"https://www.hosteljacob.cz/; https://www.vcentrubrna.cz/";ČSÚ HUZ, OSM;Apartmán Jakubské nám.;;49.197054;16.608857
+175;Hotel 7 Nights;hotel;Václavská 930/18a, 60300 Brno;Brno-střed;;;;;;;;http://www.7nights.cz/home_en/;OSM;;;49.189532;16.59541
+176;Hotel Amphone;hotel ***;třída Kpt. Jaroše 1942/29, 60200 Brno;Brno-střed;;;101 až 200;51 až 100;150.0;+420 545 428 310;;;ČSÚ HUZ, OSM;;hvězdy: 3;49.202897;16.610369
+177;Hotel Atomový Kryt 10-Z;penzion;Husova, 60200 Brno;Brno-střed;;;101 až 200;11 až 25;150.0;;husova10Z@gmail.com;https://10-z.cz/;ČSÚ HUZ, OSM;10-Z;;49.194016;16.604423
+178;Hotel Avion;hotel ***;Česká 150/20, 60200 Brno;Brno-střed;;;51 až 100;26 až 50;75.0;+420 515 919 701;;https://www.avion-hotel.cz;ČSÚ HUZ, OSM;;;49.196775;16.606144
+179;Hotel Continental;hotel ****;Kounicova 680/6, 60200 Brno;Brno-střed;;;201 a více;101 a více;250.0;+420 541 519 305;;;ČSÚ HUZ, OSM;;;49.20058;16.604657
+180;Hotel Europa;hotel ***;třída Kpt. Jaroše 1941/27, 60200 Brno;Brno-střed;;;51 až 100;26 až 50;75.0;;;;ČSÚ HUZ, OSM;;;49.202752;16.610365
+181;Hotel Garni;hotel;Vinařská 470/5c, 60300 Brno;Brno-střed;;;;;;;;;OSM;;;49.192993;16.579067
+182;Hotel Grandezza;hotel ****;Zelný trh 314/2, 60200 Brno;Brno-střed;;;101 až 200;51 až 100;150.0;"+420542106010;+420603888789";info@grandezzahotel.cz;https://www.grandezzahotel.com/;ČSÚ HUZ, OSM;;;49.192428;16.609704
+183;Hotel Omega;hotel ***;Křídlovická 333/19b, 60300 Brno;Brno-střed;;;21 až 50;11 až 25;35.0;;;;ČSÚ HUZ, OSM;;;49.18822;16.598994
+184;Hotel Passage;hotel ****;Lidická 702/23, 60200 Brno;Brno-střed;;;201 a více;101 a více;250.0;;;https://www.hotelpassage.eu/en/;ČSÚ HUZ, OSM;;;49.202126;16.606956
+185;Hotel Pegas;hotel ****;Jakubská 120/4, 60200 Brno;Brno-střed;;;21 až 50;11 až 25;35.0;;;https://hotelpegas.com;ČSÚ HUZ, OSM;;;49.196141;16.607239
+186;Hotel Pyramida;hotel **;Zahradnická 298/19, 60300 Brno;Brno-střed;;;21 až 50;11 až 25;35.0;;;https://www.goodnite.cz/;ČSÚ HUZ, OSM;Hotel Riverside;;49.186694;16.598175
+187;Hotel Royal Ricc;hotel ****;Starobrněnská 338/10, 60200 Brno;Brno-střed;;;51 až 100;26 až 50;75.0;+420 542 219 262;;https://www.royalricc.cz/;ČSÚ HUZ, OSM;;hvězdy: 4;49.192676;16.607151
+188;Hotel Sharingham;hotel ***;Vídeňská 223/1, 63900 Brno;Brno-střed;;;51 až 100;11 až 25;75.0;+420 539 049 111;;https://www.sharingham.cz/;ČSÚ HUZ, OSM;;hvězdy: 3;49.186113;16.595468
+189;Hotel Slavia;hotel ****;Solniční 243/15, 60200 Brno;Brno-střed;;;101 až 200;51 až 100;150.0;+420 542 321 249;;https://www.slaviabrno.cz/;ČSÚ HUZ, OSM;;hvězdy: 4;49.196366;16.604899
+190;Hotel Voro;hotel;Křížkovského 488/49, 60300 Brno;Brno-střed;;;;;;420 543 142 035;rezervace.voro@orea.cz;https://www.orea.cz/hotel-voro;OSM;;pokojů (OSM): 110;49.184825;16.583483
+191;IVU Centrum Astorka;ostatní HUZ;Novobranská 691/3, 60200 Brno;Brno-střed;;;101 až 200;51 až 100;150.0;;;;ČSÚ HUZ;;;49.194774;16.613233
+192;Industrial Lofts Centrum;apartmány;Cejl 858/7, 60200 Brno;Brno-střed;;;21 až 50;11 až 25;35.0;;;;ČSÚ HUZ;;;49.197481;16.616272
+193;Internesto Apartments Downtown A Špilberk;penzion;Veselá 164/14, 60200 Brno;Brno-střed;30.0;OSM;51 až 100;11 až 25;75.0;+420 605 287 127;;https://www.internesto.com/room/34;ČSÚ HUZ, OSM;internesto.com;rozpor: OSM uvádí 30 lůžek, ČSÚ pásmo 51 až 100 (pro součet použito pásmo ČSÚ);49.195638;16.606212
+194;Internesto Brno Hub;penzion;Vlhká 948/24, 60200 Brno;Brno-střed;;;;;;;;;OSM;;;49.194476;16.617827
+195;Internát Tučkova;kolej / domov mládeže / internát;Tučkova 964/23, 60200 Brno;Brno-střed;;;201 a více;101 a více;250.0;;;;ČSÚ HUZ;;;49.208054;16.597007
+196;John Galt;hostel;Novobranská 550/4, 60200 Brno;Brno-střed;;;;;;;;;OSM;;;49.194529;16.612719
+197;Klafé Bed and Breakfast;penzion;Klácelova 281/1a, 60200 Brno;Brno-střed;;;;;;;;;OSM;;;49.200769;16.582975
+198;Koleje Klácelova (MU);vysokoškolská kolej;Klácelova 282/2, 60200 Brno;Brno-střed;313.0;web skm.muni.cz;;;313.0;;;;web skm.muni.cz, OSM;Vysokoškolské koleje Klácelova;;49.200943;16.582528
+199;Koleje Veveří (MU);vysokoškolská kolej;Veveří 471/29, 60200 Brno;Brno-střed;74.0;web skm.muni.cz;;;74.0;;koleje.veveri@skm.muni.cz;https://www.skm.muni.cz/ubytovani/koleje-muni/koleje-veveri;web skm.muni.cz, OSM;Vysokoškolské koleje Veveří;;49.200897;16.599835
+200;Koleje nám. Míru (MU);vysokoškolská kolej;náměstí Míru 376/4, 60200 Brno;Brno-střed;248.0;web skm.muni.cz;;;248.0;549 492 738;koleje.nam.miru@skm.muni.cz;;web skm.muni.cz, OSM;Vysokoškolské koleje nám. Míru;;49.20227;16.580861
+201;Masarykova N°30;ostatní HUZ;Kapucínské náměstí 307/15, 60200 Brno;Brno-střed;;;21 až 50;11 až 25;35.0;;;;ČSÚ HUZ;;;49.191747;16.610389
+202;Masarykův Studentský Domov;kolej / domov mládeže / internát;Cihlářská 604/21, 60200 Brno;Brno-střed;;;101 až 200;26 až 50;150.0;;;;ČSÚ HUZ;;;49.204689;16.602916
+203;Morávka;hotel;Bidláky 781/2, 63900 Brno;Brno-střed;;;;;;;;;OSM;;;49.176141;16.604191
+204;NSL lidé s.r.o.;ubytovna;Cejl 82/58, 60200 Brno;Brno-střed;;;;;;603 498 994;;;katalog zivefirmy.cz;;;49.198973;16.623599
+205;Nika Centrum;hotel ***;Lipová 449/24, 60200 Brno;Brno-střed;;;21 až 50;11 až 25;35.0;;;;ČSÚ HUZ;;;49.194742;16.577029
+206;Noclehárna – Centrum sociálních služeb Josefa Korbela (Armáda spásy);noclehárna (sociální služba);Mlýnská 316/25, 60200 Brno;Brno-střed;42.0;Analýza ETHOS 2025;;;42.0;;;;Analýza ETHOS 2025;;;49.190228;16.618677
+207;Noclehárna – Dům sociální prevence (Centrum sociálních služeb, p. o.);noclehárna (sociální služba);Podnásepní 384/20, 60200 Brno;Brno-střed;50.0;Analýza ETHOS 2025;;;50.0;;;;Analýza ETHOS 2025;;;49.193719;16.624371
+208;Noclehárna – Městské středisko krizové sociální pomoci (Centrum sociálních služeb, p. o.);noclehárna (sociální služba);Masná 134/3b, 60200 Brno;Brno-střed;50.0;Analýza ETHOS 2025;;;50.0;;;;Analýza ETHOS 2025;;;49.189054;16.626337
+209;Národní Centrum Ošetřovatelství NZO;ostatní HUZ;Vinařská 965/6, 60300 Brno;Brno-střed;;;201 a více;101 a více;250.0;543 559 151;;www.nconzo.cz;ČSÚ HUZ, katalog zivefirmy.cz;Národní centrum ošetřovatelství a nelékařských zdravotnických oborů;;49.191903;16.583588
+210;Orea Congress Hotel Brno;hotel ****;Křížkovského 458/47, 60300 Brno;Brno-střed;;;201 a více;101 a více;250.0;;;;ČSÚ HUZ, OSM;;hvězdy: 4;49.185748;16.585379
+211;Ossko, s.r.o.;hotel;Hlinky 134/66, 60300 Brno;Brno-střed;;;;;;603 513 167;;;OSM;;;49.189839;16.584861
+212;Pension U Heligonky;penzion;Radlas 94/5, 60200 Brno;Brno-střed;;;21 až 50;11 až 25;35.0;+420 545 214 918;info@uheligonky.cz;https://www.uheligonky.cz/;ČSÚ HUZ, OSM;;;49.197948;16.624658
+213;Penzion Dvořákova;penzion;Dvořákova 24/1, 60200 Brno;Brno-střed;;;21 až 50;11 až 25;35.0;;;https://www.penziondvorakova.cz/;ČSÚ HUZ, OSM;Penzion Na Dvořákové;;49.195922;16.609838
+214;Penzion Integrity;penzion;Hlinky 50/128, 60300 Brno;Brno-střed;;;21 až 50;11 až 25;35.0;;;;ČSÚ HUZ, OSM;;;49.191331;16.577961
+215;Penzion Locanda;penzion;Hlinky 36/94, 60300 Brno;Brno-střed;;;20 a méně;10 a méně;12.0;;;;ČSÚ HUZ, OSM;;;49.190248;16.582299
+216;Penzion Placzek;penzion;Minoritská 470/4, 60200 Brno;Brno-střed;;;;;;+420 602 205 555;penzion@penzionplaczek.cz;http://www.penzionplaczek.cz/;OSM;;;49.19405;16.610717
+217;Penzion Zahrada CČSH;penzion;Lipová 166/26, 60200 Brno;Brno-střed;;;21 až 50;11 až 25;35.0;;;;ČSÚ HUZ, OSM;Zahrada;;49.194034;16.576534
+218;Penzion na Starém Brně;penzion;Mendlovo náměstí 907/1a, 60300 Brno;Brno-střed;;;;;;+420 543 247 872;;https://www.penzion-brno.com/;OSM;;;49.192286;16.594268
+219;Quality Hotel Brno Exhibition Centre;hotel ****;Křížkovského 496/20, 60300 Brno;Brno-střed;;;201 a více;101 a více;250.0;420 543 122 111;reception.qbex@q-hotels.cz;https://www.qualityhotelbrnoexhibitioncentre.com/;ČSÚ HUZ, OSM;;"pokojů (OSM): 200; hvězdy: 4; pokojů (OSM): 200";49.184397;16.58054
+220;SVOMI-TRADING s.r.o.;ubytovna;Křenová 292/12, 60200 Brno;Brno-střed;;;;;;"777 945 625; 602 718 599";;www.svomi-ubytovani.cz;katalog zivefirmy.cz;UBYTOVNA ABC;;49.191606;16.616085
+221;Satyam Pension & Restaurant;penzion;Křížkovského 300/33, 60300 Brno;Brno-střed;;;20 a méně;10 a méně;12.0;+420 530 334 330;;https://goodnite.cz/stay/expo-dream-guesthouse-brno;ČSÚ HUZ, OSM;Expo Dream;;49.186923;16.586691
+222;Starobrněnská ubytovna;hostel;Hybešova 437/46, 60200 Brno;Brno-střed;;;;;;;;;OSM;;;49.189269;16.599218
+223;Ubytovna Brno;hostel;Horní 169/19, 63900 Brno;Brno-střed;;;;;;543 555 100;;https://www.ubytovnabrno.cz;OSM, katalog zivefirmy.cz;HOTEL BRNO A UBYTOVNA;;49.175263;16.592356
+224;Ubytovna Havlenova;ubytovna (dlouhodobé ubytování);Havlenova 54/16, 63900 Brno;Brno-střed;122.0;Analýza ETHOS 2025;;;122.0;533 432 111;;www.imos-facility.cz;Analýza ETHOS 2025, katalog zivefirmy.cz;;;49.180197;16.596778
+225;Ubytovna Moravan;ubytovna (dlouhodobé ubytování);Podnásepní 375/1, 60200 Brno;Brno-střed;70.0;Analýza ETHOS 2025;;;70.0;604 507 030;;;Analýza ETHOS 2025, OSM, katalog zivefirmy.cz;;;49.193891;16.624552
+226;Ubytovna POHODA;ubytovna (dlouhodobé ubytování);Cejl 837/10a, 60200 Brno;Brno-střed;100.0;Analýza ETHOS 2025;;;100.0;;;;Analýza ETHOS 2025, OSM;;;49.195711;16.618056
+227;Ubytovna Radlas;ubytovna (dlouhodobé ubytování);Radlas 905/5b, 60200 Brno;Brno-střed;40.0;Analýza ETHOS 2025;;;40.0;;;;Analýza ETHOS 2025, OSM;Radlas.cz ubytovna;;49.198146;16.624394
+228;Ubytovny Brno;ubytovna (dlouhodobé ubytování);Podnásepní 377/4, 60200 Brno;Brno-střed;;;;;;;;;Analýza ETHOS 2025;;;49.194264;16.622768
+229;VV Hotel Garni;hotel garni;Mlýnská 495/8A, 60200 Brno;Brno-střed;;;20 a méně;10 a méně;12.0;;;;ČSÚ HUZ;;;49.190813;16.616043
+230;VŠ Koleje Tvrdého;vysokoškolská kolej;Tvrdého 501/5, 60200 Brno;Brno-střed;298.0;web skm.muni.cz;201 a více;101 a více;298.0;549 492 722;koleje.tvrdeho@skm.muni.cz;;ČSÚ HUZ, web skm.muni.cz, OSM;Koleje Tvrdého (MU) | Vysokoškolské koleje Tvrdého;;49.196897;16.593407
+231;VŠ Koleje Vinařská;vysokoškolská kolej;Vinařská 499/5, 60300 Brno;Brno-střed;1233.0;web skm.muni.cz;201 a více;101 a více;1233.0;549 492 711;koleje.vinarska@skm.muni.cz;https://www.skm.muni.cz/kolej/vinarska;ČSÚ HUZ, web skm.muni.cz, OSM;Koleje Vinařská (MU) | Vysokoškolské koleje Vinařská, Masarykova univerzita;;49.192132;16.581557
+232;Wake Up Hostel;hostel;Křenová 290/8, 60200 Brno;Brno-střed;;;21 až 50;10 a méně;35.0;604702199;;https://www.wakeuphostel.cz/;ČSÚ HUZ, OSM;Wake Up Wellness Hostel;;49.191475;16.615688
+233;Penzion U Elišky;penzion;Elišky Krásnohorské 753/51, 61800 Brno;Brno-Černovice;;;20 a méně;10 a méně;12.0;775 977 577;;www.penzionuelisky.cz;ČSÚ HUZ, katalog zivefirmy.cz;PENZION U ELIŠKY-UBYTOVNA JARDA;;49.1849;16.633595
+234;Ubytovna Stella;hostel;Tržní 144/5, 61800 Brno;Brno-Černovice;;;;;;;;;OSM;;;49.190422;16.630795
+235;Ubytovna – Ekostavby Invest s.r.o.;ubytovna (dlouhodobé ubytování);U Svitavy 1077/2, 61800 Brno;Brno-Černovice;38.0;Analýza ETHOS 2025;;;38.0;;;;Analýza ETHOS 2025;;;49.17409;16.633762
+236;Ubytovna Ječná;ubytovna (dlouhodobé ubytování);Ječná 1225/26, 62100 Brno;Brno-Řečkovice a Mokrá Hora;70.0;Analýza ETHOS 2025;;;70.0;549271298;;http://www.buildingcz.cz;Analýza ETHOS 2025, OSM;Building cz s.r.o. | Ubytovna;;49.242678;16.579699
+237;Apartmán Brno;penzion;Tábor 882/9, 61600 Brno;Brno-Žabovřesky;12.0;OSM;;;12.0;+420 778 753 136;rezervace@1apartman-brno.cz;http://www.1apartman-brno.cz/;OSM;;"pokojů (OSM): 5; hvězdy: 3";49.211054;16.587254
+238;Hotel Kozák;hotel ****;Horova 1622/30, 61600 Brno;Brno-Žabovřesky;;;51 až 100;11 až 25;75.0;;;;ČSÚ HUZ, OSM;;;49.213915;16.574318
+239;Hotel Sono Centrum;hotel ****;Veveří 3219/113, 61600 Brno;Brno-Žabovřesky;;;51 až 100;26 až 50;75.0;;;https://www.sono.cz/;ČSÚ HUZ, OSM;;;49.209531;16.58867
+240;Kaunicovy Studentské Koleje;kolej / domov mládeže / internát;Králova 643/45, 61600 Brno;Brno-Žabovřesky;;;21 až 50;11 až 25;35.0;;;;ČSÚ HUZ;;;49.208185;16.582333
+241;Kounicovy koleje;kolej / domov mládeže / internát;Mučednická 1332/37, 61600 Brno;Brno-Žabovřesky;;;;;;;;;OSM;;;49.20763;16.582987
+242;Lighthouse-apartmány v Žabinách;apartmány;Královopolská 3285/139a, 61200 Brno;Brno-Žabovřesky;;;;;;;;;OSM;;;49.220733;16.581454
+243;Pension Nicol;penzion;Stránského 1283/14a, 61600 Brno;Brno-Žabovřesky;;;;;;;;;OSM;;;49.213646;16.569131
+244;Penzion Černá;penzion;Minská 261/23, 61600 Brno;Brno-Žabovřesky;;;;;;;;;OSM;;;49.210594;16.585114
+245;GRID Hotel;hotel ****;Ostrovačická 936/65, 64100 Brno;Brno-Žebětín;;;101 až 200;51 až 100;150.0;;;;ČSÚ HUZ, OSM;;;49.204439;16.447204
+246;Pension Eliot;penzion;Kohoutovická 177/117, 64100 Brno;Brno-Žebětín;;;21 až 50;11 až 25;35.0;;;;ČSÚ HUZ, OSM;;;49.210614;16.503285
+247;Penzion Cihelna;penzion;Klobouček 296/2, 64100 Brno;Brno-Žebětín;;;20 a méně;10 a méně;12.0;;;;ČSÚ HUZ;;;49.208973;16.484744
+248;Žebětínský Dvůr;hotel ***;Křivánkovo náměstí 641/33a, 64100 Brno;Brno-Žebětín;;;101 až 200;51 až 100;150.0;;;;ČSÚ HUZ;;;49.207549;16.487517
+249;Albellus;hotel;Rokycanova 4358/21, 61500 Brno;Brno-Židenice;;;;;;;;;OSM;;;49.199801;16.64216
+250;Hotel Lazaretní Brno;ubytovna (dlouhodobé ubytování);Lazaretní 902/6, 61500 Brno;Brno-Židenice;32.0;Analýza ETHOS 2025;101 až 200;26 až 50;150.0;+420 608 595 634;;https://hotel-lazaretni.cz/;ČSÚ HUZ, Analýza ETHOS 2025, OSM;;"pokojů (OSM): 30; rozpor: Analýza ETHOS 2025 uvádí 32 lůžek, ČSÚ pásmo 101 až 200 (pro součet použito pásmo ČSÚ)";49.202841;16.632926
+251;Máma;hostel;Gebauerova 588/6, 61500 Brno;Brno-Židenice;;;;;;;;;OSM;;;49.200735;16.637814
+252;Noclehárna pro lidi bez domova (Diecézní charita Brno);noclehárna (sociální služba);Táborská 684/190, 61500 Brno;Brno-Židenice;34.0;Analýza ETHOS 2025;;;34.0;;;;Analýza ETHOS 2025;;;49.193476;16.638686
+253;PENZION LUCIE;ubytovna;Šámalova 1537/60a, 61500 Brno;Brno-Židenice;;;;;;548 216 696;;www.ubytovani-lucie.cz;katalog zivefirmy.cz;;;49.196095;16.636526
+254;Penzion Janka;penzion;Vaníčkova 585/34, 61500 Brno;Brno-Židenice;;;20 a méně;10 a méně;12.0;;;;ČSÚ HUZ;;;49.197463;16.631183
+255;Penzion Slunce;penzion;Podpísečná 2988/6, 61500 Brno;Brno-Židenice;;;20 a méně;11 až 25;12.0;;;;ČSÚ HUZ;;;49.198225;16.646625
+256;Penzion U Doležalů;penzion;Buzkova 1904/44, 61500 Brno;Brno-Židenice;;;;;;;;;OSM;;;49.192147;16.641201
+257;Penzion U Holubů;penzion;Táborská 274/254, 61500 Brno;Brno-Židenice;;;21 až 50;10 a méně;35.0;;;;ČSÚ HUZ;;;49.192801;16.633258
+258;Ubytovna Ekopon;ubytovna (dlouhodobé ubytování);Šámalova 4299/64, 61500 Brno;Brno-Židenice;60.0;Analýza ETHOS 2025;;;60.0;;;;Analýza ETHOS 2025;;;49.197635;16.633137
+259;Ubytovna LUCIE;ubytovna (dlouhodobé ubytování);Filipínského 1517/61, 61500 Brno;Brno-Židenice;30.0;Analýza ETHOS 2025;;;30.0;;;;Analýza ETHOS 2025, OSM;;;49.196735;16.634033
+260;Ubytovna Rokytova;ubytovna (dlouhodobé ubytování);Rokytova 3949/28, 61500 Brno;Brno-Židenice;25.0;Analýza ETHOS 2025;;;25.0;;;;Analýza ETHOS 2025;;;49.206324;16.647174
+261;Ubytovna Táborská;ubytovna (dlouhodobé ubytování);Táborská 186/163, 61500 Brno;Brno-Židenice;7.0;Analýza ETHOS 2025;;;7.0;;;;Analýza ETHOS 2025;;;49.193313;16.63879
+262;Ubytovna při TJ Sokol Brno – Židenice;ubytovna (dlouhodobé ubytování);Gajdošova 1300/22, 61500 Brno;Brno-Židenice;8.0;Analýza ETHOS 2025;;;8.0;;;;Analýza ETHOS 2025;;;49.200916;16.643716
+263;Ubytování Šámalova;ubytovna (dlouhodobé ubytování);Šámalova 1130/62, 61500 Brno;Brno-Židenice;20.0;Analýza ETHOS 2025;;;20.0;;;;Analýza ETHOS 2025, OSM;Ubytování Šámalka;;49.196942;16.633514
+264;KOPR UBYTOVACÍ SLUŽBY;ubytovna;Sokolova 23/51, Brno;neověřeno (adresu se nepodařilo dohledat);;;;;;731 056 856;;www.brno-ubytovani.wz.cz;katalog zivefirmy.cz;;;;

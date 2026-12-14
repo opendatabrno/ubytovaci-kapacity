@@ -4,24 +4,24 @@ Stav dat k 14. 12. 2026 · aktualizuje se automaticky jednou měsíčně · [int
 
 ## Účel a rozsah
 
-Na administrativním území statutárního města Brna je evidováno **263 ubytovacích zařízení s odhadem kolem 25 100 lůžek**. Přehled slouží jako podklad pro krizové situace, například přírodní katastrofu nebo migrační vlnu.
+Na administrativním území statutárního města Brna je evidováno **264 ubytovacích zařízení s odhadem kolem 25 100 lůžek**. Přehled slouží jako podklad pro krizové situace, například přírodní katastrofu nebo migrační vlnu.
 
 Databáze zahrnuje hotely, penziony, hostely, apartmány, ubytovny, vysokoškolské koleje, domovy mládeže a noclehárny ve všech 29 městských částech. Kempy, stání pro karavany a chaty jsou vynechány. Záznamy z devíti zdrojů byly sloučeny, duplicity odstraněny podle adresy z RÚIAN, blízkosti a podobnosti názvu.
 
 ## Hlavní výsledky
 
-Vysokoškolské koleje tvoří 52 % odhadovaných lůžek, druhou velkou skupinou jsou hotely. Přesný počet lůžek je znám u 59 zařízení (15 680 lůžek), u 122 jen pásmo ČSÚ a u 82 chybí.
+Vysokoškolské koleje tvoří 52 % odhadovaných lůžek, druhou velkou skupinou jsou hotely. Přesný počet lůžek je znám u 59 zařízení (15 680 lůžek), u 122 jen pásmo ČSÚ a u 83 chybí.
 
 | Druh zařízení | Zařízení | Lůžka (odhad) | Bez údaje o kapacitě |
 |---|--:|--:|--:|
 | Vysokoškolské koleje | 17 | 13 089 | 0 |
 | Hotely a motely | 79 | 6 521 | 23 |
-| Ubytovny | 56 | 2 807 | 17 |
+| Ubytovny | 57 | 2 807 | 18 |
 | Penziony | 66 | 1 160 | 22 |
 | Apartmány, hostely, ostatní | 30 | 775 | 14 |
 | Domovy mládeže a internáty | 11 | 620 | 6 |
 | Noclehárny | 4 | 176 | 0 |
-| **Celkem** | **263** | **25 148** | **82** |
+| **Celkem** | **264** | **25 148** | **83** |
 
 Odhad lůžek je přesná kapacita, jinak střed pásma ČSÚ. Nejvíc lůžek mají městské části Brno-Královo Pole (asi 9 500) a Brno-střed (asi 7 900). Kontakt je k dispozici u 93 zařízení (telefon), 33 (e-mail) a 104 (web).
 

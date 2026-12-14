@@ -163,11 +163,12 @@ N=len(recs); par=list(range(N))
 def find(i):
     while par[i]!=i: par[i]=par[par[i]]; i=par[i]
     return i
-HARD=[{'w'} if recs[i]['zdroj'].startswith('web') else {'c'} if recs[i]['zdroj']=='ČSÚ HUZ' else set() for i in range(N)]
+HARD=[{'w'} if recs[i]['zdroj'].startswith('web') else {'c'} if recs[i]['zdroj']=='ČSÚ HUZ' else {'e'} if recs[i]['zdroj']=='Analýza ETHOS 2025' else set() for i in range(N)]
 def uni(i,j):
     a,b=find(i),find(j)
     if a==b: return
-    if HARD[a]&HARD[b]: return   # nikdy nespojovat dva různé záznamy ČSÚ ani dvě různé koleje z webů
+    if HARD[a]&HARD[b]&{'w','c'}: return   # nikdy nespojovat dva různé záznamy ČSÚ ani dvě různé koleje z webů
+    if ('w' in HARD[a] and 'e' in HARD[b]) or ('e' in HARD[a] and 'w' in HARD[b]): return   # kolej z webu není ubytovna z ETHOS
     par[a]=b; HARD[b]=HARD[a]|HARD[b]
 GENERIC={'Analýza ETHOS 2025','katalog zivefirmy.cz'}
 for i in range(N):
