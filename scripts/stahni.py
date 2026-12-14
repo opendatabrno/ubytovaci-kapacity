@@ -27,7 +27,7 @@ OVERPASS = ['https://overpass-api.de/api/interpreter',
             'https://overpass.kumi.systems/api/interpreter',
             'https://overpass.private.coffee/api/interpreter']
 OVERPASS_QL = """[out:json][timeout:300];
-area["ref:ruian:municipality"="582786"]->.a;
+area["boundary"="administrative"]["admin_level"="8"]["name"="Brno"]->.a;
 (
   nwr["tourism"~"^(hotel|guest_house|hostel|motel|apartment|chalet)$"](area.a);
   nwr["building"~"^(hotel|dormitory)$"](area.a);
@@ -132,7 +132,7 @@ def osm():
         feats.append({'type': 'Feature', 'properties': props,
                       'geometry': {'type': 'Point', 'coordinates': [round(lon, 7), round(lat, 7)]}})
     if len(feats) < 200:
-        raise RuntimeError(f'Overpass vrátil jen {len(feats)} objektů')
+        raise RuntimeError(f'Overpass vrátil jen {len(feats)} objektů ({d.get("remark", "")})')
     feats.sort(key=lambda f: f['properties']['@id'])
     with open(os.path.join(Z, 'osm.geojson'), 'w', encoding='utf-8') as f:
         json.dump({'type': 'FeatureCollection', 'osm_base': d.get('osm3s', {}).get('timestamp_osm_base'),
