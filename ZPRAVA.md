@@ -38,7 +38,7 @@ Odhad lůžek je přesná kapacita, jinak střed pásma ČSÚ. Nejvíc lůžek m
 | Zdroj | Co poskytl | Aktualizace |
 |---|---|---|
 | [ČSÚ – Registr hromadných ubytovacích zařízení, mapová služba HUZ](https://geodata.csu.gov.cz/server/rest/services/Hosted/HUZ_WFL1/FeatureServer/0) | 138 HUZ v Brně: kategorie, adresa, souřadnice, pásma lůžek a pokojů (kempy vynechány) | automaticky – staženo 2026-12-14 |
-| [OpenStreetMap přes Overpass API (© přispěvatelé OpenStreetMap, ODbL)](https://www.openstreetmap.org/) | Názvy, telefony, e-maily, weby, poloha | automaticky – nepodařilo se stáhnout 2026-12-14, použit snímek z 2026-12-14 |
+| [OpenStreetMap přes Overpass API (© přispěvatelé OpenStreetMap, ODbL)](https://www.openstreetmap.org/) | Názvy, telefony, e-maily, weby, poloha | automaticky – staženo 2026-12-14 |
 | [Analýza osob v bytové nouzi na území města Brna dle ETHOS (2025), CC BY 4.0](https://socialnipece.brno.cz/wp-content/uploads/2026/06/Analyza-osob-v-bytove-nouzi-na-uzemi-statutarniho-mesta-Brna-dle-ETHOS-3-1.pdf) | 44 ubytoven s kapacitou (tab. 2), 4 noclehárny (tab. 3) | statický vstup |
 | [Správa kolejí a menz MU – stránky kolejí](https://www.skm.muni.cz/ubytovani/koleje-muni) | Adresy, kapacity, kontakty 9 kolejí | statický vstup |
 | [Koleje a menzy VUT – tabulka kapacit (stav 2015) a výroční zpráva 2024](https://www.kam.vut.cz/skripty/doc.aspx?id=707) | Kapacity kolejí VUT | statický vstup |
