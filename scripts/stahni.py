@@ -12,7 +12,7 @@ Když se zdroj nepodaří stáhnout nebo neprojde kontrolou, ponechá se posledn
 uložený snímek (je v repozitáři) a v stav.json se to poznamená. Adresní místa
 nejsou v repozitáři, jejich selhání proto ukončí běh chybou.
 """
-import json, os, sys, time, datetime
+import json, os, re, sys, time, datetime
 import requests
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -105,12 +105,13 @@ def adresni_mista():
 def osm():
     last = None
     d = None
-    for kolo in range(3):
+    for kolo in range(6):   # Overpass bývá přetížený: zkoušet až ~30 min s rostoucí pauzou
         for url in OVERPASS:
             try:
                 r = requests.post(url, data={'data': OVERPASS_QL}, headers=UA, timeout=360)
                 if r.status_code != 200 or not r.text.lstrip().startswith('{'):
-                    raise RuntimeError(f'HTTP {r.status_code}: {r.text[:200]!r}')
+                    txt = re.sub(r'\s+', ' ', re.sub(r'<[^>]+>', ' ', r.text.split('<body>')[-1]))
+                    raise RuntimeError(f'HTTP {r.status_code}: {txt[:300]}')
                 d = r.json()
                 break
             except Exception as e:  # noqa
@@ -118,7 +119,8 @@ def osm():
                 print(f'  Overpass {url} (kolo {kolo + 1}): {e}', file=sys.stderr)
         if d is not None:
             break
-        time.sleep(90)
+        if kolo < 5:
+            time.sleep(60 * 2 ** kolo // 2)
     if d is None:
         raise RuntimeError(f'Overpass nedostupný: {last}')
     feats = []
