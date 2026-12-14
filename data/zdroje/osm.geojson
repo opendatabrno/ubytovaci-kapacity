@@ -1,6 +1,6 @@
 {
 "type": "FeatureCollection",
-"osm_base": "2026-12-14T12:46:05Z",
+"osm_base": "2026-12-14T12:57:21Z",
 "features": [
 {
 "type": "Feature",
@@ -275,6 +275,21 @@
 {
 "type": "Feature",
 "properties": {
+"operator": "Prygl point s.r.o.",
+"tourism": "caravan_site",
+"@id": "node/12914243773"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.5065924,
+49.2291114
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
 "addr:city": "Brno",
 "addr:housenumber": "61",
 "addr:postcode": "60200",
@@ -315,6 +330,25 @@
 "coordinates": [
 16.6071601,
 49.1964563
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"check_date": "2026-02-19",
+"email": "junacizebetin@seznam.cz",
+"name": "Skautská základna a klubovna Bažantnice Žebětín",
+"phone": "+420606566252",
+"tourism": "wilderness_hut",
+"website": "http://junacizebetin.cz",
+"@id": "node/13580528001"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.4818622,
+49.214728
 ]
 }
 },
@@ -3348,6 +3382,24 @@
 {
 "type": "Feature",
 "properties": {
+"barrier": "fence",
+"fee": "yes",
+"name": "Obora",
+"tourism": "caravan_site",
+"type": "multipolygon",
+"@id": "relation/8315787"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.4766275,
+49.2568031
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
 "description": "Streckenabschnitt Prag - Brünn wird nur einmal am Tag bedient. Hat im nationalen ČSAD-Netzwerk die Nummer 144100.",
 "description:cs": "Sekce Praha - Brno se podává pouze jednou denně. Má číslo 144100 v národní síti ČSAD.",
 "from": "Brno, autobusové nádraží Hotel Grand",
@@ -4524,6 +4576,21 @@
 {
 "type": "Feature",
 "properties": {
+"source": "uhul:wms",
+"tourism": "camp_site",
+"@id": "way/26109179"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.4619756,
+49.2631219
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
 "addr:city": "Brno",
 "addr:housenumber": "327/4a",
 "addr:postcode": "63500",
@@ -4793,6 +4860,28 @@
 "coordinates": [
 16.5953073,
 49.2089541
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"fee": "yes",
+"internet_access": "wlan",
+"internet_access:fee": "no",
+"name": "Stellplatz Brno",
+"opening_hours": "24/7",
+"power_supply": "yes",
+"sanitary_dump_station": "customers",
+"tourism": "caravan_site",
+"website": "https://www.stellplatzbrno.cz/",
+"@id": "way/32340049"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.588054,
+49.1799179
 ]
 }
 },
