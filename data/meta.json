@@ -26,10 +26,10 @@
     },
     {
       "nazev": "ubytovna (dlouhodobé ubytování)",
-      "zarizeni": 44,
+      "zarizeni": 43,
       "luzka_presne": 2373,
       "luzka_odhad": 2702,
-      "bez_kapacity": 8
+      "bez_kapacity": 7
     },
     {
       "nazev": "hotel ***",
@@ -47,10 +47,10 @@
     },
     {
       "nazev": "kolej / domov mládeže / internát",
-      "zarizeni": 10,
+      "zarizeni": 11,
       "luzka_presne": 0,
       "luzka_odhad": 620,
-      "bez_kapacity": 5
+      "bez_kapacity": 6
     },
     {
       "nazev": "ostatní HUZ",
@@ -140,10 +140,10 @@
   "podle_mc": [
     {
       "nazev": "Brno-Královo Pole",
-      "zarizeni": 33,
+      "zarizeni": 32,
       "luzka_presne": 8525,
       "luzka_odhad": 9460,
-      "bez_kapacity": 7
+      "bez_kapacity": 6
     },
     {
       "nazev": "Brno-střed",
@@ -231,10 +231,10 @@
     },
     {
       "nazev": "Brno-Žabovřesky",
-      "zarizeni": 7,
+      "zarizeni": 8,
       "luzka_presne": 12,
       "luzka_odhad": 197,
-      "bez_kapacity": 3
+      "bez_kapacity": 4
     },
     {
       "nazev": "Brno-Chrlice",
@@ -331,8 +331,8 @@
   "zdroje": {
     "osm": {
       "stazeno": "2026-12-14",
-      "zaznamu": 420,
-      "stav": "nepodařilo se stáhnout 2026-12-14, použit snímek z 2026-12-14"
+      "zaznamu": 397,
+      "stav": "aktuální"
     },
     "csu_huz": {
       "stazeno": "2026-12-14",

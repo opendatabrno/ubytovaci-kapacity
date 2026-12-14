@@ -1529,8 +1529,8 @@
 "Telefon": "",
 "E-mail": "",
 "Web": "http://www.kam.vutbr.cz/?p=arpu",
-"Zdroje": "web kam.vutbr.cz (stav 2015), OSM",
-"Další názvy": "Vysokoškolské koleje Purkyňovy",
+"Zdroje": "web kam.vutbr.cz (stav 2015), Analýza ETHOS 2025, OSM",
+"Další názvy": "Ubytovny Brno | Vysokoškolské koleje Purkyňovy",
 "Poznámka": ""
 },
 "geometry": {
@@ -1601,34 +1601,6 @@
 "type": "Feature",
 "properties": {
 "ID": 58,
-"Název": "Ubytovny Brno",
-"Druh zařízení": "ubytovna (dlouhodobé ubytování)",
-"Adresa": "Purkyňova 2736/95b, 61200 Brno",
-"Městská část": "Brno-Královo Pole",
-"Kapacita lůžek (přesná)": null,
-"Zdroj kapacity": "",
-"Kapacita lůžek – pásmo ČSÚ": "",
-"Počet pokojů – pásmo ČSÚ": "",
-"Kapacita pro součty (odhad)": null,
-"Telefon": "",
-"E-mail": "",
-"Web": "",
-"Zdroje": "Analýza ETHOS 2025",
-"Další názvy": "",
-"Poznámka": ""
-},
-"geometry": {
-"type": "Point",
-"coordinates": [
-16.582271,
-49.222833
-]
-}
-},
-{
-"type": "Feature",
-"properties": {
-"ID": 59,
 "Název": "Venia",
 "Druh zařízení": "penzion",
 "Adresa": "Riegrova 1077/27, 61200 Brno",
@@ -1649,14 +1621,14 @@
 "type": "Point",
 "coordinates": [
 16.589693,
-49.226739
+49.22674
 ]
 }
 },
 {
 "type": "Feature",
 "properties": {
-"ID": 60,
+"ID": 59,
 "Název": "mija",
 "Druh zařízení": "penzion",
 "Adresa": "Poděbradova 165/25 , 61200 Brno",
@@ -1684,7 +1656,7 @@
 {
 "type": "Feature",
 "properties": {
-"ID": 61,
+"ID": 60,
 "Název": "mija",
 "Druh zařízení": "penzion",
 "Adresa": "Boženy Němcové 1360/31, 61200 Brno",
@@ -1712,7 +1684,7 @@
 {
 "type": "Feature",
 "properties": {
-"ID": 62,
+"ID": 61,
 "Název": "Hotel Belcredi",
 "Druh zařízení": "hotel ***",
 "Adresa": "Pohankova 34/8, 62800 Brno",
@@ -1740,7 +1712,7 @@
 {
 "type": "Feature",
 "properties": {
-"ID": 63,
+"ID": 62,
 "Název": "Kadlcův Mlýn",
 "Druh zařízení": "penzion",
 "Adresa": "Mariánské údolí 2169/3, 62800 Brno",
@@ -1768,7 +1740,7 @@
 {
 "type": "Feature",
 "properties": {
-"ID": 64,
+"ID": 63,
 "Název": "Pension U Libušky",
 "Druh zařízení": "penzion",
 "Adresa": "náměstí Karla IV. 25/29, 62800 Brno",
@@ -1796,7 +1768,7 @@
 {
 "type": "Feature",
 "properties": {
-"ID": 65,
+"ID": 64,
 "Název": "Ubytovna Hochmanova",
 "Druh zařízení": "ubytovna (dlouhodobé ubytování)",
 "Adresa": "Hochmanova 2470/8, 62800 Brno",
@@ -1824,7 +1796,7 @@
 {
 "type": "Feature",
 "properties": {
-"ID": 66,
+"ID": 65,
 "Název": "Ubytovna Hvězda",
 "Druh zařízení": "ubytovna (dlouhodobé ubytování)",
 "Adresa": "Zaoralova 2833/1a, 62800 Brno",
@@ -1852,7 +1824,7 @@
 {
 "type": "Feature",
 "properties": {
-"ID": 67,
+"ID": 66,
 "Název": "Ubytovna Jedovnická",
 "Druh zařízení": "ubytovna (dlouhodobé ubytování)",
 "Adresa": "Jedovnická 2348/10, 62800 Brno",
@@ -1880,7 +1852,7 @@
 {
 "type": "Feature",
 "properties": {
-"ID": 68,
+"ID": 67,
 "Název": "Ubytovna ROBKA",
 "Druh zařízení": "ubytovna (dlouhodobé ubytování)",
 "Adresa": "Hochmanova 2448/23, 62800 Brno",
@@ -1908,7 +1880,7 @@
 {
 "type": "Feature",
 "properties": {
-"ID": 69,
+"ID": 68,
 "Název": "Ubytovna Šilarova",
 "Druh zařízení": "ubytovna (dlouhodobé ubytování)",
 "Adresa": "Šilarova 1351/2, 62800 Brno",
@@ -1936,7 +1908,7 @@
 {
 "type": "Feature",
 "properties": {
-"ID": 70,
+"ID": 69,
 "Název": "Varadero",
 "Druh zařízení": "penzion",
 "Adresa": "Molákova 2510, 62800 Brno",
@@ -1964,7 +1936,7 @@
 {
 "type": "Feature",
 "properties": {
-"ID": 71,
+"ID": 70,
 "Název": "ZKL Reality Ubytovací Zařízení",
 "Druh zařízení": "ubytovna (dlouhodobé ubytování)",
 "Adresa": "Jedovnická 2346/8, 62800 Brno",
@@ -1992,7 +1964,7 @@
 {
 "type": "Feature",
 "properties": {
-"ID": 72,
+"ID": 71,
 "Název": "ATD invest",
 "Druh zařízení": "hotel",
 "Adresa": "Obřanská 1010/65, 61400 Brno",
@@ -2020,7 +1992,7 @@
 {
 "type": "Feature",
 "properties": {
-"ID": 73,
+"ID": 72,
 "Název": "Hotel Panská Lícha",
 "Druh zařízení": "hotel ***",
 "Adresa": "Panská lícha 632/6, 61400 Brno",
@@ -2048,7 +2020,7 @@
 {
 "type": "Feature",
 "properties": {
-"ID": 74,
+"ID": 73,
 "Název": "Hotel Zannam",
 "Druh zařízení": "hotel ***",
 "Adresa": "Selská 35/74, 61400 Brno",
@@ -2076,7 +2048,7 @@
 {
 "type": "Feature",
 "properties": {
-"ID": 75,
+"ID": 74,
 "Název": "Michal Hack",
 "Druh zařízení": "hostel",
 "Adresa": "Borky 552/23, 61400 Brno",
@@ -2104,7 +2076,7 @@
 {
 "type": "Feature",
 "properties": {
-"ID": 76,
+"ID": 75,
 "Název": "Penzion Hády",
 "Druh zařízení": "penzion",
 "Adresa": "Jarní 27/54, 61400 Brno",
@@ -2132,7 +2104,7 @@
 {
 "type": "Feature",
 "properties": {
-"ID": 77,
+"ID": 76,
 "Název": "Penzion MÁMA",
 "Druh zařízení": "penzion",
 "Adresa": "Mateří 813/16, 61400 Brno",
@@ -2153,14 +2125,14 @@
 "type": "Point",
 "coordinates": [
 16.645124,
-49.2138
+49.213797
 ]
 }
 },
 {
 "type": "Feature",
 "properties": {
-"ID": 78,
+"ID": 77,
 "Název": "Ubytovna AB",
 "Druh zařízení": "ubytovna (dlouhodobé ubytování)",
 "Adresa": "Borky 1011/35, 61400 Brno",
@@ -2188,7 +2160,7 @@
 {
 "type": "Feature",
 "properties": {
-"ID": 79,
+"ID": 78,
 "Název": "Ubytovna Maloměřice",
 "Druh zařízení": "ubytovna (dlouhodobé ubytování)",
 "Adresa": "Podzimní 966/4, 61400 Brno",
@@ -2216,7 +2188,7 @@
 {
 "type": "Feature",
 "properties": {
-"ID": 80,
+"ID": 79,
 "Název": "Ubytovny Brno - TRANSPEX",
 "Druh zařízení": "hostel",
 "Adresa": "Rázusova 617/14, 61400 Brno",
@@ -2244,7 +2216,7 @@
 {
 "type": "Feature",
 "properties": {
-"ID": 81,
+"ID": 80,
 "Název": "Victoria",
 "Druh zařízení": "hotel",
 "Adresa": "Cacovice 970/4, 61400 Brno",
@@ -2272,7 +2244,7 @@
 {
 "type": "Feature",
 "properties": {
-"ID": 82,
+"ID": 81,
 "Název": "Hotel Vista",
 "Druh zařízení": "hotel ****",
 "Adresa": "Hudcova 250/72, 62100 Brno",
@@ -2300,7 +2272,7 @@
 {
 "type": "Feature",
 "properties": {
-"ID": 83,
+"ID": 82,
 "Název": "Pivovarská Restaurace Moravia",
 "Druh zařízení": "penzion",
 "Adresa": "Kytnerova 6/1, 62100 Brno",
@@ -2328,7 +2300,7 @@
 {
 "type": "Feature",
 "properties": {
-"ID": 84,
+"ID": 83,
 "Název": "Prometheus",
 "Druh zařízení": "hotel",
 "Adresa": "Hudcova 367/78, 61200 Brno",
@@ -2356,7 +2328,7 @@
 {
 "type": "Feature",
 "properties": {
-"ID": 85,
+"ID": 84,
 "Název": "Levandule",
 "Druh zařízení": "penzion",
 "Adresa": "Rybnická 541/29, 63400 Brno",
@@ -2384,7 +2356,7 @@
 {
 "type": "Feature",
 "properties": {
-"ID": 86,
+"ID": 85,
 "Název": "Ubytovny Brno",
 "Druh zařízení": "ubytovna (dlouhodobé ubytování)",
 "Adresa": "Rybnická 88/17, 63400 Brno",
@@ -2412,7 +2384,7 @@
 {
 "type": "Feature",
 "properties": {
-"ID": 87,
+"ID": 86,
 "Název": "ACCOM - ubytování Brno",
 "Druh zařízení": "ubytovna",
 "Adresa": "Olomoucká 633/182, 62700 Brno",
@@ -2440,7 +2412,7 @@
 {
 "type": "Feature",
 "properties": {
-"ID": 88,
+"ID": 87,
 "Název": "Elendris - Ubytování u kostela",
 "Druh zařízení": "hotel",
 "Adresa": "Krejčího 550/2, 62700 Brno",
@@ -2468,7 +2440,7 @@
 {
 "type": "Feature",
 "properties": {
-"ID": 89,
+"ID": 88,
 "Název": "Hotel Sluneční Dvůr",
 "Druh zařízení": "hotel ***",
 "Adresa": "Přemyslovo náměstí 1325/26, 62700 Brno",
@@ -2496,7 +2468,7 @@
 {
 "type": "Feature",
 "properties": {
-"ID": 90,
+"ID": 89,
 "Název": "Motel Lazza",
 "Druh zařízení": "motel",
 "Adresa": "Tuřanka 574/34, 62700 Brno",
@@ -2524,7 +2496,7 @@
 {
 "type": "Feature",
 "properties": {
-"ID": 91,
+"ID": 90,
 "Název": "Penzion Stefanie",
 "Druh zařízení": "penzion",
 "Adresa": "Tuřanka 399/46, 62700 Brno",
@@ -2552,7 +2524,7 @@
 {
 "type": "Feature",
 "properties": {
-"ID": 92,
+"ID": 91,
 "Název": "Ubytovna Adra",
 "Druh zařízení": "ubytovna (dlouhodobé ubytování)",
 "Adresa": "Hviezdoslavova 1317/53b, 62700 Brno",
@@ -2580,7 +2552,7 @@
 {
 "type": "Feature",
 "properties": {
-"ID": 93,
+"ID": 92,
 "Název": "Restaurace Cola Transport",
 "Druh zařízení": "penzion",
 "Adresa": "Písníky 409/18, 62000 Brno",
@@ -2608,7 +2580,7 @@
 {
 "type": "Feature",
 "properties": {
-"ID": 94,
+"ID": 93,
 "Název": "Ubytovna",
 "Druh zařízení": "ubytovna",
 "Adresa": "Saidova 19/9, 62000 Brno",
@@ -2636,7 +2608,7 @@
 {
 "type": "Feature",
 "properties": {
-"ID": 95,
+"ID": 94,
 "Název": "Ubytovna Alfa",
 "Druh zařízení": "ubytovna (dlouhodobé ubytování)",
 "Adresa": "Saidova 272/5, 62000 Brno",
@@ -2664,7 +2636,7 @@
 {
 "type": "Feature",
 "properties": {
-"ID": 96,
+"ID": 95,
 "Název": "Ubytovna U Rudy",
 "Druh zařízení": "ubytovna (dlouhodobé ubytování)",
 "Adresa": "Ivanovické náměstí 4/27, 62000 Brno",
@@ -2692,7 +2664,7 @@
 {
 "type": "Feature",
 "properties": {
-"ID": 97,
+"ID": 96,
 "Název": "Ubytovny Brno",
 "Druh zařízení": "ubytovna (dlouhodobé ubytování)",
 "Adresa": "Jahodová 55/28, 62000 Brno",
@@ -2720,7 +2692,7 @@
 {
 "type": "Feature",
 "properties": {
-"ID": 98,
+"ID": 97,
 "Název": "Ariana agentura s.r.o.",
 "Druh zařízení": "ubytovna",
 "Adresa": "Valtická 4118/13, 62800 Brno",
@@ -2748,7 +2720,7 @@
 {
 "type": "Feature",
 "properties": {
-"ID": 99,
+"ID": 98,
 "Název": "Hotel Velká Klajdovka",
 "Druh zařízení": "hotel ***",
 "Adresa": "Jedovnická 3912/7, 62800 Brno",
@@ -2776,7 +2748,7 @@
 {
 "type": "Feature",
 "properties": {
-"ID": 100,
+"ID": 99,
 "Název": "Bed & Breakfast Penzion Brno",
 "Druh zařízení": "penzion",
 "Adresa": "Hněvkovského 187/13, 61700 Brno",
@@ -2804,7 +2776,7 @@
 {
 "type": "Feature",
 "properties": {
-"ID": 101,
+"ID": 100,
 "Název": "CITY Hotel Brno",
 "Druh zařízení": "hotel",
 "Adresa": "Vídeňská 183/124, 61900 Brno",
@@ -2832,7 +2804,7 @@
 {
 "type": "Feature",
 "properties": {
-"ID": 102,
+"ID": 101,
 "Název": "City Apart Hotel Brno",
 "Druh zařízení": "hotel",
 "Adresa": "Komárovské nábřeží 405/2, 61700 Brno",
@@ -2852,15 +2824,15 @@
 "geometry": {
 "type": "Point",
 "coordinates": [
-16.619466,
-49.179046
+16.619464,
+49.179054
 ]
 }
 },
 {
 "type": "Feature",
 "properties": {
-"ID": 103,
+"ID": 102,
 "Název": "Domeq II",
 "Druh zařízení": "hotel",
 "Adresa": "Dornych 487/47c, 61700 Brno",
@@ -2880,15 +2852,15 @@
 "geometry": {
 "type": "Point",
 "coordinates": [
-16.622823,
-49.185339
+16.622808,
+49.185335
 ]
 }
 },
 {
 "type": "Feature",
 "properties": {
-"ID": 104,
+"ID": 103,
 "Název": "Expres Atack",
 "Druh zařízení": "ubytovna (dlouhodobé ubytování)",
 "Adresa": "Černovické nábřeží 423/7, 61800 Brno",
@@ -2916,7 +2888,7 @@
 {
 "type": "Feature",
 "properties": {
-"ID": 105,
+"ID": 104,
 "Název": "Guesthouse Nikol",
 "Druh zařízení": "penzion",
 "Adresa": "Pěšina 363/6, 61900 Brno",
@@ -2944,7 +2916,7 @@
 {
 "type": "Feature",
 "properties": {
-"ID": 106,
+"ID": 105,
 "Název": "H+M Pension",
 "Druh zařízení": "penzion",
 "Adresa": "Staré náměstí 37/37, 61900 Brno",
@@ -2972,7 +2944,7 @@
 {
 "type": "Feature",
 "properties": {
-"ID": 107,
+"ID": 106,
 "Název": "Hotel Bílá Růže",
 "Druh zařízení": "ubytovna (dlouhodobé ubytování)",
 "Adresa": "Svatopetrská 672/26, 61700 Brno",
@@ -3000,7 +2972,7 @@
 {
 "type": "Feature",
 "properties": {
-"ID": 108,
+"ID": 107,
 "Název": "INTERDOOS",
 "Druh zařízení": "ubytovna",
 "Adresa": "Vídeňská 286/116a, 61900 Brno",
@@ -3028,7 +3000,7 @@
 {
 "type": "Feature",
 "properties": {
-"ID": 109,
+"ID": 108,
 "Název": "Koleje Komárov Sladkého (MU)",
 "Druh zařízení": "vysokoškolská kolej",
 "Adresa": "Sladkého 537/13, 61700 Brno",
@@ -3056,7 +3028,7 @@
 {
 "type": "Feature",
 "properties": {
-"ID": 110,
+"ID": 109,
 "Název": "Koleje MUNI - Lomená",
 "Druh zařízení": "kolej / domov mládeže / internát",
 "Adresa": "Lomená 633/48, 61700 Brno",
@@ -3076,7 +3048,7 @@
 "geometry": {
 "type": "Point",
 "coordinates": [
-16.625776,
+16.625775,
 49.173565
 ]
 }
@@ -3084,7 +3056,7 @@
 {
 "type": "Feature",
 "properties": {
-"ID": 111,
+"ID": 110,
 "Název": "Pension Malaník",
 "Druh zařízení": "penzion",
 "Adresa": "Komárovská 351/11, 61700 Brno",
@@ -3104,7 +3076,7 @@
 "geometry": {
 "type": "Point",
 "coordinates": [
-16.619641,
+16.619642,
 49.18106
 ]
 }
@@ -3112,7 +3084,7 @@
 {
 "type": "Feature",
 "properties": {
-"ID": 112,
+"ID": 111,
 "Název": "Penzion U Leopolda",
 "Druh zařízení": "penzion",
 "Adresa": "Jeneweinova 134/49, 61700 Brno",
@@ -3140,7 +3112,7 @@
 {
 "type": "Feature",
 "properties": {
-"ID": 113,
+"ID": 112,
 "Název": "Ubytovna ACCOM",
 "Druh zařízení": "ubytovna (dlouhodobé ubytování)",
 "Adresa": "K terminálu 718/9a, 61900 Brno",
@@ -3168,7 +3140,7 @@
 {
 "type": "Feature",
 "properties": {
-"ID": 114,
+"ID": 113,
 "Název": "Ubytovna ACCOM",
 "Druh zařízení": "ubytovna (dlouhodobé ubytování)",
 "Adresa": "Vídeňská 264/120b, 61900 Brno",
@@ -3196,7 +3168,7 @@
 {
 "type": "Feature",
 "properties": {
-"ID": 115,
+"ID": 114,
 "Název": "Ubytovna ACCOM",
 "Druh zařízení": "ubytovna (dlouhodobé ubytování)",
 "Adresa": "Vídeňská 38/116, 61900 Brno",
@@ -3224,7 +3196,7 @@
 {
 "type": "Feature",
 "properties": {
-"ID": 116,
+"ID": 115,
 "Název": "Ubytovna DAKARE",
 "Druh zařízení": "ubytovna (dlouhodobé ubytování)",
 "Adresa": "Vídeňská 152/117c, 61900 Brno",
@@ -3252,7 +3224,7 @@
 {
 "type": "Feature",
 "properties": {
-"ID": 117,
+"ID": 116,
 "Název": "Ubytovna Lotto",
 "Druh zařízení": "ubytovna (dlouhodobé ubytování)",
 "Adresa": "Moravanská 273/89, 61900 Brno",
@@ -3280,7 +3252,7 @@
 {
 "type": "Feature",
 "properties": {
-"ID": 118,
+"ID": 117,
 "Název": "Ubytovna OLMAN",
 "Druh zařízení": "ubytovna (dlouhodobé ubytování)",
 "Adresa": "Masná 180/7, 60200 Brno",
@@ -3308,7 +3280,7 @@
 {
 "type": "Feature",
 "properties": {
-"ID": 119,
+"ID": 118,
 "Název": "Ubytovna Výpravní",
 "Druh zařízení": "ubytovna (dlouhodobé ubytování)",
 "Adresa": "Výpravní 727/1a, 61900 Brno",
@@ -3336,7 +3308,7 @@
 {
 "type": "Feature",
 "properties": {
-"ID": 120,
+"ID": 119,
 "Název": "VV Penzion",
 "Druh zařízení": "penzion",
 "Adresa": "Sokolova 264/37, 61900 Brno",
@@ -3364,7 +3336,7 @@
 {
 "type": "Feature",
 "properties": {
-"ID": 121,
+"ID": 120,
 "Název": "Vysokoškolské Koleje Komárov",
 "Druh zařízení": "vysokoškolská kolej",
 "Adresa": "bratří Žůrků 591/5, 61700 Brno",
@@ -3392,7 +3364,7 @@
 {
 "type": "Feature",
 "properties": {
-"ID": 122,
+"ID": 121,
 "Název": "Albrecht Tkalcovská",
 "Druh zařízení": "penzion",
 "Adresa": "Tkalcovská 874/3a, 60200 Brno",
@@ -3420,7 +3392,7 @@
 {
 "type": "Feature",
 "properties": {
-"ID": 123,
+"ID": 122,
 "Název": "Amfora",
 "Druh zařízení": "hotel",
 "Adresa": "Dukelská třída 1556/8, 61400 Brno",
@@ -3440,15 +3412,15 @@
 "geometry": {
 "type": "Point",
 "coordinates": [
-16.634963,
-49.213651
+16.634984,
+49.213642
 ]
 }
 },
 {
 "type": "Feature",
 "properties": {
-"ID": 124,
+"ID": 123,
 "Název": "Apartia",
 "Druh zařízení": "apartmány",
 "Adresa": "Cejl 533/79, 60200 Brno",
@@ -3476,7 +3448,7 @@
 {
 "type": "Feature",
 "properties": {
-"ID": 125,
+"ID": 124,
 "Název": "Apartmány Brno",
 "Druh zařízení": "penzion",
 "Adresa": "Francouzská 381/47, 60200 Brno",
@@ -3504,7 +3476,7 @@
 {
 "type": "Feature",
 "properties": {
-"ID": 126,
+"ID": 125,
 "Název": "Hotel Arte",
 "Druh zařízení": "hotel",
 "Adresa": "Drobného 289/6, 60200 Brno",
@@ -3532,7 +3504,7 @@
 {
 "type": "Feature",
 "properties": {
-"ID": 127,
+"ID": 126,
 "Název": "Hotel Orion",
 "Druh zařízení": "hotel ***",
 "Adresa": "Majdalenky 885/10, 63800 Brno",
@@ -3560,7 +3532,7 @@
 {
 "type": "Feature",
 "properties": {
-"ID": 128,
+"ID": 127,
 "Název": "Kolej J. A. Komenského",
 "Druh zařízení": "vysokoškolská kolej",
 "Adresa": "Kohoutova 1550/11, 61300 Brno",
@@ -3588,7 +3560,7 @@
 {
 "type": "Feature",
 "properties": {
-"ID": 129,
+"ID": 128,
 "Název": "Lipka - Pracoviště Jezírko",
 "Druh zařízení": "turistická ubytovna",
 "Adresa": "Soběšice 97, 64400 Brno",
@@ -3616,7 +3588,7 @@
 {
 "type": "Feature",
 "properties": {
-"ID": 130,
+"ID": 129,
 "Název": "Old Town Hotel",
 "Druh zařízení": "hotel",
 "Adresa": "Francouzská 425/97, 60200 Brno",
@@ -3636,15 +3608,15 @@
 "geometry": {
 "type": "Point",
 "coordinates": [
-16.623592,
-49.202414
+16.6236,
+49.202447
 ]
 }
 },
 {
 "type": "Feature",
 "properties": {
-"ID": 131,
+"ID": 130,
 "Název": "Pension Point",
 "Druh zařízení": "penzion",
 "Adresa": "Vranovská 489/58, 61400 Brno",
@@ -3672,7 +3644,7 @@
 {
 "type": "Feature",
 "properties": {
-"ID": 132,
+"ID": 131,
 "Název": "Penzion Bird's Nest",
 "Druh zařízení": "penzion",
 "Adresa": "Tišnovská 1469/94, 61300 Brno",
@@ -3700,7 +3672,7 @@
 {
 "type": "Feature",
 "properties": {
-"ID": 133,
+"ID": 132,
 "Název": "Penzion Derivia",
 "Druh zařízení": "penzion",
 "Adresa": "Vranovská 516/68, 61300 Brno",
@@ -3728,7 +3700,7 @@
 {
 "type": "Feature",
 "properties": {
-"ID": 134,
+"ID": 133,
 "Název": "Penzion U Kašny",
 "Druh zařízení": "penzion",
 "Adresa": "Francouzská 353/15, 60200 Brno",
@@ -3756,7 +3728,7 @@
 {
 "type": "Feature",
 "properties": {
-"ID": 135,
+"ID": 134,
 "Název": "R.C.P.R. - reality, s. r.o.",
 "Druh zařízení": "hostel",
 "Adresa": "Cejl 469/71, 60200 Brno",
@@ -3784,7 +3756,7 @@
 {
 "type": "Feature",
 "properties": {
-"ID": 136,
+"ID": 135,
 "Název": "Ruta 80",
 "Druh zařízení": "hostel",
 "Adresa": "Jugoslávská 274/6, 61300 Brno",
@@ -3812,7 +3784,7 @@
 {
 "type": "Feature",
 "properties": {
-"ID": 137,
+"ID": 136,
 "Název": "Twill Apartments",
 "Druh zařízení": "ubytovna (dlouhodobé ubytování)",
 "Adresa": "Francouzská 405/70, 60200 Brno",
@@ -3840,7 +3812,7 @@
 {
 "type": "Feature",
 "properties": {
-"ID": 138,
+"ID": 137,
 "Název": "Ubytování v Brně - Schodová",
 "Druh zařízení": "penzion",
 "Adresa": "Schodová 1288/9, 60200 Brno",
@@ -3868,7 +3840,7 @@
 {
 "type": "Feature",
 "properties": {
-"ID": 139,
+"ID": 138,
 "Název": "A-Austerlitz Hotel ***",
 "Druh zařízení": "hotel ***",
 "Adresa": "Táborského nábřeží 790/3, 63900 Brno",
@@ -3896,7 +3868,7 @@
 {
 "type": "Feature",
 "properties": {
-"ID": 140,
+"ID": 139,
 "Název": "ACCOM UBYTOVÁNÍ Křenová-Podnásepní",
 "Druh zařízení": "ubytovna",
 "Adresa": "Podnásepní 450/1a, 60200 Brno",
@@ -3924,7 +3896,7 @@
 {
 "type": "Feature",
 "properties": {
-"ID": 141,
+"ID": 140,
 "Název": "ADC Design Apartmány",
 "Druh zařízení": "apartmány",
 "Adresa": "Běhounská 4/20, 60200 Brno",
@@ -3952,7 +3924,7 @@
 {
 "type": "Feature",
 "properties": {
-"ID": 142,
+"ID": 141,
 "Název": "AMI penzion",
 "Druh zařízení": "penzion",
 "Adresa": "Hroznová 100/67, 60300 Brno",
@@ -3980,7 +3952,7 @@
 {
 "type": "Feature",
 "properties": {
-"ID": 143,
+"ID": 142,
 "Název": "Antik apartments",
 "Druh zařízení": "hostel",
 "Adresa": "Jana Uhra 170/12, 60200 Brno",
@@ -4008,7 +3980,7 @@
 {
 "type": "Feature",
 "properties": {
-"ID": 144,
+"ID": 143,
 "Název": "Anybody Hotel",
 "Druh zařízení": "hotel garni",
 "Adresa": "Zelný trh 293/10, 60200 Brno",
@@ -4036,7 +4008,7 @@
 {
 "type": "Feature",
 "properties": {
-"ID": 145,
+"ID": 144,
 "Název": "Apartmán Voyages",
 "Druh zařízení": "hotel",
 "Adresa": "Jakubské náměstí 128/6, 60200 Brno",
@@ -4064,7 +4036,7 @@
 {
 "type": "Feature",
 "properties": {
-"ID": 146,
+"ID": 145,
 "Název": "Apartmánový Dům Centrum",
 "Druh zařízení": "apartmány",
 "Adresa": "Běhounská 115/4, 60200 Brno",
@@ -4092,7 +4064,7 @@
 {
 "type": "Feature",
 "properties": {
-"ID": 147,
+"ID": 146,
 "Název": "Apartmánový Dům U Tomana",
 "Druh zařízení": "apartmány",
 "Adresa": "náměstí Svobody 93/22, 60200 Brno",
@@ -4120,7 +4092,7 @@
 {
 "type": "Feature",
 "properties": {
-"ID": 148,
+"ID": 147,
 "Název": "Apartmány Arte",
 "Druh zařízení": "apartmány",
 "Adresa": "náměstí Svobody 74/10, 60200 Brno",
@@ -4148,7 +4120,7 @@
 {
 "type": "Feature",
 "properties": {
-"ID": 149,
+"ID": 148,
 "Název": "Apartmány Kopečná",
 "Druh zařízení": "apartmány",
 "Adresa": "Kopečná 938/3, 60200 Brno",
@@ -4176,7 +4148,7 @@
 {
 "type": "Feature",
 "properties": {
-"ID": 150,
+"ID": 149,
 "Název": "Augustin",
 "Druh zařízení": "kolej / domov mládeže / internát",
 "Adresa": "Jaselská 1033/16b, 60200 Brno",
@@ -4196,7 +4168,7 @@
 "geometry": {
 "type": "Point",
 "coordinates": [
-16.600374,
+16.600391,
 49.199228
 ]
 }
@@ -4204,7 +4176,7 @@
 {
 "type": "Feature",
 "properties": {
-"ID": 151,
+"ID": 150,
 "Název": "BERMONI UBYTOVÁNÍ BRNO",
 "Druh zařízení": "ubytovna",
 "Adresa": "Hybešova 307/59, 60200 Brno",
@@ -4232,7 +4204,7 @@
 {
 "type": "Feature",
 "properties": {
-"ID": 152,
+"ID": 151,
 "Název": "Best Place And Comfort Apartments",
 "Druh zařízení": "apartmány",
 "Adresa": "náměstí Svobody 74/10, 60200 Brno",
@@ -4260,7 +4232,7 @@
 {
 "type": "Feature",
 "properties": {
-"ID": 153,
+"ID": 152,
 "Název": "Best Western Premier Hotel",
 "Druh zařízení": "hotel ****",
 "Adresa": "Husova 200/16, 60200 Brno",
@@ -4288,7 +4260,7 @@
 {
 "type": "Feature",
 "properties": {
-"ID": 154,
+"ID": 153,
 "Název": "Botanica",
 "Druh zařízení": "hotel",
 "Adresa": "Hlinky 216/28a, 60300 Brno",
@@ -4316,7 +4288,7 @@
 {
 "type": "Feature",
 "properties": {
-"ID": 155,
+"ID": 154,
 "Název": "Botanická Domov mládeže",
 "Druh zařízení": "kolej / domov mládeže / internát",
 "Adresa": "Botanická 783/16, 60200 Brno",
@@ -4344,7 +4316,7 @@
 {
 "type": "Feature",
 "properties": {
-"ID": 156,
+"ID": 155,
 "Název": "C7 Studio Industrial",
 "Druh zařízení": "apartmány",
 "Adresa": "Cejl 858/7, 60200 Brno",
@@ -4372,7 +4344,7 @@
 {
 "type": "Feature",
 "properties": {
-"ID": 157,
+"ID": 156,
 "Název": "Clarion Congress Hotel Brno",
 "Druh zařízení": "hotel ****",
 "Adresa": "Dornych 552/3, 60200 Brno",
@@ -4400,7 +4372,7 @@
 {
 "type": "Feature",
 "properties": {
-"ID": 158,
+"ID": 157,
 "Název": "Courtyard By Mariott Brno",
 "Druh zařízení": "hotel ***",
 "Adresa": "Holandská 1022/12, 63900 Brno",
@@ -4428,7 +4400,7 @@
 {
 "type": "Feature",
 "properties": {
-"ID": 159,
+"ID": 158,
 "Název": "Cyro",
 "Druh zařízení": "hotel",
 "Adresa": "Anenská 9/9, 60200 Brno",
@@ -4456,7 +4428,7 @@
 {
 "type": "Feature",
 "properties": {
-"ID": 160,
+"ID": 159,
 "Název": "Církevní domov mládeže",
 "Druh zařízení": "kolej / domov mládeže / internát",
 "Adresa": "Grohova 107/12, 60200 Brno",
@@ -4484,7 +4456,7 @@
 {
 "type": "Feature",
 "properties": {
-"ID": 161,
+"ID": 160,
 "Název": "Design Apartments Lužánky",
 "Druh zařízení": "apartmány",
 "Adresa": "Drobného 1836/5, 60200 Brno",
@@ -4512,7 +4484,7 @@
 {
 "type": "Feature",
 "properties": {
-"ID": 162,
+"ID": 161,
 "Název": "Dům U Pikové 10",
 "Druh zařízení": "penzion",
 "Adresa": "Jakubská 124/7, 60200 Brno",
@@ -4540,7 +4512,7 @@
 {
 "type": "Feature",
 "properties": {
-"ID": 163,
+"ID": 162,
 "Název": "EEL accommodation Brno",
 "Druh zařízení": "hotel",
 "Adresa": "Vodní 970/1, 60200 Brno",
@@ -4568,7 +4540,7 @@
 {
 "type": "Feature",
 "properties": {
-"ID": 164,
+"ID": 163,
 "Název": "EFI Hotel",
 "Druh zařízení": "hotel ***",
 "Adresa": "Bratislavská 234/52, 60200 Brno",
@@ -4596,7 +4568,7 @@
 {
 "type": "Feature",
 "properties": {
-"ID": 165,
+"ID": 164,
 "Název": "EFI SPA",
 "Druh zařízení": "hotel",
 "Adresa": "náměstí 28. října 1903/23, 60200 Brno",
@@ -4624,7 +4596,7 @@
 {
 "type": "Feature",
 "properties": {
-"ID": 166,
+"ID": 165,
 "Název": "Euro Apartments",
 "Druh zařízení": "apartmány",
 "Adresa": "Křenová 274/75, 60200 Brno",
@@ -4652,7 +4624,7 @@
 {
 "type": "Feature",
 "properties": {
-"ID": 167,
+"ID": 166,
 "Název": "Fairhotel",
 "Druh zařízení": "hotel ****",
 "Adresa": "Rybářská 202/19, 60300 Brno",
@@ -4680,7 +4652,7 @@
 {
 "type": "Feature",
 "properties": {
-"ID": 168,
+"ID": 167,
 "Název": "Grand Palace Brno",
 "Druh zařízení": "hotel *****",
 "Adresa": "Šilingrovo náměstí 265/2, 60200 Brno",
@@ -4708,7 +4680,7 @@
 {
 "type": "Feature",
 "properties": {
-"ID": 169,
+"ID": 168,
 "Název": "Grandhotel Brno",
 "Druh zařízení": "hotel ****",
 "Adresa": "Benešova 605/18, 60200 Brno",
@@ -4736,7 +4708,7 @@
 {
 "type": "Feature",
 "properties": {
-"ID": 170,
+"ID": 169,
 "Název": "Hostel Eleven",
 "Druh zařízení": "turistická ubytovna",
 "Adresa": "Dominikánská 347/11, 60200 Brno",
@@ -4764,7 +4736,7 @@
 {
 "type": "Feature",
 "properties": {
-"ID": 171,
+"ID": 170,
 "Název": "Hostel Franz Kafka Špitál",
 "Druh zařízení": "penzion",
 "Adresa": "Koliště 71/43, 60200 Brno",
@@ -4792,7 +4764,7 @@
 {
 "type": "Feature",
 "properties": {
-"ID": 172,
+"ID": 171,
 "Název": "Hostel Mitte",
 "Druh zařízení": "hostel",
 "Adresa": "Panská 362/11, 60200 Brno",
@@ -4820,7 +4792,7 @@
 {
 "type": "Feature",
 "properties": {
-"ID": 173,
+"ID": 172,
 "Název": "Hostel U Minoritů",
 "Druh zařízení": "turistická ubytovna",
 "Adresa": "Minoritská 473/10, 60200 Brno",
@@ -4848,7 +4820,7 @@
 {
 "type": "Feature",
 "properties": {
-"ID": 174,
+"ID": 173,
 "Název": "Hotel & Apartments Jacob Brno",
 "Druh zařízení": "hotel ***",
 "Adresa": "Jakubské náměstí 129/7, 60200 Brno",
@@ -4876,7 +4848,7 @@
 {
 "type": "Feature",
 "properties": {
-"ID": 175,
+"ID": 174,
 "Název": "Hotel 7 Nights",
 "Druh zařízení": "hotel",
 "Adresa": "Václavská 930/18a, 60300 Brno",
@@ -4896,15 +4868,15 @@
 "geometry": {
 "type": "Point",
 "coordinates": [
-16.595425,
-49.18957
+16.59541,
+49.189532
 ]
 }
 },
 {
 "type": "Feature",
 "properties": {
-"ID": 176,
+"ID": 175,
 "Název": "Hotel Amphone",
 "Druh zařízení": "hotel ***",
 "Adresa": "třída Kpt. Jaroše 1942/29, 60200 Brno",
@@ -4932,7 +4904,7 @@
 {
 "type": "Feature",
 "properties": {
-"ID": 177,
+"ID": 176,
 "Název": "Hotel Atomový Kryt 10-Z",
 "Druh zařízení": "penzion",
 "Adresa": "Husova, 60200 Brno",
@@ -4960,7 +4932,7 @@
 {
 "type": "Feature",
 "properties": {
-"ID": 178,
+"ID": 177,
 "Název": "Hotel Avion",
 "Druh zařízení": "hotel ***",
 "Adresa": "Česká 150/20, 60200 Brno",
@@ -4988,7 +4960,7 @@
 {
 "type": "Feature",
 "properties": {
-"ID": 179,
+"ID": 178,
 "Název": "Hotel Continental",
 "Druh zařízení": "hotel ****",
 "Adresa": "Kounicova 680/6, 60200 Brno",
@@ -5016,7 +4988,7 @@
 {
 "type": "Feature",
 "properties": {
-"ID": 180,
+"ID": 179,
 "Název": "Hotel Europa",
 "Druh zařízení": "hotel ***",
 "Adresa": "třída Kpt. Jaroše 1941/27, 60200 Brno",
@@ -5044,7 +5016,7 @@
 {
 "type": "Feature",
 "properties": {
-"ID": 181,
+"ID": 180,
 "Název": "Hotel Garni",
 "Druh zařízení": "hotel",
 "Adresa": "Vinařská 470/5c, 60300 Brno",
@@ -5072,7 +5044,7 @@
 {
 "type": "Feature",
 "properties": {
-"ID": 182,
+"ID": 181,
 "Název": "Hotel Grandezza",
 "Druh zařízení": "hotel ****",
 "Adresa": "Zelný trh 314/2, 60200 Brno",
@@ -5100,7 +5072,7 @@
 {
 "type": "Feature",
 "properties": {
-"ID": 183,
+"ID": 182,
 "Název": "Hotel Omega",
 "Druh zařízení": "hotel ***",
 "Adresa": "Křídlovická 333/19b, 60300 Brno",
@@ -5128,7 +5100,7 @@
 {
 "type": "Feature",
 "properties": {
-"ID": 184,
+"ID": 183,
 "Název": "Hotel Passage",
 "Druh zařízení": "hotel ****",
 "Adresa": "Lidická 702/23, 60200 Brno",
@@ -5156,7 +5128,7 @@
 {
 "type": "Feature",
 "properties": {
-"ID": 185,
+"ID": 184,
 "Název": "Hotel Pegas",
 "Druh zařízení": "hotel ****",
 "Adresa": "Jakubská 120/4, 60200 Brno",
@@ -5184,7 +5156,7 @@
 {
 "type": "Feature",
 "properties": {
-"ID": 186,
+"ID": 185,
 "Název": "Hotel Pyramida",
 "Druh zařízení": "hotel **",
 "Adresa": "Zahradnická 298/19, 60300 Brno",
@@ -5212,7 +5184,7 @@
 {
 "type": "Feature",
 "properties": {
-"ID": 187,
+"ID": 186,
 "Název": "Hotel Royal Ricc",
 "Druh zařízení": "hotel ****",
 "Adresa": "Starobrněnská 338/10, 60200 Brno",
@@ -5240,7 +5212,7 @@
 {
 "type": "Feature",
 "properties": {
-"ID": 188,
+"ID": 187,
 "Název": "Hotel Sharingham",
 "Druh zařízení": "hotel ***",
 "Adresa": "Vídeňská 223/1, 63900 Brno",
@@ -5268,7 +5240,7 @@
 {
 "type": "Feature",
 "properties": {
-"ID": 189,
+"ID": 188,
 "Název": "Hotel Slavia",
 "Druh zařízení": "hotel ****",
 "Adresa": "Solniční 243/15, 60200 Brno",
@@ -5296,7 +5268,7 @@
 {
 "type": "Feature",
 "properties": {
-"ID": 190,
+"ID": 189,
 "Název": "Hotel Voro",
 "Druh zařízení": "hotel",
 "Adresa": "Křížkovského 488/49, 60300 Brno",
@@ -5324,7 +5296,7 @@
 {
 "type": "Feature",
 "properties": {
-"ID": 191,
+"ID": 190,
 "Název": "IVU Centrum Astorka",
 "Druh zařízení": "ostatní HUZ",
 "Adresa": "Novobranská 691/3, 60200 Brno",
@@ -5352,7 +5324,7 @@
 {
 "type": "Feature",
 "properties": {
-"ID": 192,
+"ID": 191,
 "Název": "Industrial Lofts Centrum",
 "Druh zařízení": "apartmány",
 "Adresa": "Cejl 858/7, 60200 Brno",
@@ -5380,7 +5352,7 @@
 {
 "type": "Feature",
 "properties": {
-"ID": 193,
+"ID": 192,
 "Název": "Internesto Apartments Downtown A Špilberk",
 "Druh zařízení": "penzion",
 "Adresa": "Veselá 164/14, 60200 Brno",
@@ -5408,7 +5380,7 @@
 {
 "type": "Feature",
 "properties": {
-"ID": 194,
+"ID": 193,
 "Název": "Internesto Brno Hub",
 "Druh zařízení": "penzion",
 "Adresa": "Vlhká 948/24, 60200 Brno",
@@ -5436,7 +5408,7 @@
 {
 "type": "Feature",
 "properties": {
-"ID": 195,
+"ID": 194,
 "Název": "Internát Tučkova",
 "Druh zařízení": "kolej / domov mládeže / internát",
 "Adresa": "Tučkova 964/23, 60200 Brno",
@@ -5464,7 +5436,7 @@
 {
 "type": "Feature",
 "properties": {
-"ID": 196,
+"ID": 195,
 "Název": "John Galt",
 "Druh zařízení": "hostel",
 "Adresa": "Novobranská 550/4, 60200 Brno",
@@ -5492,7 +5464,7 @@
 {
 "type": "Feature",
 "properties": {
-"ID": 197,
+"ID": 196,
 "Název": "Klafé Bed and Breakfast",
 "Druh zařízení": "penzion",
 "Adresa": "Klácelova 281/1a, 60200 Brno",
@@ -5512,7 +5484,7 @@
 "geometry": {
 "type": "Point",
 "coordinates": [
-16.58298,
+16.582975,
 49.200769
 ]
 }
@@ -5520,7 +5492,7 @@
 {
 "type": "Feature",
 "properties": {
-"ID": 198,
+"ID": 197,
 "Název": "Koleje Klácelova (MU)",
 "Druh zařízení": "vysokoškolská kolej",
 "Adresa": "Klácelova 282/2, 60200 Brno",
@@ -5548,7 +5520,7 @@
 {
 "type": "Feature",
 "properties": {
-"ID": 199,
+"ID": 198,
 "Název": "Koleje Veveří (MU)",
 "Druh zařízení": "vysokoškolská kolej",
 "Adresa": "Veveří 471/29, 60200 Brno",
@@ -5576,7 +5548,7 @@
 {
 "type": "Feature",
 "properties": {
-"ID": 200,
+"ID": 199,
 "Název": "Koleje nám. Míru (MU)",
 "Druh zařízení": "vysokoškolská kolej",
 "Adresa": "náměstí Míru 376/4, 60200 Brno",
@@ -5604,7 +5576,7 @@
 {
 "type": "Feature",
 "properties": {
-"ID": 201,
+"ID": 200,
 "Název": "Masarykova N°30",
 "Druh zařízení": "ostatní HUZ",
 "Adresa": "Kapucínské náměstí 307/15, 60200 Brno",
@@ -5632,7 +5604,7 @@
 {
 "type": "Feature",
 "properties": {
-"ID": 202,
+"ID": 201,
 "Název": "Masarykův Studentský Domov",
 "Druh zařízení": "kolej / domov mládeže / internát",
 "Adresa": "Cihlářská 604/21, 60200 Brno",
@@ -5660,7 +5632,7 @@
 {
 "type": "Feature",
 "properties": {
-"ID": 203,
+"ID": 202,
 "Název": "Morávka",
 "Druh zařízení": "hotel",
 "Adresa": "Bidláky 781/2, 63900 Brno",
@@ -5680,15 +5652,15 @@
 "geometry": {
 "type": "Point",
 "coordinates": [
-16.604205,
-49.176152
+16.604191,
+49.176141
 ]
 }
 },
 {
 "type": "Feature",
 "properties": {
-"ID": 204,
+"ID": 203,
 "Název": "NSL lidé s.r.o.",
 "Druh zařízení": "ubytovna",
 "Adresa": "Cejl 82/58, 60200 Brno",
@@ -5716,7 +5688,7 @@
 {
 "type": "Feature",
 "properties": {
-"ID": 205,
+"ID": 204,
 "Název": "Nika Centrum",
 "Druh zařízení": "hotel ***",
 "Adresa": "Lipová 449/24, 60200 Brno",
@@ -5744,7 +5716,7 @@
 {
 "type": "Feature",
 "properties": {
-"ID": 206,
+"ID": 205,
 "Název": "Noclehárna – Centrum sociálních služeb Josefa Korbela (Armáda spásy)",
 "Druh zařízení": "noclehárna (sociální služba)",
 "Adresa": "Mlýnská 316/25, 60200 Brno",
@@ -5772,7 +5744,7 @@
 {
 "type": "Feature",
 "properties": {
-"ID": 207,
+"ID": 206,
 "Název": "Noclehárna – Dům sociální prevence (Centrum sociálních služeb, p. o.)",
 "Druh zařízení": "noclehárna (sociální služba)",
 "Adresa": "Podnásepní 384/20, 60200 Brno",
@@ -5800,7 +5772,7 @@
 {
 "type": "Feature",
 "properties": {
-"ID": 208,
+"ID": 207,
 "Název": "Noclehárna – Městské středisko krizové sociální pomoci (Centrum sociálních služeb, p. o.)",
 "Druh zařízení": "noclehárna (sociální služba)",
 "Adresa": "Masná 134/3b, 60200 Brno",
@@ -5828,7 +5800,7 @@
 {
 "type": "Feature",
 "properties": {
-"ID": 209,
+"ID": 208,
 "Název": "Národní Centrum Ošetřovatelství NZO",
 "Druh zařízení": "ostatní HUZ",
 "Adresa": "Vinařská 965/6, 60300 Brno",
@@ -5856,7 +5828,7 @@
 {
 "type": "Feature",
 "properties": {
-"ID": 210,
+"ID": 209,
 "Název": "Orea Congress Hotel Brno",
 "Druh zařízení": "hotel ****",
 "Adresa": "Křížkovského 458/47, 60300 Brno",
@@ -5884,7 +5856,7 @@
 {
 "type": "Feature",
 "properties": {
-"ID": 211,
+"ID": 210,
 "Název": "Ossko, s.r.o.",
 "Druh zařízení": "hotel",
 "Adresa": "Hlinky 134/66, 60300 Brno",
@@ -5912,7 +5884,7 @@
 {
 "type": "Feature",
 "properties": {
-"ID": 212,
+"ID": 211,
 "Název": "Pension U Heligonky",
 "Druh zařízení": "penzion",
 "Adresa": "Radlas 94/5, 60200 Brno",
@@ -5940,7 +5912,7 @@
 {
 "type": "Feature",
 "properties": {
-"ID": 213,
+"ID": 212,
 "Název": "Penzion Dvořákova",
 "Druh zařízení": "penzion",
 "Adresa": "Dvořákova 24/1, 60200 Brno",
@@ -5968,7 +5940,7 @@
 {
 "type": "Feature",
 "properties": {
-"ID": 214,
+"ID": 213,
 "Název": "Penzion Integrity",
 "Druh zařízení": "penzion",
 "Adresa": "Hlinky 50/128, 60300 Brno",
@@ -5996,7 +5968,7 @@
 {
 "type": "Feature",
 "properties": {
-"ID": 215,
+"ID": 214,
 "Název": "Penzion Locanda",
 "Druh zařízení": "penzion",
 "Adresa": "Hlinky 36/94, 60300 Brno",
@@ -6024,7 +5996,7 @@
 {
 "type": "Feature",
 "properties": {
-"ID": 216,
+"ID": 215,
 "Název": "Penzion Placzek",
 "Druh zařízení": "penzion",
 "Adresa": "Minoritská 470/4, 60200 Brno",
@@ -6052,7 +6024,7 @@
 {
 "type": "Feature",
 "properties": {
-"ID": 217,
+"ID": 216,
 "Název": "Penzion Zahrada CČSH",
 "Druh zařízení": "penzion",
 "Adresa": "Lipová 166/26, 60200 Brno",
@@ -6080,7 +6052,7 @@
 {
 "type": "Feature",
 "properties": {
-"ID": 218,
+"ID": 217,
 "Název": "Penzion na Starém Brně",
 "Druh zařízení": "penzion",
 "Adresa": "Mendlovo náměstí 907/1a, 60300 Brno",
@@ -6108,7 +6080,7 @@
 {
 "type": "Feature",
 "properties": {
-"ID": 219,
+"ID": 218,
 "Název": "Quality Hotel Brno Exhibition Centre",
 "Druh zařízení": "hotel ****",
 "Adresa": "Křížkovského 496/20, 60300 Brno",
@@ -6136,7 +6108,7 @@
 {
 "type": "Feature",
 "properties": {
-"ID": 220,
+"ID": 219,
 "Název": "SVOMI-TRADING s.r.o.",
 "Druh zařízení": "ubytovna",
 "Adresa": "Křenová 292/12, 60200 Brno",
@@ -6164,7 +6136,7 @@
 {
 "type": "Feature",
 "properties": {
-"ID": 221,
+"ID": 220,
 "Název": "Satyam Pension & Restaurant",
 "Druh zařízení": "penzion",
 "Adresa": "Křížkovského 300/33, 60300 Brno",
@@ -6192,7 +6164,7 @@
 {
 "type": "Feature",
 "properties": {
-"ID": 222,
+"ID": 221,
 "Název": "Starobrněnská ubytovna",
 "Druh zařízení": "hostel",
 "Adresa": "Hybešova 437/46, 60200 Brno",
@@ -6220,7 +6192,7 @@
 {
 "type": "Feature",
 "properties": {
-"ID": 223,
+"ID": 222,
 "Název": "Ubytovna Brno",
 "Druh zařízení": "hostel",
 "Adresa": "Horní 169/19, 63900 Brno",
@@ -6248,7 +6220,7 @@
 {
 "type": "Feature",
 "properties": {
-"ID": 224,
+"ID": 223,
 "Název": "Ubytovna Havlenova",
 "Druh zařízení": "ubytovna (dlouhodobé ubytování)",
 "Adresa": "Havlenova 54/16, 63900 Brno",
@@ -6276,7 +6248,7 @@
 {
 "type": "Feature",
 "properties": {
-"ID": 225,
+"ID": 224,
 "Název": "Ubytovna Moravan",
 "Druh zařízení": "ubytovna (dlouhodobé ubytování)",
 "Adresa": "Podnásepní 375/1, 60200 Brno",
@@ -6304,7 +6276,7 @@
 {
 "type": "Feature",
 "properties": {
-"ID": 226,
+"ID": 225,
 "Název": "Ubytovna POHODA",
 "Druh zařízení": "ubytovna (dlouhodobé ubytování)",
 "Adresa": "Cejl 837/10a, 60200 Brno",
@@ -6332,7 +6304,7 @@
 {
 "type": "Feature",
 "properties": {
-"ID": 227,
+"ID": 226,
 "Název": "Ubytovna Radlas",
 "Druh zařízení": "ubytovna (dlouhodobé ubytování)",
 "Adresa": "Radlas 905/5b, 60200 Brno",
@@ -6360,7 +6332,7 @@
 {
 "type": "Feature",
 "properties": {
-"ID": 228,
+"ID": 227,
 "Název": "Ubytovny Brno",
 "Druh zařízení": "ubytovna (dlouhodobé ubytování)",
 "Adresa": "Podnásepní 377/4, 60200 Brno",
@@ -6388,7 +6360,7 @@
 {
 "type": "Feature",
 "properties": {
-"ID": 229,
+"ID": 228,
 "Název": "VV Hotel Garni",
 "Druh zařízení": "hotel garni",
 "Adresa": "Mlýnská 495/8A, 60200 Brno",
@@ -6416,7 +6388,7 @@
 {
 "type": "Feature",
 "properties": {
-"ID": 230,
+"ID": 229,
 "Název": "VŠ Koleje Tvrdého",
 "Druh zařízení": "vysokoškolská kolej",
 "Adresa": "Tvrdého 501/5, 60200 Brno",
@@ -6444,7 +6416,7 @@
 {
 "type": "Feature",
 "properties": {
-"ID": 231,
+"ID": 230,
 "Název": "VŠ Koleje Vinařská",
 "Druh zařízení": "vysokoškolská kolej",
 "Adresa": "Vinařská 499/5, 60300 Brno",
@@ -6472,7 +6444,7 @@
 {
 "type": "Feature",
 "properties": {
-"ID": 232,
+"ID": 231,
 "Název": "Wake Up Hostel",
 "Druh zařízení": "hostel",
 "Adresa": "Křenová 290/8, 60200 Brno",
@@ -6500,7 +6472,7 @@
 {
 "type": "Feature",
 "properties": {
-"ID": 233,
+"ID": 232,
 "Název": "Penzion U Elišky",
 "Druh zařízení": "penzion",
 "Adresa": "Elišky Krásnohorské 753/51, 61800 Brno",
@@ -6528,7 +6500,7 @@
 {
 "type": "Feature",
 "properties": {
-"ID": 234,
+"ID": 233,
 "Název": "Ubytovna Stella",
 "Druh zařízení": "hostel",
 "Adresa": "Tržní 144/5, 61800 Brno",
@@ -6548,15 +6520,15 @@
 "geometry": {
 "type": "Point",
 "coordinates": [
-16.630786,
-49.190424
+16.630795,
+49.190422
 ]
 }
 },
 {
 "type": "Feature",
 "properties": {
-"ID": 235,
+"ID": 234,
 "Název": "Ubytovna – Ekostavby Invest s.r.o.",
 "Druh zařízení": "ubytovna (dlouhodobé ubytování)",
 "Adresa": "U Svitavy 1077/2, 61800 Brno",
@@ -6584,7 +6556,7 @@
 {
 "type": "Feature",
 "properties": {
-"ID": 236,
+"ID": 235,
 "Název": "Ubytovna Ječná",
 "Druh zařízení": "ubytovna (dlouhodobé ubytování)",
 "Adresa": "Ječná 1225/26, 62100 Brno",
@@ -6612,7 +6584,7 @@
 {
 "type": "Feature",
 "properties": {
-"ID": 237,
+"ID": 236,
 "Název": "Apartmán Brno",
 "Druh zařízení": "penzion",
 "Adresa": "Tábor 882/9, 61600 Brno",
@@ -6640,7 +6612,7 @@
 {
 "type": "Feature",
 "properties": {
-"ID": 238,
+"ID": 237,
 "Název": "Hotel Kozák",
 "Druh zařízení": "hotel ****",
 "Adresa": "Horova 1622/30, 61600 Brno",
@@ -6668,7 +6640,7 @@
 {
 "type": "Feature",
 "properties": {
-"ID": 239,
+"ID": 238,
 "Název": "Hotel Sono Centrum",
 "Druh zařízení": "hotel ****",
 "Adresa": "Veveří 3219/113, 61600 Brno",
@@ -6696,7 +6668,7 @@
 {
 "type": "Feature",
 "properties": {
-"ID": 240,
+"ID": 239,
 "Název": "Kaunicovy Studentské Koleje",
 "Druh zařízení": "kolej / domov mládeže / internát",
 "Adresa": "Králova 643/45, 61600 Brno",
@@ -6709,8 +6681,8 @@
 "Telefon": "",
 "E-mail": "",
 "Web": "",
-"Zdroje": "ČSÚ HUZ, OSM",
-"Další názvy": "Kounicovy koleje",
+"Zdroje": "ČSÚ HUZ",
+"Další názvy": "",
 "Poznámka": ""
 },
 "geometry": {
@@ -6718,6 +6690,34 @@
 "coordinates": [
 16.582333,
 49.208185
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 240,
+"Název": "Kounicovy koleje",
+"Druh zařízení": "kolej / domov mládeže / internát",
+"Adresa": "Mučednická 1332/37, 61600 Brno",
+"Městská část": "Brno-Žabovřesky",
+"Kapacita lůžek (přesná)": null,
+"Zdroj kapacity": "",
+"Kapacita lůžek – pásmo ČSÚ": "",
+"Počet pokojů – pásmo ČSÚ": "",
+"Kapacita pro součty (odhad)": null,
+"Telefon": "",
+"E-mail": "",
+"Web": "",
+"Zdroje": "OSM",
+"Další názvy": "",
+"Poznámka": ""
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.582987,
+49.20763
 ]
 }
 },
@@ -6744,8 +6744,8 @@
 "geometry": {
 "type": "Point",
 "coordinates": [
-16.581468,
-49.220731
+16.581454,
+49.220733
 ]
 }
 },
@@ -7136,7 +7136,7 @@
 "geometry": {
 "type": "Point",
 "coordinates": [
-16.641202,
+16.641201,
 49.192147
 ]
 }
