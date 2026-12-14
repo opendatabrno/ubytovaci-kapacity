@@ -26,16 +26,25 @@ BRNO = 'https://services6.arcgis.com/fUWVlHWZNxUvTUh8/arcgis/rest/services'
 OVERPASS = ['https://overpass-api.de/api/interpreter',
             'https://overpass.kumi.systems/api/interpreter',
             'https://overpass.private.coffee/api/interpreter']
-OVERPASS_QL = """[out:json][timeout:300];
-area["boundary"="administrative"]["admin_level"="8"]["name"="Brno"]->.a;
-(
-  nwr["tourism"~"^(hotel|guest_house|hostel|motel|apartment|chalet)$"](area.a);
-  nwr["building"~"^(hotel|dormitory)$"](area.a);
-  nwr["amenity"~"^(dormitory|student_accommodation)$"](area.a);
-  nwr["name"~"hotel|penzion|pension|hostel|ubytov|kolej|domov ml|apartm|internát|accom",i](area.a);
-);
-out tags center;
-"""
+# Dotazy Overpass jsou v osm/*.overpassql (vytvořené v overpass-turbo.eu). Makro {{geocodeArea:…}}
+# se nahradí oblastí Brna a výstup se zkrátí na tagy + střed objektu (geometrie není potřeba).
+OSM_DIR = os.path.join(ROOT, 'osm')
+BRNO_AREA = 'area["boundary"="administrative"]["admin_level"="8"]["name"="Brno"]'
+
+
+def overpass_queries():
+    qs = []
+    for fn in sorted(os.listdir(OSM_DIR)):
+        if not fn.endswith('.overpassql'):
+            continue
+        q = open(os.path.join(OSM_DIR, fn), encoding='utf-8').read()
+        q = re.sub(r'\{\{geocodeArea:[^}]*\}\}', BRNO_AREA, q)
+        q = re.sub(r'out\s+[^;]*;\s*$', 'out tags center;', q.strip()) + '\n'
+        q = re.sub(r'\[timeout:\d+\]', '[timeout:300]', q)
+        qs.append((fn, q))
+    if not qs:
+        raise RuntimeError('chybí dotazy v osm/')
+    return qs
 
 
 def get(url, params=None, retries=4):
@@ -102,13 +111,13 @@ def adresni_mista():
     return len(feats)
 
 
-def osm():
+def overpass(query):
     last = None
     d = None
     for kolo in range(6):   # Overpass bývá přetížený: zkoušet až ~30 min s rostoucí pauzou
         for url in OVERPASS:
             try:
-                r = requests.post(url, data={'data': OVERPASS_QL}, headers=UA, timeout=360)
+                r = requests.post(url, data={'data': query}, headers=UA, timeout=360)
                 if r.status_code != 200 or not r.text.lstrip().startswith('{'):
                     txt = re.sub(r'\s+', ' ', re.sub(r'<[^>]+>', ' ', r.text.split('<body>')[-1]))
                     raise RuntimeError(f'HTTP {r.status_code}: {txt[:300]}')
@@ -123,8 +132,20 @@ def osm():
             time.sleep(60 * 2 ** kolo // 2)
     if d is None:
         raise RuntimeError(f'Overpass nedostupný: {last}')
+    return d
+
+
+def osm():
+    els, base = {}, None
+    for fn, q in overpass_queries():
+        d = overpass(q)
+        base = d.get('osm3s', {}).get('timestamp_osm_base')
+        print(f'  {fn}: {len(d["elements"])} objektů')
+        for e in d['elements']:
+            els[(e['type'], e['id'])] = e
+        time.sleep(10)
     feats = []
-    for e in d['elements']:
+    for e in els.values():
         if e['type'] == 'node':
             lat, lon = e['lat'], e['lon']
         elif 'center' in e:
@@ -135,10 +156,10 @@ def osm():
         feats.append({'type': 'Feature', 'properties': props,
                       'geometry': {'type': 'Point', 'coordinates': [round(lon, 7), round(lat, 7)]}})
     if len(feats) < 200:
-        raise RuntimeError(f'Overpass vrátil jen {len(feats)} objektů ({d.get("remark", "")})')
+        raise RuntimeError(f'Overpass vrátil jen {len(feats)} objektů')
     feats.sort(key=lambda f: f['properties']['@id'])
     with open(os.path.join(Z, 'osm.geojson'), 'w', encoding='utf-8') as f:
-        json.dump({'type': 'FeatureCollection', 'osm_base': d.get('osm3s', {}).get('timestamp_osm_base'),
+        json.dump({'type': 'FeatureCollection', 'osm_base': base,
                    'features': feats}, f, ensure_ascii=False, indent=0)
     return len(feats)
 

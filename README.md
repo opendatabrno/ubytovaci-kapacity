@@ -26,6 +26,8 @@ Při každém běhu se:
 3. vytvoří nové xlsx, csv a GeoJSON, souhrnná zpráva a data pro mapu,
 4. změněná data se uloží do repozitáře a web se znovu nasadí na GitHub Pages.
 
+Data z OpenStreetMap se stahují dotazy ze složky [osm/](osm/) (připravené v [overpass-turbo.eu](https://overpass-turbo.eu/)); dotaz lze upravit přímo tam a při uložení se data přepočítají. Makro `{{geocodeArea:Brno, Czech Republic}}` se při stahování nahradí hranicí Brna a výstup se zkrátí na tagy a střed objektu. Kempy, karavanová stání a chaty se vyřazují až při sestavení.
+
 Když některý zdroj zrovna nejde stáhnout, použije se jeho poslední uložený snímek ze složky `data/zdroje/` a ve zprávě i v [data/zdroje/stav.json](data/zdroje/stav.json) je to poznamenáno.
 
 ## Zdroje
@@ -55,6 +57,7 @@ Statické vstupy jsou ručně přepsané (stav prosinec 2026) ve složce [data/v
 data/                     výstupní data (xlsx, csv, geojson, meta.json)
 data/vstupy/              statické vstupy (ETHOS, koleje, katalog ubytoven)
 data/zdroje/              poslední stažené snímky automatických zdrojů + stav.json
+osm/*.overpassql          dotazy Overpass pro OpenStreetMap
 scripts/stahni.py         stažení zdrojů
 scripts/sestav.py         sloučení, geokódování, deduplikace
 scripts/export.py         export xlsx / csv / geojson / meta.json

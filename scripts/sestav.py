@@ -96,8 +96,8 @@ for f in json.load(open(os.path.join(Z,'csu_huz.json'),encoding='utf-8'))['featu
         zdroj='ČSÚ HUZ',lat=f['geometry']['y'],lon=f['geometry']['x'],akey=(nstreet(st),a['cis_pop_uz']) if a['cis_pop_uz'] else None)
 
 # --- OSM
-TOUR={'hotel':'hotel','guest_house':'penzion','hostel':'hostel','motel':'motel','apartment':'apartmány','chalet':'chata'}
-NAMEOK=re.compile(r'hotel|penzion|pension|hostel|ubytov|kolej|domov ml|apartm|internát|accom',re.I)
+TOUR={'hotel':'hotel','guest_house':'penzion','bed_and_breakfast':'penzion','hostel':'hostel','motel':'motel','apartment':'apartmány','chalet':'chata','alpine_hut':'chata','wilderness_hut':'chata'}
+NAMEOK=re.compile(r'hotel|penzion|pension|hostel|ubytov|kolej|domov ml|apartm|internát|accom|guesthouse|dormitory|noclehárn|motel|rekreační středisko|školicí středisko|školící středisko',re.I)
 BAD_AM={'restaurant','pub','fast_food','charging_station','parking','animal_boarding','college','love_hotel','bar','cafe'}
 seen=set()
 for fn in ['osm.geojson']:
@@ -112,8 +112,11 @@ for fn in ['osm.geojson']:
         if am in BAD_AM: continue
         if t in TOUR: druh=TOUR[t]
         elif am in ('dormitory','student_accommodation') or p.get('building')=='dormitory': druh='kolej / domov mládeže / internát'
-        elif nm and NAMEOK.search(nm): druh='kolej / domov mládeže / internát' if re.search('kolej|domov ml|internát',nm,re.I) else ('ubytovna' if re.search('ubytov|accom',nm,re.I) else 'hotel' if 'otel' in nm else 'penzion' if re.search('penzion|pension',nm,re.I) else 'apartmány' if 'apartm' in nm.lower() else 'hostel')
+        elif am=='boarding_house' or p.get('building')=='boarding_house': druh='ubytovna'
+        elif nm and NAMEOK.search(nm): druh='noclehárna (sociální služba)' if re.search('noclehárn',nm,re.I) else 'ostatní HUZ' if re.search('středisko',nm,re.I) else 'motel' if re.search('motel',nm,re.I) else 'kolej / domov mládeže / internát' if re.search('kolej|domov ml|internát|dormitory',nm,re.I) else ('ubytovna' if re.search('ubytov|accom',nm,re.I) else 'hotel' if 'otel' in nm else 'penzion' if re.search('penzion|pension',nm,re.I) else 'apartmány' if 'apartm' in nm.lower() else 'hostel')
         elif p.get('building')=='hotel' and nm: druh='hotel'
+        elif p.get('building')=='hostel' and nm: druh='hostel'
+        elif p.get('building')=='guest_house' and nm: druh='penzion'
         else: continue
         if not nm: continue
         if nm.startswith('Brno, ') or re.search(r'senior|nájemní dům',nm,re.I): continue
