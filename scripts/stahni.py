@@ -104,21 +104,22 @@ def adresni_mista():
 
 def osm():
     last = None
-    for url in OVERPASS:
-        for i in range(2):
+    d = None
+    for kolo in range(3):
+        for url in OVERPASS:
             try:
                 r = requests.post(url, data={'data': OVERPASS_QL}, headers=UA, timeout=360)
-                r.raise_for_status()
+                if r.status_code != 200 or not r.text.lstrip().startswith('{'):
+                    raise RuntimeError(f'HTTP {r.status_code}: {r.text[:200]!r}')
                 d = r.json()
                 break
             except Exception as e:  # noqa
                 last = e
-                print(f'  Overpass {url} pokus {i + 1}: {e}', file=sys.stderr)
-                time.sleep(30)
-        else:
-            continue
-        break
-    else:
+                print(f'  Overpass {url} (kolo {kolo + 1}): {e}', file=sys.stderr)
+        if d is not None:
+            break
+        time.sleep(90)
+    if d is None:
         raise RuntimeError(f'Overpass nedostupný: {last}')
     feats = []
     for e in d['elements']:
