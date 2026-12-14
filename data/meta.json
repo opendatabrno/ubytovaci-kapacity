@@ -1,0 +1,358 @@
+{
+  "datum": "2026-12-14",
+  "zarizeni": 263,
+  "presna_kapacita_zarizeni": 59,
+  "presna_kapacita_luzka": 15680,
+  "pasmo_csu_zarizeni": 122,
+  "bez_kapacity": 82,
+  "luzka_odhad": 25148,
+  "telefon": 93,
+  "email": 33,
+  "web": 104,
+  "podle_druhu": [
+    {
+      "nazev": "vysokoškolská kolej",
+      "zarizeni": 17,
+      "luzka_presne": 13089,
+      "luzka_odhad": 13089,
+      "bez_kapacity": 0
+    },
+    {
+      "nazev": "hotel ****",
+      "zarizeni": 21,
+      "luzka_presne": 0,
+      "luzka_odhad": 3465,
+      "bez_kapacity": 0
+    },
+    {
+      "nazev": "ubytovna (dlouhodobé ubytování)",
+      "zarizeni": 44,
+      "luzka_presne": 2373,
+      "luzka_odhad": 2702,
+      "bez_kapacity": 8
+    },
+    {
+      "nazev": "hotel ***",
+      "zarizeni": 27,
+      "luzka_presne": 0,
+      "luzka_odhad": 2277,
+      "bez_kapacity": 0
+    },
+    {
+      "nazev": "penzion",
+      "zarizeni": 66,
+      "luzka_presne": 42,
+      "luzka_odhad": 1160,
+      "bez_kapacity": 22
+    },
+    {
+      "nazev": "kolej / domov mládeže / internát",
+      "zarizeni": 10,
+      "luzka_presne": 0,
+      "luzka_odhad": 620,
+      "bez_kapacity": 5
+    },
+    {
+      "nazev": "ostatní HUZ",
+      "zarizeni": 4,
+      "luzka_presne": 0,
+      "luzka_odhad": 470,
+      "bez_kapacity": 0
+    },
+    {
+      "nazev": "motel",
+      "zarizeni": 1,
+      "luzka_presne": 0,
+      "luzka_odhad": 250,
+      "bez_kapacity": 0
+    },
+    {
+      "nazev": "hotel *****",
+      "zarizeni": 1,
+      "luzka_presne": 0,
+      "luzka_odhad": 250,
+      "bez_kapacity": 0
+    },
+    {
+      "nazev": "apartmány",
+      "zarizeni": 13,
+      "luzka_presne": 0,
+      "luzka_odhad": 223,
+      "bez_kapacity": 4
+    },
+    {
+      "nazev": "hotel garni",
+      "zarizeni": 4,
+      "luzka_presne": 0,
+      "luzka_odhad": 209,
+      "bez_kapacity": 0
+    },
+    {
+      "nazev": "noclehárna (sociální služba)",
+      "zarizeni": 4,
+      "luzka_presne": 176,
+      "luzka_odhad": 176,
+      "bez_kapacity": 0
+    },
+    {
+      "nazev": "turistická ubytovna",
+      "zarizeni": 3,
+      "luzka_presne": 0,
+      "luzka_odhad": 105,
+      "bez_kapacity": 0
+    },
+    {
+      "nazev": "hostel",
+      "zarizeni": 13,
+      "luzka_presne": 0,
+      "luzka_odhad": 82,
+      "bez_kapacity": 10
+    },
+    {
+      "nazev": "hotel **",
+      "zarizeni": 1,
+      "luzka_presne": 0,
+      "luzka_odhad": 35,
+      "bez_kapacity": 0
+    },
+    {
+      "nazev": "hotel",
+      "zarizeni": 24,
+      "luzka_presne": 0,
+      "luzka_odhad": 35,
+      "bez_kapacity": 23
+    },
+    {
+      "nazev": "ubytovna",
+      "zarizeni": 10,
+      "luzka_presne": 0,
+      "luzka_odhad": 0,
+      "bez_kapacity": 10
+    },
+    {
+      "nazev": "CELKEM",
+      "zarizeni": 263,
+      "luzka_presne": 15680,
+      "luzka_odhad": 25148,
+      "bez_kapacity": 82
+    }
+  ],
+  "podle_mc": [
+    {
+      "nazev": "Brno-Královo Pole",
+      "zarizeni": 33,
+      "luzka_presne": 8525,
+      "luzka_odhad": 9460,
+      "bez_kapacity": 7
+    },
+    {
+      "nazev": "Brno-střed",
+      "zarizeni": 94,
+      "luzka_presne": 2670,
+      "luzka_odhad": 7890,
+      "bez_kapacity": 28
+    },
+    {
+      "nazev": "Brno-sever",
+      "zarizeni": 17,
+      "luzka_presne": 1639,
+      "luzka_odhad": 2003,
+      "bez_kapacity": 8
+    },
+    {
+      "nazev": "Brno-jih",
+      "zarizeni": 22,
+      "luzka_presne": 1518,
+      "luzka_odhad": 1589,
+      "bez_kapacity": 7
+    },
+    {
+      "nazev": "Brno-Kníničky",
+      "zarizeni": 8,
+      "luzka_presne": 0,
+      "luzka_odhad": 465,
+      "bez_kapacity": 2
+    },
+    {
+      "nazev": "Brno-Líšeň",
+      "zarizeni": 10,
+      "luzka_presne": 358,
+      "luzka_odhad": 463,
+      "bez_kapacity": 3
+    },
+    {
+      "nazev": "Brno-Bystrc",
+      "zarizeni": 4,
+      "luzka_presne": 0,
+      "luzka_odhad": 395,
+      "bez_kapacity": 0
+    },
+    {
+      "nazev": "Brno-Židenice",
+      "zarizeni": 15,
+      "luzka_presne": 216,
+      "luzka_odhad": 393,
+      "bez_kapacity": 4
+    },
+    {
+      "nazev": "Brno-Žebětín",
+      "zarizeni": 4,
+      "luzka_presne": 0,
+      "luzka_odhad": 347,
+      "bez_kapacity": 0
+    },
+    {
+      "nazev": "Brno-Slatina",
+      "zarizeni": 6,
+      "luzka_presne": 35,
+      "luzka_odhad": 332,
+      "bez_kapacity": 2
+    },
+    {
+      "nazev": "Brno-Bohunice",
+      "zarizeni": 3,
+      "luzka_presne": 308,
+      "luzka_odhad": 320,
+      "bez_kapacity": 1
+    },
+    {
+      "nazev": "Brno-Medlánky",
+      "zarizeni": 3,
+      "luzka_presne": 0,
+      "luzka_odhad": 262,
+      "bez_kapacity": 1
+    },
+    {
+      "nazev": "Brno-Maloměřice a Obřany",
+      "zarizeni": 10,
+      "luzka_presne": 64,
+      "luzka_odhad": 249,
+      "bez_kapacity": 5
+    },
+    {
+      "nazev": "Brno-Žabovřesky",
+      "zarizeni": 7,
+      "luzka_presne": 12,
+      "luzka_odhad": 197,
+      "bez_kapacity": 3
+    },
+    {
+      "nazev": "Brno-Chrlice",
+      "zarizeni": 4,
+      "luzka_presne": 176,
+      "luzka_odhad": 188,
+      "bez_kapacity": 1
+    },
+    {
+      "nazev": "Brno-Komín",
+      "zarizeni": 1,
+      "luzka_presne": 0,
+      "luzka_odhad": 150,
+      "bez_kapacity": 0
+    },
+    {
+      "nazev": "Brno-Jundrov",
+      "zarizeni": 3,
+      "luzka_presne": 0,
+      "luzka_odhad": 105,
+      "bez_kapacity": 0
+    },
+    {
+      "nazev": "Brno-Tuřany",
+      "zarizeni": 5,
+      "luzka_presne": 51,
+      "luzka_odhad": 86,
+      "bez_kapacity": 3
+    },
+    {
+      "nazev": "Brno-Vinohrady",
+      "zarizeni": 2,
+      "luzka_presne": 0,
+      "luzka_odhad": 75,
+      "bez_kapacity": 1
+    },
+    {
+      "nazev": "Brno-Řečkovice a Mokrá Hora",
+      "zarizeni": 1,
+      "luzka_presne": 70,
+      "luzka_odhad": 70,
+      "bez_kapacity": 0
+    },
+    {
+      "nazev": "Brno-Černovice",
+      "zarizeni": 3,
+      "luzka_presne": 38,
+      "luzka_odhad": 50,
+      "bez_kapacity": 1
+    },
+    {
+      "nazev": "Brno-Kohoutovice",
+      "zarizeni": 3,
+      "luzka_presne": 0,
+      "luzka_odhad": 47,
+      "bez_kapacity": 1
+    },
+    {
+      "nazev": "Brno-Ivanovice",
+      "zarizeni": 1,
+      "luzka_presne": 0,
+      "luzka_odhad": 12,
+      "bez_kapacity": 0
+    },
+    {
+      "nazev": "Brno-Bosonohy",
+      "zarizeni": 1,
+      "luzka_presne": 0,
+      "luzka_odhad": 0,
+      "bez_kapacity": 1
+    },
+    {
+      "nazev": "Brno-Nový Lískovec",
+      "zarizeni": 2,
+      "luzka_presne": 0,
+      "luzka_odhad": 0,
+      "bez_kapacity": 2
+    },
+    {
+      "nazev": "neověřeno (adresu se nepodařilo dohledat)",
+      "zarizeni": 1,
+      "luzka_presne": 0,
+      "luzka_odhad": 0,
+      "bez_kapacity": 1
+    },
+    {
+      "nazev": "CELKEM",
+      "zarizeni": 263,
+      "luzka_presne": 15680,
+      "luzka_odhad": 25148,
+      "bez_kapacity": 82
+    }
+  ],
+  "zdroje": {
+    "osm": {
+      "stazeno": "2026-12-14",
+      "zaznamu": 420,
+      "stav": "nepodařilo se stáhnout 2026-12-14, použit snímek z 2026-12-14"
+    },
+    "csu_huz": {
+      "stazeno": "2026-12-14",
+      "zaznamu": 138,
+      "stav": "aktuální"
+    },
+    "hranice_mc": {
+      "stazeno": "2026-12-14",
+      "zaznamu": 29,
+      "stav": "aktuální"
+    },
+    "katastralni_uzemi": {
+      "stazeno": "2026-12-14",
+      "zaznamu": 48,
+      "stav": "aktuální"
+    },
+    "adresni_mista": {
+      "stazeno": "2026-12-14",
+      "zaznamu": 62383,
+      "stav": "aktuální"
+    }
+  }
+}

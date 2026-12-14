@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ubytovací kapacity v Brně</title>
+<meta name="description" content="Interaktivní mapa ubytovacích kapacit v Brně: odhad lůžek po katastrálních územích a jednotlivá ubytovací zařízení s kontakty. Aktualizuje se jednou měsíčně.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0e1116);--ink:light-dark(#111,#eef0f3);--mute:light-dark(#5b6270,#9aa3b2);--line:light-dark(#e4e6ea,#262b35);--map:light-dark(#f3f5f8,#151a22);--red:#e6261f;--blue:#0a5cff;--amber:#ffb400;--green:#00a05a}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Figtree,system-ui,sans-serif;overflow-x:clip}
+header{padding:28px 20px 8px;max-width:1240px;margin:auto}
+h1{font-size:clamp(30px,4.6vw,48px);line-height:1.05;font-weight:800;margin:0 0 8px}
+header p{margin:0;color:var(--mute);max-width:70ch}
+.kpi{display:flex;flex-wrap:wrap;gap:12px 36px;max-width:1240px;margin:auto;padding:16px 20px}
+.kpi div{border-left:6px solid var(--blue);padding-left:12px}
+.kpi div:nth-child(2){border-color:var(--red)}.kpi div:nth-child(3){border-color:var(--amber)}.kpi div:nth-child(4){border-color:var(--green)}
+.kpi b{display:block;font-size:30px;font-weight:800;line-height:1.1}
+.kpi span{font-size:14px;color:var(--mute)}
+main{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:20px;max-width:1240px;margin:auto;padding:8px 20px 28px}
+@media(max-width:900px){main{grid-template-columns:minmax(0,1fr)}}
+#map{height:min(72vh,720px);min-height:420px;background:var(--map);border-radius:6px}
+.leaflet-container{font:inherit;background:var(--map)}
+.f{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 12px}
+.f button{font:600 14px Figtree,sans-serif;min-height:44px;padding:6px 12px;border-radius:22px;border:2px solid var(--c);background:var(--c);color:#fff;cursor:pointer}
+.f button[aria-pressed=false]{background:transparent;color:var(--ink)}
+.f button:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
+aside h2{font-size:20px;margin:0 0 4px}aside p{font-size:14px;color:var(--mute);margin:0 0 10px}
+.r{display:grid;grid-template-columns:8.5em minmax(0,1fr) 4em;gap:8px;align-items:center;font-size:14px;padding:3px 0;cursor:pointer;border:0;background:none;color:inherit;width:100%;text-align:left;font-family:inherit}
+.r i{display:block;height:14px;background:var(--blue);border-radius:2px}
+.r em{font-style:normal;text-align:right;font-variant-numeric:tabular-nums}
+.lg{display:flex;align-items:center;gap:6px;font-size:13px;color:var(--mute);margin:10px 0 0;flex-wrap:wrap}
+.lg s{width:26px;height:12px;display:inline-block;text-decoration:none}
+.leaflet-popup-content{font-size:14px;line-height:1.45;margin:12px 14px}
+.leaflet-popup-content h3{font-size:16px;margin:0 0 2px}
+.leaflet-popup-content .t{color:#5b6270;margin-bottom:6px}
+.leaflet-popup-content a{color:var(--blue)}
+.ku{font:600 13px Figtree,sans-serif;background:rgba(255,255,255,.92);color:#111;padding:6px 10px;border-radius:4px;box-shadow:0 1px 4px rgba(0,0,0,.2)}
+.nav{display:flex;flex-wrap:wrap;gap:6px 18px;margin:12px 0 0;font-size:15px}.nav a{color:var(--blue);font-weight:600}.nav span{color:var(--mute)}
+footer{max-width:1240px;margin:auto;padding:0 20px 32px;font-size:13px;color:var(--mute)}
+#st{padding:40px;color:var(--mute)}
+</style>
+</head>
+<body>
+<header>
+<h1>Ubytovací kapacity v Brně</h1>
+<p>Odhad ubytovacích kapacit po katastrálních územích a jednotlivá zařízení. Klikněte na bod pro kontakty, na území pro přiblížení.</p>
+<nav class="nav"><span id="dt"></span><a href="zprava.html">Souhrnná zpráva</a><a href="data/ubytovaci_zarizeni_brno.xlsx" download>Stáhnout xlsx</a><a href="data/ubytovaci_zarizeni_brno.csv" download>csv</a><a href="data/ubytovaci_zarizeni_brno.geojson" download>GeoJSON</a><a href="https://github.com/opendatabrno/ubytovaci-kapacity">GitHub</a></nav>
+</header>
+<section class="kpi" id="kpi"></section>
+<main>
+<div>
+<div class="f" id="flt"></div>
+<div id="map"><div id="st">Načítám mapu…</div></div>
+<div class="lg" id="lg"></div>
+</div>
+<aside>
+<h2>Katastrální území podle lůžek</h2>
+<p>Odhad: přesná kapacita, jinak střed pásma ČSÚ. Klikněte pro přiblížení.</p>
+<div id="rank"></div>
+</aside>
+</main>
+<footer>Zdroje: ČSÚ Registr HUZ, OpenStreetMap (© přispěvatelé OSM, ODbL), Analýza ETHOS 2025 (MMB), weby kolejí MU, VUT a MENDELU, katalog Živé firmy, data.brno.cz (adresní místa, katastrální území). Data se aktualizují automaticky jednou měsíčně (ČSÚ, OSM, data.brno.cz). Volná kapacita je nižší: ubytovny a koleje jsou běžně obsazené.</footer>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+<script>
+{
+const CAT=[['Vysokoškolské koleje','#0a5cff'],['Hotely a motely','#e6261f'],['Ubytovny','#ffb400'],['Penziony','#00a05a'],['Apartmány, hostely, ostatní','#8a4fff'],['Domovy mládeže a internáty','#00a3c4'],['Noclehárny','#111111']];
+const COL=Object.fromEntries(CAT);
+const on=new Set(CAT.map(c=>c[0]));
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const fmt=n=>Number(n).toLocaleString('cs-CZ');
+const BR=[0,100,300,700,1500,3000];
+const PAL=['#eef2fb','#c9d8f6','#94b3ef','#5b8af0','#2a63e6','#0a3fb0'];
+const fill=b=>{let i=0;while(i<BR.length-1&&b>=BR[i+1])i++;return PAL[i]};
+Promise.all([fetch('ku.json').then(r=>r.json()),fetch('pts.json').then(r=>r.json()),fetch('data/meta.json').then(r=>r.json()).catch(()=>({}))]).then(([ku,pts,meta])=>{
+  if(meta.datum)document.getElementById('dt').textContent='Stav dat k '+meta.datum.split('-').reverse().map(Number).join('. ');
+  document.getElementById('st').remove();
+  const tot=pts.reduce((s,p)=>s+(p.o||0),0), ex=pts.filter(p=>p.x).reduce((s,p)=>s+p.x,0);
+  document.getElementById('kpi').innerHTML=[[fmt(pts.length),'ubytovacích zařízení'],[fmt(Math.round(tot/100)*100),'lůžek (odhad)'],[fmt(ex),'lůžek s přesně známou kapacitou'],[fmt(pts.filter(p=>!p.o).length),'zařízení bez údaje o kapacitě']].map(([b,s])=>`<div><b>${b}</b><span>${s}</span></div>`).join('');
+  const map=L.map('map',{zoomSnap:.25});
+  L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:19,attribution:'&copy; <a href="https://www.openstreetmap.org/copyright">přispěvatelé OpenStreetMap</a>'}).addTo(map);
+  const kl=L.geoJSON(ku,{style:f=>({color:'#3b4a6b',weight:.8,fillColor:fill(f.properties.b),fillOpacity:.55}),
+    onEachFeature:(f,l)=>{const p=f.properties;l.bindTooltip(`<b>${esc(p.n)}</b><br>${fmt(p.b)} lůžek · ${p.f} zařízení`,{sticky:true,className:'ku'});l.on('click',()=>map.fitBounds(l.getBounds(),{maxZoom:15}))}}).addTo(map);
+  map.fitBounds(kl.getBounds());
+  const rad=p=>p.o?Math.max(4,Math.sqrt(p.o)*.55):4;
+  const pop=p=>{const cap=p.x?`${fmt(p.x)} lůžek`:p.r?`${esc(p.r)} lůžek (pásmo ČSÚ)`:'neuvedena';
+    const w=p.w?p.w.split('; ')[0]:'';const href=w&&!/^https?:/.test(w)?'https://'+w:w;
+    return `<h3>${esc(p.n)}</h3><div class="t">${esc(p.d)}</div>${esc(p.a)}<br><b>Kapacita:</b> ${cap}`+
+    (p.t?`<br><b>Telefon:</b> ${esc(p.t)}`:'')+(p.e?`<br><b>E-mail:</b> ${esc(p.e)}`:'')+
+    (w?`<br><b>Web:</b> <a href="${esc(href)}" target="_blank" rel="noopener">${esc(w.replace(/^https?:\/\//,'').replace(/\/$/,''))}</a>`:'')+
+    `<br><span class="t">Zdroj: ${esc(p.z)}</span>`};
+  const ml=L.layerGroup().addTo(map);
+  const draw=()=>{ml.clearLayers();pts.filter(p=>on.has(p.c)).sort((a,b)=>(b.o||0)-(a.o||0)).forEach(p=>
+    L.circleMarker([p.la,p.lo],{radius:rad(p),color:'#fff',weight:1.2,fillColor:COL[p.c],fillOpacity:.85}).bindPopup(pop(p),{maxWidth:280}).addTo(ml))};
+  draw();
+  const flt=document.getElementById('flt');
+  flt.innerHTML=CAT.map(([n,c],i)=>`<button id="c${i}" style="--c:${c}" aria-pressed="true">${esc(n)} (${pts.filter(p=>p.c===n).length})</button>`).join('');
+  flt.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const n=CAT[+b.id.slice(1)][0];
+    on.has(n)?on.delete(n):on.add(n);b.setAttribute('aria-pressed',on.has(n));draw()});
+  document.getElementById('lg').innerHTML='Lůžka v území: '+PAL.map((c,i)=>`<s style="background:${c}"></s>${BR[i]}${i<BR.length-1?'–'+(BR[i+1]-1):'+'}`).join(' ')+' · velikost bodu = počet lůžek';
+  const ks=ku.features.map(f=>f.properties).filter(p=>p.b>0).sort((a,b)=>b.b-a.b), mx=ks[0].b;
+  const rk=document.getElementById('rank');
+  rk.innerHTML=ks.map((p,i)=>`<button class="r" data-i="${i}"><span>${esc(p.n)}</span><i style="width:${(p.b/mx*100).toFixed(1)}%"></i><em>${fmt(p.b)}</em></button>`).join('');
+  rk.addEventListener('click',e=>{const b=e.target.closest('.r');if(!b)return;const n=ks[+b.dataset.i].n;
+    kl.eachLayer(l=>{if(l.feature.properties.n===n){map.fitBounds(l.getBounds(),{maxZoom:15});l.openTooltip()}});document.getElementById('map').scrollIntoView({behavior:'smooth',block:'center'})});
+}).catch(e=>{document.getElementById('st').textContent='Data se nepodařilo načíst: '+e.message});
+}
+</script>
+</body>
+</html>

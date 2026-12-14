@@ -1,0 +1,27 @@
+{
+  "osm": {
+    "stazeno": "2026-12-14",
+    "zaznamu": 420,
+    "stav": "nepodařilo se stáhnout 2026-12-14, použit snímek z 2026-12-14"
+  },
+  "csu_huz": {
+    "stazeno": "2026-12-14",
+    "zaznamu": 138,
+    "stav": "aktuální"
+  },
+  "hranice_mc": {
+    "stazeno": "2026-12-14",
+    "zaznamu": 29,
+    "stav": "aktuální"
+  },
+  "katastralni_uzemi": {
+    "stazeno": "2026-12-14",
+    "zaznamu": 48,
+    "stav": "aktuální"
+  },
+  "adresni_mista": {
+    "stazeno": "2026-12-14",
+    "zaznamu": 62383,
+    "stav": "aktuální"
+  }
+}

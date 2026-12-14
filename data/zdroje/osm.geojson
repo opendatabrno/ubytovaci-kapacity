@@ -1,0 +1,9559 @@
+{
+"type": "FeatureCollection",
+"osm_base": "2026-12 (export dodaný uživatelem)",
+"features": [
+{
+"type": "Feature",
+"properties": {
+"@id": "node/10111029017",
+"addr:city": "Brno",
+"addr:housenumber": "23",
+"addr:postcode": "602 00",
+"addr:street": "Lidická",
+"check_date": "2026-03-24",
+"name": "Passage",
+"tourism": "hotel",
+"website": "https://www.hotelpassage.eu/en/"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.6070964,
+49.2020244
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "node/10150952159",
+"check_date": "2022-11-02",
+"name": "Bird's nest",
+"tourism": "guest_house"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.6257635,
+49.2104619
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "node/1073300978",
+"@relations": [
+{
+"role": "guidepost",
+"rel": 536638,
+"reltags": {
+"colour": "green",
+"complete": "no",
+"destinations": "Devět křížů;Obora",
+"from": "Devět křížů (hotel)",
+"kct_green": "major",
+"name": "[Z] Devět křížů (hotel) - Stinská",
+"network": "lwn",
+"network:type": "lwn",
+"operator": "cz:KČT",
+"osmc:symbol": "green:white:green_bar",
+"ref": "134519",
+"route": "hiking",
+"to": "Stinská",
+"type": "route"
+}
+}
+]
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.4589643,
+49.2563964
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "node/10825588105",
+"addr:housenumber": "5",
+"addr:street": "Lidická",
+"name:en": "Urban Apartments",
+"tourism": "apartment",
+"website": "https://urban-apartments.czechhotels.info"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.6074385,
+49.2006402
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "node/10995383706",
+"addr:city": "Brno",
+"addr:conscriptionnumber": "290",
+"addr:housenumber": "290/8",
+"addr:postcode": "60200",
+"addr:street": "Křenová",
+"addr:streetnumber": "8",
+"guest_house": "bed_and_breakfast",
+"internet_access": "wlan",
+"name": "Wake Up Wellness Hostel",
+"phone": "604702199",
+"source:addr": "cuzk:ruian",
+"tourism": "hostel",
+"website": "https://www.wakeuphostel.cz/"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.6155819,
+49.1914668
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "node/11239766795",
+"access": "permit",
+"email": "dm@sgldbrno.cz",
+"entrance": "yes",
+"mobile": "+420 733 310 218",
+"name": "Domov mládeže",
+"phone": "+420 541 212 176 112",
+"website": "https://www.sgldbrno.cz/o-skole/domov-mladeze"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.5987362,
+49.2105747
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "node/11531319940",
+"@relations": [
+{
+"role": "stop",
+"rel": 9256734,
+"reltags": {
+"description": "Streckenabschnitt Prag - Brünn wird nur einmal am Tag bedient. Hat im nationalen ČSAD-Netzwerk die Nummer 144100.",
+"description:cs": "Sekce Praha - Brno se podává pouze jednou denně. Má číslo 144100 v národní síti ČSAD.",
+"from": "Brno, autobusové nádraží Hotel Grand",
+"name": "Flixbus 851: Brno, autobusové nádraží Hotel Grand => Plzeň, CAN Husova",
+"name:de": "Flixbus 851: Brünn, Busbahnhof Hotel Grand => Pilsen, CAN Husova",
+"network": "Flixbus",
+"network:website": "https://www.flixbus.cz/",
+"network:wikidata": "Q15712258",
+"network:wikipedia": "en:Flixbus",
+"operator": "UMBRELLA Coach & Buses s.r.o",
+"public_transport:version": "2",
+"ref": "851",
+"route": "bus",
+"to": "Plzeň, CAN Husova",
+"type": "route"
+}
+},
+{
+"role": "stop",
+"rel": 9256735,
+"reltags": {
+"description": "Streckenabschnitt Prag - Brünn wird nur einmal am Tag bedient. Hat im nationalen ČSAD-Netzwerk die Nummer 144100.",
+"description:cs": "Sekce Praha - Brno se podává pouze jednou denně. Má číslo 144100 v národní síti ČSAD.",
+"from": "Plzeň, CAN Husova",
+"name": "Flixbus 851: Plzeň, CAN Husova => Brno, autobusové nádraží Hotel Grand",
+"name:cs": "Flixbus 851: Plzeň, CAN Husova => Brno, autobusové nádraží Hotel Grand",
+"name:de": "Flixbus 851: Pilsen, CAN Husova => Brünn, Busbahnhof Hotel Grand",
+"network": "Flixbus",
+"network:website": "https://www.flixbus.cz/",
+"network:wikidata": "Q15712258",
+"network:wikipedia": "en:Flixbus",
+"operator": "UMBRELLA Coach & Buses s.r.o",
+"public_transport:version": "2",
+"ref": "851",
+"route": "bus",
+"to": "Brno, autobusové nádraží Hotel Grand",
+"type": "route"
+}
+}
+]
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+13.3621281,
+49.7466596
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "node/11776339775",
+"access": "yes",
+"amenity": "charging_station",
+"brand": "PREpoint",
+"brand:wikidata": "Q136698307",
+"capacity": "2",
+"fee": "yes",
+"name": "OREA Hotel Santon",
+"opening_hours": "24/7",
+"operator": "Pražská energetika",
+"operator:short": "PRE",
+"operator:wikidata": "Q15870812",
+"ref:EU:EVSE": "CZ*PRE*E1S8186*1;CZ*PRE*E1S8186*2",
+"socket:type2": "2",
+"socket:type2:output": "22 kW",
+"socket:type2:voltage": "400"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.5185546,
+49.2307295
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "node/11858237864",
+"check_date": "2025-12-12",
+"internet_access": "wlan",
+"name": "Penzion Poděbradova",
+"tourism": "guest_house"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.6007314,
+49.2169588
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "node/12043727019",
+"name": "Chata Prýgl",
+"tourism": "chalet"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.499766,
+49.2474783
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "node/12066686936",
+"addr:city": "Brno",
+"addr:housenumber": "70",
+"addr:street": "Tyršova",
+"contact:phone": "+420 601 234 583",
+"contact:website": "https://www.abcstudenthome.cz/",
+"guest_house": "student_accommodation",
+"name": "ABC Student & Home",
+"tourism": "guest_house"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.5847101,
+49.2226701
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "node/12202488510",
+"addr:city": "Brno",
+"addr:housenumber": "5",
+"addr:postcode": "60200",
+"addr:street": "Drobného",
+"email": "info@design-luzanky.cz",
+"name": "Design apartments Lužánky",
+"operator": "DHK NEMO s.r.o.",
+"phone": "+420 602 710 850",
+"tourism": "apartment",
+"website": "https://design-luzanky.cz"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.6132515,
+49.2045404
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "node/12206985971",
+"addr:city": "Brno",
+"addr:housenumber": "164/14",
+"addr:postcode": "60200",
+"addr:street": "Veselá",
+"beds": "30",
+"contact:phone": "+420 605 287 127",
+"contact:website": "https://www.internesto.com/room/34",
+"internet_access": "wlan",
+"name": "internesto.com",
+"tourism": "guest_house"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.6062086,
+49.1955599
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "node/12207765628",
+"addr:city": "Brno",
+"addr:housenumber": "70a",
+"addr:postcode": "60200",
+"addr:street": "Francouzská",
+"name": "Pyramida",
+"tourism": "hotel"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.6231056,
+49.2021113
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "node/1253767376",
+"addr:city": "Brno",
+"addr:housenumber": "1",
+"addr:postcode": "63900",
+"addr:street": "Vídeňská",
+"internet_access": "wlan",
+"name": "Sharingham",
+"phone": "+420 539 049 111",
+"stars": "3",
+"tourism": "hotel",
+"website": "https://www.sharingham.cz/"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.5954172,
+49.1861111
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "node/1280269047",
+"@relations": [
+{
+"role": "platform",
+"rel": 9258415,
+"reltags": {
+"description": "Hat im nationalen ČSAD-Netzwerk die Nummer 172100.",
+"description:cs": "Má číslo 172100 v národní síti ČSAD.",
+"from": "Brno, Autobusové nádraží Hotel Grand",
+"name": "Flixbus 850: Brno, Autobusové nádraží Hotel Grand => Praha, ÚAN Florenc",
+"name:cs": "Flixbus 850: Brno, Autobusové nádraží Hotel Grand => Praha, ÚAN Florenc",
+"name:de": "Flixbus 850: Brünn, Busbahnhof Hotel Grand => Prag, ÚAN Florenc",
+"network": "Flixbus",
+"network:website": "https://global.flixbus.com/",
+"network:wikidata": "Q15712258",
+"network:wikipedia": "en:Flixbus",
+"operator": "UMBRELLA Coach & Buses s.r.o",
+"public_transport:version": "2",
+"ref": "850",
+"route": "bus",
+"to": "Praha, ÚAN Florenc",
+"type": "route"
+}
+},
+{
+"role": "platform",
+"rel": 9258416,
+"reltags": {
+"description": "Hat im nationalen ČSAD-Netzwerk die Nummer 172100.",
+"description:cs": "Má číslo 172100 v národní síti ČSAD.",
+"from": "Praha, ÚAN Florenc",
+"name": "Flixbus 850: Praha, ÚAN Florenc => Brno, Autobusové nádraží Hotel Grand",
+"name:cs": "Flixbus 850: Praha, ÚAN Florenc => Brno, Autobusové nádraží Hotel Grand",
+"name:de": "Flixbus 850: Prag, ÚAN Florenc => Brünn, Busbahnhof Hotel Grand",
+"network": "Flixbus",
+"network:website": "https://global.flixbus.com/",
+"network:wikidata": "Q15712258",
+"network:wikipedia": "en:Flixbus",
+"operator": "UMBRELLA Coach & Buses s.r.o",
+"public_transport:version": "2",
+"ref": "850",
+"route": "bus",
+"to": "Brno, Autobusové nádraží Hotel Grand",
+"type": "route"
+}
+}
+]
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+14.4773589,
+50.0379098
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "node/12914243773",
+"operator": "Prygl point s.r.o.",
+"tourism": "caravan_site"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.5065924,
+49.2291114
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "node/1319345838",
+"addr:city": "Brno",
+"addr:housenumber": "61",
+"addr:postcode": "60200",
+"addr:street": "Střední",
+"check_date": "2024-06-15",
+"contact:facebook": "hotelavanti",
+"email": "hotel@hotelavanti.cz",
+"name": "Avanti",
+"phone": "+420 541 510 111",
+"source": "survey",
+"stars": "4",
+"tourism": "hotel",
+"website": "https://www.hotelavanti.cz/",
+"wikidata": "Q109623209"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.6045658,
+49.2129057
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "node/13375760473",
+"@relations": [
+{
+"role": "",
+"rel": 536638,
+"reltags": {
+"colour": "green",
+"complete": "no",
+"destinations": "Devět křížů;Obora",
+"from": "Devět křížů (hotel)",
+"kct_green": "major",
+"name": "[Z] Devět křížů (hotel) - Stinská",
+"network": "lwn",
+"network:type": "lwn",
+"operator": "cz:KČT",
+"osmc:symbol": "green:white:green_bar",
+"ref": "134519",
+"route": "hiking",
+"to": "Stinská",
+"type": "route"
+}
+}
+]
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.4486973,
+49.2520631
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "node/13461148301",
+"addr:housenumber": "7",
+"addr:postcode": "60200",
+"addr:street": "Jakubská",
+"name": "Dům U pikové desítky",
+"tourism": "hotel",
+"wheelchair": "no"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.6071601,
+49.1964563
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "node/13580528001",
+"check_date": "2026-02-19",
+"email": "junacizebetin@seznam.cz",
+"name": "Skautská základna a klubovna Bažantnice Žebětín",
+"phone": "+420606566252",
+"tourism": "wilderness_hut",
+"website": "http://junacizebetin.cz"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.4818622,
+49.214728
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "node/1377284628",
+"name": "Brněnka - potraviny Kolejka",
+"opening_hours": "Mo-Fr 05:30-18:00; Sa 07:00-12:00",
+"shop": "convenience"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.6942856,
+49.2060258
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "node/1377284686",
+"addr:housenumber": "25/29",
+"addr:street": "náměstí Karla IV.",
+"name": "Pension U Libušky",
+"tourism": "guest_house"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.6944355,
+49.2053233
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "node/13786874911",
+"internet_access": "wlan",
+"internet_access:fee": "customers",
+"name": "Internesto Brno Hub",
+"tourism": "guest_house"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.617827,
+49.1944764
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "node/14068823110",
+"addr:housenumber": "316/17",
+"addr:place": "Kníničky",
+"addr:postcode": "63500",
+"addr:street": "Rekreační",
+"capacity": "30",
+"contact:phone": "+420 777 718 522",
+"contact:website": "https://www.lionpark.cz/",
+"name": "Lion PARKK Apartments",
+"number_of_apartments": "12",
+"operator": "BATUNA s.r.o.",
+"tourism": "apartment"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.5202698,
+49.2351909
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "node/14124415024",
+"@relations": [
+{
+"role": "guidepost",
+"rel": 536638,
+"reltags": {
+"colour": "green",
+"complete": "no",
+"destinations": "Devět křížů;Obora",
+"from": "Devět křížů (hotel)",
+"kct_green": "major",
+"name": "[Z] Devět křížů (hotel) - Stinská",
+"network": "lwn",
+"network:type": "lwn",
+"operator": "cz:KČT",
+"osmc:symbol": "green:white:green_bar",
+"ref": "134519",
+"route": "hiking",
+"to": "Stinská",
+"type": "route"
+}
+}
+]
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.4667544,
+49.2339498
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "node/14133719401",
+"addr:housenumber": "533/79",
+"addr:postcode": "60200",
+"addr:street": "Cejl",
+"internet_access": "wlan",
+"name": "Apartia",
+"tourism": "apartment"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.6238368,
+49.1997807
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "node/14204150765",
+"addr:housenumber": "202/19",
+"addr:postcode": "60300",
+"addr:street": "Rybářská",
+"contact:phone": "+420 530 513 560",
+"contact:website": "https://www.fairhotel.cz/",
+"name": "Fair hotel",
+"opening_hours": "24/7",
+"operator": "FAIRHOTEL s. r. o.",
+"tourism": "hotel"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.5871212,
+49.1857936
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "node/14206998560",
+"addr:housenumber": "300/33",
+"addr:place": "Staré Brno",
+"addr:postcode": "60300",
+"addr:street": "Křížkovského",
+"contact:phone": "+420 530 334 330",
+"contact:website": "https://goodnite.cz/stay/expo-dream-guesthouse-brno",
+"name": "Expo Dream",
+"operator": "Majordo Hospitality s.r.o.",
+"tourism": "guest_house"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.5865982,
+49.1868866
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "node/1460987628",
+"addr:city": "Brno",
+"addr:housenumber": "128",
+"addr:postcode": "60300",
+"addr:street": "Hlinky",
+"check_date": "2025-12-03",
+"name": "Integrity",
+"tourism": "guest_house"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.5778746,
+49.1912726
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "node/1461015270",
+"check_date": "2024-03-26",
+"name": "AMI penzion",
+"tourism": "guest_house"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.5686928,
+49.1974495
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "node/1473369156",
+"addr:city": "Brno",
+"addr:housenumber": "9",
+"addr:postcode": "60200",
+"addr:street": "Anenská",
+"name": "Cyro",
+"stars": "3",
+"tourism": "hotel"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.6029714,
+49.190896
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "node/1514446596",
+"addr:city": "Brno",
+"addr:housenumber": "1941/27",
+"addr:postcode": "60200",
+"addr:street": "třída Kpt. Jaroše",
+"check_date": "2026-10-09",
+"name": "Europa",
+"tourism": "hotel",
+"wheelchair": "no"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.6103966,
+49.2027016
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "node/1526309766",
+"bus": "yes",
+"name": "Kolejní",
+"public_transport": "stop_position",
+"source": "survey",
+"@relations": [
+{
+"role": "stop",
+"rel": 9464905,
+"reltags": {
+"bus": "yes",
+"name": "Kolejní",
+"network": "Integrovaný dopravní systém Jihomoravského kraje",
+"network:short": "IDS JMK",
+"network:wikidata": "Q12020731",
+"public_transport": "stop_area",
+"type": "public_transport",
+"zone": "101"
+}
+}
+]
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.5718105,
+49.2306809
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "node/1581072062",
+"@relations": [
+{
+"role": "platform",
+"rel": 9256735,
+"reltags": {
+"description": "Streckenabschnitt Prag - Brünn wird nur einmal am Tag bedient. Hat im nationalen ČSAD-Netzwerk die Nummer 144100.",
+"description:cs": "Sekce Praha - Brno se podává pouze jednou denně. Má číslo 144100 v národní síti ČSAD.",
+"from": "Plzeň, CAN Husova",
+"name": "Flixbus 851: Plzeň, CAN Husova => Brno, autobusové nádraží Hotel Grand",
+"name:cs": "Flixbus 851: Plzeň, CAN Husova => Brno, autobusové nádraží Hotel Grand",
+"name:de": "Flixbus 851: Pilsen, CAN Husova => Brünn, Busbahnhof Hotel Grand",
+"network": "Flixbus",
+"network:website": "https://www.flixbus.cz/",
+"network:wikidata": "Q15712258",
+"network:wikipedia": "en:Flixbus",
+"operator": "UMBRELLA Coach & Buses s.r.o",
+"public_transport:version": "2",
+"ref": "851",
+"route": "bus",
+"to": "Brno, autobusové nádraží Hotel Grand",
+"type": "route"
+}
+}
+]
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+13.4037203,
+49.7482787
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "node/1581072073",
+"@relations": [
+{
+"role": "stop",
+"rel": 9256735,
+"reltags": {
+"description": "Streckenabschnitt Prag - Brünn wird nur einmal am Tag bedient. Hat im nationalen ČSAD-Netzwerk die Nummer 144100.",
+"description:cs": "Sekce Praha - Brno se podává pouze jednou denně. Má číslo 144100 v národní síti ČSAD.",
+"from": "Plzeň, CAN Husova",
+"name": "Flixbus 851: Plzeň, CAN Husova => Brno, autobusové nádraží Hotel Grand",
+"name:cs": "Flixbus 851: Plzeň, CAN Husova => Brno, autobusové nádraží Hotel Grand",
+"name:de": "Flixbus 851: Pilsen, CAN Husova => Brünn, Busbahnhof Hotel Grand",
+"network": "Flixbus",
+"network:website": "https://www.flixbus.cz/",
+"network:wikidata": "Q15712258",
+"network:wikipedia": "en:Flixbus",
+"operator": "UMBRELLA Coach & Buses s.r.o",
+"public_transport:version": "2",
+"ref": "851",
+"route": "bus",
+"to": "Brno, autobusové nádraží Hotel Grand",
+"type": "route"
+}
+}
+]
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+13.40362,
+49.7483197
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "node/1581227578",
+"@relations": [
+{
+"role": "stop",
+"rel": 9256734,
+"reltags": {
+"description": "Streckenabschnitt Prag - Brünn wird nur einmal am Tag bedient. Hat im nationalen ČSAD-Netzwerk die Nummer 144100.",
+"description:cs": "Sekce Praha - Brno se podává pouze jednou denně. Má číslo 144100 v národní síti ČSAD.",
+"from": "Brno, autobusové nádraží Hotel Grand",
+"name": "Flixbus 851: Brno, autobusové nádraží Hotel Grand => Plzeň, CAN Husova",
+"name:de": "Flixbus 851: Brünn, Busbahnhof Hotel Grand => Pilsen, CAN Husova",
+"network": "Flixbus",
+"network:website": "https://www.flixbus.cz/",
+"network:wikidata": "Q15712258",
+"network:wikipedia": "en:Flixbus",
+"operator": "UMBRELLA Coach & Buses s.r.o",
+"public_transport:version": "2",
+"ref": "851",
+"route": "bus",
+"to": "Plzeň, CAN Husova",
+"type": "route"
+}
+}
+]
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+13.4035478,
+49.7485269
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "node/1581227590",
+"@relations": [
+{
+"role": "platform",
+"rel": 9256734,
+"reltags": {
+"description": "Streckenabschnitt Prag - Brünn wird nur einmal am Tag bedient. Hat im nationalen ČSAD-Netzwerk die Nummer 144100.",
+"description:cs": "Sekce Praha - Brno se podává pouze jednou denně. Má číslo 144100 v národní síti ČSAD.",
+"from": "Brno, autobusové nádraží Hotel Grand",
+"name": "Flixbus 851: Brno, autobusové nádraží Hotel Grand => Plzeň, CAN Husova",
+"name:de": "Flixbus 851: Brünn, Busbahnhof Hotel Grand => Pilsen, CAN Husova",
+"network": "Flixbus",
+"network:website": "https://www.flixbus.cz/",
+"network:wikidata": "Q15712258",
+"network:wikipedia": "en:Flixbus",
+"operator": "UMBRELLA Coach & Buses s.r.o",
+"public_transport:version": "2",
+"ref": "851",
+"route": "bus",
+"to": "Plzeň, CAN Husova",
+"type": "route"
+}
+}
+]
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+13.403389,
+49.748602
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "node/1617938296",
+"@relations": [
+{
+"role": "stop",
+"rel": 9550930,
+"reltags": {
+"from": "Brno, autobusové nádraží Hotel Grand",
+"name": "Flixbus 895: Brno, autobusové nádraží Hotel Grand => Zagreb, autobusni kolodvor",
+"name:cs": "Flixbus 895: Brno, autobusové nádraží Hotel Grand => Záhřeb, autobusové nádraží",
+"name:de": "Flixbus 895: Brünn, Busbahnhof Hotel Grand => Zagreb, Busbahnhof",
+"name:hr": "Flixbus 895: Brno, autobusni kolodvor Hotel Grand => Zagreb, autobusni kolodvor",
+"name:sl": "Flixbus 895: Brno, avtobusna postaja Hotel Grand => Zagreb, avtobusna postaja",
+"network": "Flixbus",
+"network:wikidata": "Q15712258",
+"network:wikipedia": "en:Flixbus",
+"operator": "Hiems",
+"public_transport:version": "2",
+"ref": "895",
+"route": "bus",
+"to": "Zagreb, autobusni kolodvor",
+"type": "route",
+"website": "https://www.muenchen-zob.de/de/carriers/1/connections/895"
+}
+},
+{
+"role": "stop",
+"rel": 9550931,
+"reltags": {
+"from": "Zagreb, autobusna stanica",
+"name": "Flixbus 895: Zagreb, autobusna stanica => Brno, autobusové nádraží Hotel Grand",
+"name:cs": "Flixbus 895: Záhřeb, autobusové nádraží => Brno, autobusové nádraží Hotel Grand",
+"name:de": "Flixbus 895: Zagreb, Busbahnhof => Brünn, Busbahnhof Hotel Grand",
+"name:hr": "Flixbus 895: Zagreb, autobusna stanica => Brno, autobusna stanica Hotel Grand",
+"name:sl": "Flixbus 895: Zagreb, avtobusna postaja => Brno, avtobusna postaja Hotel Grand",
+"network": "Flixbus",
+"network:wikidata": "Q15712258",
+"network:wikipedia": "en:Flixbus",
+"operator": "Hiems",
+"public_transport:version": "2",
+"ref": "895",
+"route": "bus",
+"to": "Brno, autobusové nádraží Hotel Grand",
+"type": "route",
+"website": "https://www.muenchen-zob.de/de/carriers/1/connections/895"
+}
+}
+]
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+15.99223,
+45.8035095
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "node/1653494109",
+"addr:city": "Brno",
+"addr:housenumber": "1",
+"addr:postcode": "61200",
+"addr:street": "Edisonova",
+"name": "Penzion Edison",
+"tourism": "hotel",
+"website": "http://www.pension-edison.cz/"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.5757633,
+49.2284949
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "node/1717440451",
+"amenity": "restaurant",
+"check_date": "2025-09-19",
+"cuisine": "regional",
+"name": "Švejk Restaurant & Penzion",
+"opening_hours": "Mo-Sa 11:00-23:00; Su 11:00-21:00",
+"payment:cash": "yes",
+"payment:credit_cards": "yes",
+"payment:debit_cards": "yes",
+"website": "https://www.svejk.cz/"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.5789432,
+49.169082
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "node/1719270773",
+"name:signed": "no",
+"tourism": "hotel"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.4875846,
+49.2079496
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "node/1744564213",
+"name": "Prometheus",
+"tourism": "hotel",
+"website": "https://hotel-prometheus.cz/"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.5835466,
+49.2338726
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "node/1825393285",
+"name": "Penzion Marie",
+"source": "survey",
+"tourism": "guest_house"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.5045491,
+49.2468956
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "node/1825393297",
+"name": "U Šuláka",
+"source": "survey",
+"tourism": "hotel"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.506127,
+49.2464979
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "node/1825994738",
+"name": "Fontána",
+"source": "survey",
+"stars": "3",
+"tourism": "hotel"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.513936,
+49.2461513
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "node/1825994740",
+"name": "Neptun",
+"source": "survey",
+"stars": "2",
+"tourism": "hotel"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.5142769,
+49.2451871
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "node/2171452063",
+"addr:city": "Brno",
+"addr:housenumber": "11",
+"addr:postcode": "60200",
+"addr:street": "Panská",
+"check_date": "2024-07-07",
+"name": "Hostel Mitte",
+"tourism": "hostel",
+"website": "https://www.hostelmitte.com/"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.607926,
+49.1933398
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "node/2213112182",
+"addr:city": "Brno",
+"addr:housenumber": "10",
+"addr:postcode": "60200",
+"addr:street": "Starobrněnská",
+"check_date": "2025-11-04",
+"internet_access": "yes",
+"internet_access:fee": "yes",
+"name": "Royal Ricc",
+"phone": "+420 542 219 262",
+"stars": "4",
+"tourism": "hotel",
+"website": "https://www.royalricc.cz/"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.6071897,
+49.192561
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "node/2213115865",
+"addr:city": "Brno",
+"addr:housenumber": "6",
+"addr:postcode": "60200",
+"addr:street": "Drobného",
+"check_date": "2024-06-25",
+"internet_access": "yes",
+"internet_access:fee": "no",
+"name": "Arte",
+"phone": "+420 530 321 281",
+"stars": "4",
+"tourism": "hotel",
+"website": "https://hotelarte.cz/"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.6136038,
+49.2045211
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "node/2276077633",
+"addr:city": "Brno",
+"addr:housenumber": "10a",
+"addr:postcode": "60200",
+"addr:street": "Cejl",
+"name": "Ubytovna - POHODA, s.r.o.",
+"tourism": "hotel"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.6175259,
+49.1959998
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "node/2308110495",
+"addr:city": "Brno",
+"addr:housenumber": "2",
+"addr:postcode": "60200",
+"addr:street": "Šilingrovo náměstí",
+"check_date": "2026-04-13",
+"internet_access": "wlan",
+"internet_access:fee": "no",
+"name": "Grand Palace Brno",
+"stars": "5",
+"tourism": "hotel",
+"website": "https://www.grandpalace.cz/",
+"wheelchair": "yes"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.6055663,
+49.1921304
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "node/2380597476",
+"building": "yes",
+"name": "Církevní domov mládeže"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.5979385,
+49.2010976
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "node/2401288665",
+"alt_name": "Bar u Šneka",
+"amenity": "pub",
+"check_date:opening_hours": "2026-03-24",
+"name": "Restaurace za Hotelem",
+"opening_hours": "Mo-Su 17:00-24:00"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.6299808,
+49.1736733
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "node/2641851083",
+"@relations": [
+{
+"role": "platform",
+"rel": 9550930,
+"reltags": {
+"from": "Brno, autobusové nádraží Hotel Grand",
+"name": "Flixbus 895: Brno, autobusové nádraží Hotel Grand => Zagreb, autobusni kolodvor",
+"name:cs": "Flixbus 895: Brno, autobusové nádraží Hotel Grand => Záhřeb, autobusové nádraží",
+"name:de": "Flixbus 895: Brünn, Busbahnhof Hotel Grand => Zagreb, Busbahnhof",
+"name:hr": "Flixbus 895: Brno, autobusni kolodvor Hotel Grand => Zagreb, autobusni kolodvor",
+"name:sl": "Flixbus 895: Brno, avtobusna postaja Hotel Grand => Zagreb, avtobusna postaja",
+"network": "Flixbus",
+"network:wikidata": "Q15712258",
+"network:wikipedia": "en:Flixbus",
+"operator": "Hiems",
+"public_transport:version": "2",
+"ref": "895",
+"route": "bus",
+"to": "Zagreb, autobusni kolodvor",
+"type": "route",
+"website": "https://www.muenchen-zob.de/de/carriers/1/connections/895"
+}
+},
+{
+"role": "platform",
+"rel": 9550931,
+"reltags": {
+"from": "Zagreb, autobusna stanica",
+"name": "Flixbus 895: Zagreb, autobusna stanica => Brno, autobusové nádraží Hotel Grand",
+"name:cs": "Flixbus 895: Záhřeb, autobusové nádraží => Brno, autobusové nádraží Hotel Grand",
+"name:de": "Flixbus 895: Zagreb, Busbahnhof => Brünn, Busbahnhof Hotel Grand",
+"name:hr": "Flixbus 895: Zagreb, autobusna stanica => Brno, autobusna stanica Hotel Grand",
+"name:sl": "Flixbus 895: Zagreb, avtobusna postaja => Brno, avtobusna postaja Hotel Grand",
+"network": "Flixbus",
+"network:wikidata": "Q15712258",
+"network:wikipedia": "en:Flixbus",
+"operator": "Hiems",
+"public_transport:version": "2",
+"ref": "895",
+"route": "bus",
+"to": "Brno, autobusové nádraží Hotel Grand",
+"type": "route",
+"website": "https://www.muenchen-zob.de/de/carriers/1/connections/895"
+}
+}
+]
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+15.4099949,
+47.0365362
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "node/2642166173",
+"addr:city": "Brno",
+"addr:housenumber": "1",
+"addr:postcode": "60200",
+"addr:street": "Vodní",
+"name": "EEL accommodation Brno",
+"note": "apartments www.accommodationbrno.cz",
+"phone": "+420 775636635",
+"tourism": "hotel",
+"website": "http://www.accommodationbrno.cz/"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.6058113,
+49.1896117
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "node/2660376366",
+"check_date": "2026-02-07",
+"internet_access": "wlan",
+"internet_access:fee": "no",
+"name": "A Sport hotel",
+"smoking": "separated",
+"stars": "3",
+"tourism": "hotel",
+"website": "https://www.a-sporthotel.cz/"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.5840648,
+49.2267888
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "node/2816852130",
+"addr:city": "Brno",
+"addr:housenumber": "347/250",
+"addr:postcode": "63700",
+"addr:street": "Veslařská",
+"name": "Parkhotel",
+"tourism": "hotel",
+"website": "http://www.parkhotel.cz"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.5644699,
+49.1945747
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "node/2880525375",
+"@relations": [
+{
+"role": "guidepost",
+"rel": 536638,
+"reltags": {
+"colour": "green",
+"complete": "no",
+"destinations": "Devět křížů;Obora",
+"from": "Devět křížů (hotel)",
+"kct_green": "major",
+"name": "[Z] Devět křížů (hotel) - Stinská",
+"network": "lwn",
+"network:type": "lwn",
+"operator": "cz:KČT",
+"osmc:symbol": "green:white:green_bar",
+"ref": "134519",
+"route": "hiking",
+"to": "Stinská",
+"type": "route"
+}
+}
+]
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.4457488,
+49.2446754
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "node/288390162",
+"addr:city": "Brno-Obřany",
+"addr:housenumber": "632/6",
+"addr:postcode": "64400",
+"addr:street": "Panská lícha",
+"name": "Panská lícha",
+"stars": "3",
+"tourism": "hotel"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.63558,
+49.2464308
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "node/2909177430",
+"addr:city": "Brno",
+"addr:housenumber": "298/19",
+"addr:postcode": "60300",
+"addr:street": "Zahradnická",
+"name": "Hotel Riverside",
+"tourism": "hotel",
+"website": "https://www.goodnite.cz/"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.5981281,
+49.1866862
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "node/2918023550",
+"addr:city": "Brno",
+"addr:housenumber": "1942/29",
+"addr:postcode": "60200",
+"addr:street": "třída Kpt. Jaroše",
+"check_date": "2026-06-26",
+"name": "Amphone",
+"phone": "+420 545 428 310",
+"stars": "3",
+"tourism": "hotel",
+"wheelchair": "yes"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.6103832,
+49.2028908
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "node/296444612",
+"addr:city": "Brno",
+"addr:conscriptionnumber": "1288",
+"addr:housenumber": "1288/9",
+"addr:place": "Černá Pole",
+"addr:postcode": "60200",
+"addr:street": "Schodová",
+"addr:streetnumber": "9",
+"air_conditioning": "yes",
+"email": "info@ubytovanivbrne.eu",
+"internet_access": "wlan",
+"internet_access:fee": "no",
+"name": "Ubytování v Brně - Schodová",
+"phone": "+420 777 014 292",
+"ref:ruian:addr": "19301464",
+"rooms": "5",
+"tourism": "guest_house",
+"website": "https://www.ubytovanivbrne.eu/"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.612721,
+49.2077863
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "node/296509200",
+"addr:conscriptionnumber": "2556",
+"addr:country": "CZ",
+"addr:housenumber": "2556/12a",
+"addr:place": "Královo Pole",
+"addr:postcode": "61200",
+"addr:street": "Mánesova",
+"addr:streetnumber": "12a",
+"name": "Mánesovy Koleje Masarykovy Univerzity",
+"ref:ruian:addr": "19719663"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.5864998,
+49.2317101
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "node/296516333",
+"addr:conscriptionnumber": "363",
+"addr:housenumber": "363/6",
+"addr:postcode": "61900",
+"addr:street": "Pěšina",
+"addr:streetnumber": "6",
+"name": "Guesthouse Nikol",
+"tourism": "guest_house",
+"website": "http://www.ubytovaninikol.cz"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.6160281,
+49.1719061
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "node/296538119",
+"addr:city": "Brno",
+"addr:conscriptionnumber": "333",
+"addr:country": "CZ",
+"addr:housenumber": "333/19b",
+"addr:postcode": "60300",
+"addr:street": "Křídlovická",
+"addr:streetnumber": "19b",
+"name": "Hotel Omega ***",
+"source:addr": "cuzk:ruian",
+"tourism": "hotel"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.5990416,
+49.1881644
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "node/296540326",
+"addr:conscriptionnumber": "496",
+"addr:housenumber": "496/20",
+"addr:postcode": "60300",
+"addr:street": "Křížkovského",
+"addr:streetnumber": "20",
+"air_conditioning": "yes",
+"email": "reception.qbex@q-hotels.cz",
+"internet_access": "yes",
+"internet_access:fee": "no",
+"name": "Quality Hotel Brno Exhibition Centre",
+"phone": "420 543 122 111",
+"ref:ruian:addr": "19141921",
+"rooms": "200",
+"source:addr": "cuzk:ruian",
+"stars": "4",
+"tourism": "hotel",
+"website": "https://www.qualityhotelbrnoexhibitioncentre.com/",
+"wheelchair": "yes"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.5805926,
+49.1843192
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "node/296570371",
+"addr:conscriptionnumber": "469",
+"addr:housenumber": "469/71",
+"addr:postcode": "60200",
+"addr:street": "Cejl",
+"addr:streetnumber": "71",
+"name": "R.C.P.R. - reality, s. r.o.",
+"source:addr": "cuzk:ruian",
+"tourism": "hostel"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.6226956,
+49.1990121
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "node/296615490",
+"addr:conscriptionnumber": "84",
+"addr:housenumber": "84/6",
+"addr:postcode": "60200",
+"addr:street": "Radlas",
+"addr:streetnumber": "6",
+"name": "Radlas.cz ubytovna",
+"source:addr": "cuzk:ruian",
+"source:position": "cuzk:km",
+"tourism": "hotel"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.6242953,
+49.1978001
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "node/296626898",
+"addr:conscriptionnumber": "2524",
+"addr:country": "CZ",
+"addr:housenumber": "2524/12",
+"addr:postcode": "61200",
+"addr:street": "Mánesova",
+"addr:streetnumber": "12",
+"name": "Mánesovy koleje Vysokého učení technického v Brně",
+"official_name": "Mánesovy koleje",
+"ref:ruian:addr": "19719299",
+"short_name": "Mánesovy koleje VUT",
+"source:addr": "cuzk:ruian"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.5872613,
+49.2320681
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "node/296670580",
+"addr:city": "Brno",
+"addr:conscriptionnumber": "550",
+"addr:country": "CZ",
+"addr:housenumber": "550/2",
+"addr:postcode": "62700",
+"addr:street": "Krejčího",
+"addr:streetnumber": "2",
+"internet_access": "wlan",
+"internet_access:fee": "no",
+"name": "Elendris - Ubytování u kostela",
+"operator": "Jiří Bant",
+"rooms": "5",
+"smoking": "outside",
+"source:addr": "cuzk:ruian",
+"tourism": "hotel"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.6918088,
+49.1776595
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "node/296704766",
+"addr:city": "Brno",
+"addr:conscriptionnumber": "1064",
+"addr:country": "CZ",
+"addr:housenumber": "1064/38",
+"addr:postcode": "63500",
+"addr:street": "Přístavní",
+"addr:streetnumber": "38",
+"email": "santon@santon.cz",
+"fax": "+420546222361",
+"image": "http://upload.wikimedia.org/wikipedia/commons/7/78/Hotel_Santon_-_no%C4%8Dn%C3%AD_fotografie.jpg",
+"name": "OREA Wellness Hotel Santon",
+"operator": "OREA HOTELS s.r.o. Hotel Santon",
+"phone": "+420546124444",
+"source:addr": "cuzk:ruian",
+"tourism": "hotel",
+"website": "http://www.santon.cz",
+"wikidata": "Q12020408",
+"wikipedia": "cs:Hotel Santon"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.5184763,
+49.2309459
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "node/3010671320",
+"addr:city": "Brno-střed",
+"addr:conscriptionnumber": "995",
+"addr:housenumber": "66",
+"addr:place": "Staré Brno",
+"addr:postcode": "60300",
+"addr:street": "Hlinky",
+"addr:streetnumber": "70",
+"name": "Ossko, s.r.o.",
+"phone": "603 513 167",
+"ref:ruian:addr": "42207207",
+"tourism": "hotel"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.5848611,
+49.1898388
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "node/3028486913",
+"addr:city": "Brno",
+"addr:housenumber": "7",
+"addr:postcode": "60200",
+"addr:street": "Pionýrská",
+"check_date": "2025-05-24",
+"contact:phone": "+420 549 251 180",
+"name": "Juventus Club",
+"tourism": "guest_house",
+"wheelchair": "no"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.605204,
+49.2081017
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "node/3078866841",
+"addr:city": "Brno",
+"addr:housenumber": "28a",
+"addr:postcode": "60300",
+"addr:street": "Hlinky",
+"email": "info@goodnite.cz",
+"name": "Botanica",
+"operator": "Majordo Hospitality s.r.o.",
+"phone": "+420 530 334 330",
+"tourism": "hotel",
+"website": "https://hotelbotanica.cz/"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.5900898,
+49.1903784
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "node/3098401873",
+"addr:city": "Brno",
+"addr:housenumber": "12",
+"addr:postcode": "60200",
+"addr:street": "Jana Uhra",
+"internet_access": "wlan",
+"name": "Antik apartments",
+"tourism": "hostel",
+"wheelchair": "no"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.5955568,
+49.2024252
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "node/3101621346",
+"addr:city": "Brno",
+"addr:housenumber": "47a",
+"addr:postcode": "61400",
+"addr:street": "Obřanská",
+"name": "ATD invest",
+"tourism": "hotel"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.6445912,
+49.224249
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "node/3101636267",
+"addr:city": "Brno",
+"addr:housenumber": "1057/76",
+"addr:postcode": "61400",
+"addr:street": "Selská",
+"name": "Zannam",
+"phone": "+420 601 372 556",
+"stars": "3",
+"tourism": "hotel",
+"website": "https://www.zannam.cz/"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.6435273,
+49.2191417
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "node/3101636268",
+"addr:city": "Brno",
+"addr:housenumber": "14",
+"addr:postcode": "61400",
+"addr:street": "Borky",
+"check_date": "2024-04-29",
+"name": "AB-Brněnská Ubytovací",
+"tourism": "hostel"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.6441084,
+49.2179914
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "node/3101636269",
+"addr:city": "Brno",
+"addr:housenumber": "23",
+"addr:postcode": "61400",
+"addr:street": "Borky",
+"name": "Michal Hack",
+"tourism": "hostel"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.6451625,
+49.2180124
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "node/3101636270",
+"addr:city": "Brno",
+"addr:housenumber": "14",
+"addr:postcode": "61400",
+"addr:street": "Rázusova",
+"name": "Ubytovny Brno - TRANSPEX",
+"tourism": "hostel"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.6450418,
+49.2170751
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "node/3101676449",
+"addr:city": "Brno",
+"addr:housenumber": "68",
+"addr:postcode": "61400",
+"addr:street": "Vranovská",
+"name": "Penzion Derivia",
+"tourism": "guest_house",
+"wheelchair": "no"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.628072,
+49.2087931
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "node/3101685377",
+"addr:city": "Brno",
+"addr:housenumber": "58",
+"addr:postcode": "61400",
+"addr:street": "Vranovská",
+"name": "Point Pension",
+"tourism": "guest_house"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.6278858,
+49.208461
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "node/3114519060",
+"addr:city": "Brno",
+"addr:housenumber": "7",
+"addr:postcode": "60200",
+"addr:street": "Jakubské náměstí",
+"check_date": "2026-03-27",
+"name": "Hostel Jacob",
+"tourism": "hostel",
+"website": "https://www.hosteljacob.cz/"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.6087849,
+49.1970447
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "node/3114535252",
+"addr:city": "Brno",
+"addr:housenumber": "1",
+"addr:postcode": "60200",
+"addr:street": "Dvořákova",
+"check_date": "2026-03-27",
+"name": "Penzion Na Dvořákové",
+"tourism": "guest_house",
+"website": "https://www.penziondvorakova.cz/"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.6098123,
+49.1959361
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "node/315043695",
+"bench": "yes",
+"bin": "yes",
+"bus": "yes",
+"highway": "bus_stop",
+"kerb": "raised",
+"kerb:approach_aid": "no",
+"lit": "yes",
+"name": "Kolejní",
+"network": "Integrovaný dopravní systém Jihomoravského kraje",
+"network:short": "IDS JMK",
+"network:wikidata": "Q12020731",
+"network:wikipedia": "cs:Integrovaný dopravní systém Jihomoravského kraje",
+"passenger_information_display": "no",
+"public_transport": "platform",
+"shelter": "no",
+"tactile_paving": "yes",
+"@relations": [
+{
+"role": "platform",
+"rel": 9464905,
+"reltags": {
+"bus": "yes",
+"name": "Kolejní",
+"network": "Integrovaný dopravní systém Jihomoravského kraje",
+"network:short": "IDS JMK",
+"network:wikidata": "Q12020731",
+"public_transport": "stop_area",
+"type": "public_transport",
+"zone": "101"
+}
+}
+]
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.5718567,
+49.2307011
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "node/3156014563",
+"addr:city": "Brno",
+"addr:housenumber": "15",
+"addr:postcode": "60200",
+"addr:street": "Solniční",
+"disused:amenity": "restaurant",
+"name": "Restaurace Hotelu Slavia",
+"note": "Under reconstruction until 2023",
+"opening_hours": "Mo-Sa 11:00-22:00"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.6048242,
+49.1962435
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "node/3157645738",
+"addr:city": "Brno",
+"addr:housenumber": "507/50",
+"addr:postcode": "60200",
+"addr:street": "Kounicova",
+"amenity": "student_accommodation",
+"beds": "594",
+"email": "koleje.kounicova@skm.muni.cz",
+"name": "Koleje Kounicova",
+"operator": "Správa kolejí a menz Masarykovy univerzity",
+"operator:wikidata": "Q763586",
+"phone": "+420 549 49 2737",
+"rooms": "297",
+"website": "https://www.skm.muni.cz/ubytovani/koleje-muni/koleje-kounicova",
+"wikidata": "Q109336331"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.5942141,
+49.2104735
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "node/3157724318",
+"beds": "12",
+"email": "rezervace@1apartman-brno.cz",
+"internet_access": "wlan",
+"internet_access:fee": "no",
+"level": "1",
+"name": "Apartmán Brno",
+"phone": "+420 778 753 136",
+"rooms": "5",
+"smoking": "no",
+"stars": "3",
+"tourism": "guest_house",
+"website": "http://www.1apartman-brno.cz/"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.5872544,
+49.2110543
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "node/3157738559",
+"addr:city": "Brno",
+"addr:housenumber": "23",
+"addr:postcode": "61600",
+"addr:street": "Minská",
+"check_date": "2024-04-05",
+"name": "Penzion Černá",
+"tourism": "guest_house",
+"wheelchair": "no"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.585114,
+49.2105935
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "node/3157752450",
+"addr:city": "Brno",
+"addr:housenumber": "30",
+"addr:postcode": "61600",
+"addr:street": "Horova",
+"name": "Hotel Kozák",
+"tourism": "hotel"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.574573,
+49.214045
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "node/3157752451",
+"addr:city": "Brno",
+"addr:housenumber": "14a",
+"addr:postcode": "61600",
+"addr:street": "Stránského",
+"name": "Pension Nicol",
+"tourism": "guest_house"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.5691307,
+49.2136458
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "node/3158318162",
+"addr:city": "Brno",
+"addr:housenumber": "124",
+"addr:postcode": "61900",
+"addr:street": "Vídeňská",
+"name": "CITY Hotel Brno",
+"tourism": "hotel"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.6025693,
+49.138273
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "node/3158339720",
+"addr:city": "Brno",
+"addr:housenumber": "3",
+"addr:postcode": "63900",
+"addr:street": "Táborského nábřeží",
+"check_date": "2026-06-18",
+"name": "A - AUSTERLITZ Hotel",
+"tourism": "hotel"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.5944047,
+49.1860769
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "node/3159705959",
+"addr:city": "Brno",
+"addr:housenumber": "21",
+"addr:postcode": "61500",
+"addr:street": "Rokycanova",
+"internet_access": "wlan",
+"name": "Albellus",
+"tourism": "hotel"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.6421598,
+49.199801
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "node/3161305566",
+"addr:city": "Brno",
+"addr:housenumber": "347/250",
+"addr:postcode": "63700",
+"addr:street": "Veslařská",
+"amenity": "restaurant",
+"name": "Parkhotel Restaurant"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.564553,
+49.1946098
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "node/3216608107",
+"addr:city": "Brno",
+"addr:housenumber": "24",
+"addr:postcode": "60200",
+"addr:street": "Štefánikova",
+"email": "info@hostelfleda.com",
+"name": "Hostel Fléda",
+"phone": "+420 731 651 005",
+"tourism": "hostel",
+"website": "https://hostelfleda.com/",
+"wikidata": "Q111116360"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.6036124,
+49.2099379
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "node/3253689327",
+"addr:city": "Brno",
+"addr:housenumber": "12",
+"addr:postcode": "60200",
+"addr:street": "Štefánikova",
+"check_date": "2026-01-07",
+"contact:mobile": "+420 603 844 156",
+"email": "luna@penzion-luna.cz",
+"guest_house": "guest_house",
+"internet_access": "yes",
+"internet_access:fee": "customers",
+"name": "Penzion Luna",
+"phone": "+420 541 235 781",
+"tourism": "guest_house",
+"website": "https://www.penzion-luna.cz/",
+"wheelchair": "no"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.6040451,
+49.2086244
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "node/3381308798",
+"addr:city": "Brno",
+"addr:housenumber": "1a",
+"addr:postcode": "60300",
+"addr:street": "Mendlovo náměstí",
+"check_date": "2026-03-21",
+"name": "Penzion na Starém Brně",
+"operator": "Penzion na Starém Brně",
+"phone": "+420 543 247 872",
+"smoking": "outside",
+"tourism": "guest_house",
+"website": "https://www.penzion-brno.com/",
+"wikidata": "Q11062049",
+"wikipedia": "cs:Bazilika Nanebevzetí Panny Marie (Brno)"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.594268,
+49.1922858
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "node/3384130448",
+"addr:city": "Brno",
+"addr:housenumber": "10",
+"addr:postcode": "60200",
+"addr:street": "Minoritská",
+"check_date": "2026-03-26",
+"name": "Hostel u Minoritů",
+"phone": "+420 775 534 538",
+"tourism": "hostel",
+"website": "https://www.hosteluminoritu.cz/"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.6110576,
+49.1939065
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "node/3391010863",
+"addr:city": "Brno",
+"addr:housenumber": "4",
+"addr:postcode": "60200",
+"addr:street": "Jakubská",
+"check_date": "2026-04-12",
+"check_date:internet_access": "2026-04-12",
+"internet_access": "wlan",
+"name": "Hotel Pegas",
+"tourism": "hotel",
+"website": "https://hotelpegas.com",
+"wheelchair": "yes"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.6072555,
+49.1961357
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "node/3391031527",
+"addr:city": "Brno",
+"addr:housenumber": "4",
+"addr:postcode": "60200",
+"addr:street": "Novobranská",
+"internet_access": "wlan",
+"name": "John Galt",
+"tourism": "hostel"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.6127189,
+49.1945294
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "node/3408157866",
+"@relations": [
+{
+"role": "platform",
+"rel": 9256734,
+"reltags": {
+"description": "Streckenabschnitt Prag - Brünn wird nur einmal am Tag bedient. Hat im nationalen ČSAD-Netzwerk die Nummer 144100.",
+"description:cs": "Sekce Praha - Brno se podává pouze jednou denně. Má číslo 144100 v národní síti ČSAD.",
+"from": "Brno, autobusové nádraží Hotel Grand",
+"name": "Flixbus 851: Brno, autobusové nádraží Hotel Grand => Plzeň, CAN Husova",
+"name:de": "Flixbus 851: Brünn, Busbahnhof Hotel Grand => Pilsen, CAN Husova",
+"network": "Flixbus",
+"network:website": "https://www.flixbus.cz/",
+"network:wikidata": "Q15712258",
+"network:wikipedia": "en:Flixbus",
+"operator": "UMBRELLA Coach & Buses s.r.o",
+"public_transport:version": "2",
+"ref": "851",
+"route": "bus",
+"to": "Plzeň, CAN Husova",
+"type": "route"
+}
+},
+{
+"role": "platform",
+"rel": 9256735,
+"reltags": {
+"description": "Streckenabschnitt Prag - Brünn wird nur einmal am Tag bedient. Hat im nationalen ČSAD-Netzwerk die Nummer 144100.",
+"description:cs": "Sekce Praha - Brno se podává pouze jednou denně. Má číslo 144100 v národní síti ČSAD.",
+"from": "Plzeň, CAN Husova",
+"name": "Flixbus 851: Plzeň, CAN Husova => Brno, autobusové nádraží Hotel Grand",
+"name:cs": "Flixbus 851: Plzeň, CAN Husova => Brno, autobusové nádraží Hotel Grand",
+"name:de": "Flixbus 851: Pilsen, CAN Husova => Brünn, Busbahnhof Hotel Grand",
+"network": "Flixbus",
+"network:website": "https://www.flixbus.cz/",
+"network:wikidata": "Q15712258",
+"network:wikipedia": "en:Flixbus",
+"operator": "UMBRELLA Coach & Buses s.r.o",
+"public_transport:version": "2",
+"ref": "851",
+"route": "bus",
+"to": "Brno, autobusové nádraží Hotel Grand",
+"type": "route"
+}
+}
+]
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+14.2901226,
+50.0554185
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "node/3414265597",
+"addr:city": "Brno",
+"addr:housenumber": "2",
+"addr:postcode": "60200",
+"addr:street": "Zelný trh",
+"check_date": "2025-05-27",
+"email": "info@grandezzahotel.cz",
+"internet_access": "wlan",
+"name": "Grandezza Hotel",
+"phone": "+420542106010;+420603888789",
+"tourism": "hotel",
+"website": "https://www.grandezzahotel.com/",
+"wheelchair": "no",
+"wikidata": "Q28124335"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.6096209,
+49.1926046
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "node/346564098",
+"amenity": "restaurant",
+"beds": "22",
+"contact:website": "https://www.penzion-patron.cz/",
+"internet_access": "wlan",
+"name": "Penzion Patron",
+"opening_hours": "Mo-Fr 11:00-22:00; Sa 12:00-23:00; Su 12:00-21:00",
+"operator": "Pension Hubert s.r.o.",
+"tourism": "hotel"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.609095,
+49.2417521
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "node/3544166787",
+"@relations": [
+{
+"role": "stop",
+"rel": 9550930,
+"reltags": {
+"from": "Brno, autobusové nádraží Hotel Grand",
+"name": "Flixbus 895: Brno, autobusové nádraží Hotel Grand => Zagreb, autobusni kolodvor",
+"name:cs": "Flixbus 895: Brno, autobusové nádraží Hotel Grand => Záhřeb, autobusové nádraží",
+"name:de": "Flixbus 895: Brünn, Busbahnhof Hotel Grand => Zagreb, Busbahnhof",
+"name:hr": "Flixbus 895: Brno, autobusni kolodvor Hotel Grand => Zagreb, autobusni kolodvor",
+"name:sl": "Flixbus 895: Brno, avtobusna postaja Hotel Grand => Zagreb, avtobusna postaja",
+"network": "Flixbus",
+"network:wikidata": "Q15712258",
+"network:wikipedia": "en:Flixbus",
+"operator": "Hiems",
+"public_transport:version": "2",
+"ref": "895",
+"route": "bus",
+"to": "Zagreb, autobusni kolodvor",
+"type": "route",
+"website": "https://www.muenchen-zob.de/de/carriers/1/connections/895"
+}
+},
+{
+"role": "stop",
+"rel": 9550931,
+"reltags": {
+"from": "Zagreb, autobusna stanica",
+"name": "Flixbus 895: Zagreb, autobusna stanica => Brno, autobusové nádraží Hotel Grand",
+"name:cs": "Flixbus 895: Záhřeb, autobusové nádraží => Brno, autobusové nádraží Hotel Grand",
+"name:de": "Flixbus 895: Zagreb, Busbahnhof => Brünn, Busbahnhof Hotel Grand",
+"name:hr": "Flixbus 895: Zagreb, autobusna stanica => Brno, autobusna stanica Hotel Grand",
+"name:sl": "Flixbus 895: Zagreb, avtobusna postaja => Brno, avtobusna postaja Hotel Grand",
+"network": "Flixbus",
+"network:wikidata": "Q15712258",
+"network:wikipedia": "en:Flixbus",
+"operator": "Hiems",
+"public_transport:version": "2",
+"ref": "895",
+"route": "bus",
+"to": "Brno, autobusové nádraží Hotel Grand",
+"type": "route",
+"website": "https://www.muenchen-zob.de/de/carriers/1/connections/895"
+}
+}
+]
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.413611,
+48.1909008
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "node/3601994344",
+"check_date": "2026-02-26",
+"name": "SONO Centrum",
+"smoking": "isolated",
+"source": "survey;uhul:ortofoto",
+"tourism": "hotel",
+"website": "https://www.sono.cz/",
+"wheelchair": "yes",
+"wikidata": "Q30046346"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.5885758,
+49.20944
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "node/361171310",
+"addr:city": "Brno",
+"addr:housenumber": "488/49",
+"addr:postcode": "60373",
+"addr:street": "Křížkovského",
+"alt_name": "OREA Hotel Voro",
+"email": "rezervace.voro@orea.cz",
+"internet_access": "wlan",
+"internet_access:fee": "no",
+"name": "Hotel Voro",
+"old_name": "Hotel Voroněž II.",
+"operator": "Orea",
+"phone": "420 543 142 035",
+"rooms": "110",
+"tourism": "hotel",
+"website": "https://www.orea.cz/hotel-voro"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.5834834,
+49.1848252
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "node/3701251395",
+"@relations": [
+{
+"role": "platform",
+"rel": 9258415,
+"reltags": {
+"description": "Hat im nationalen ČSAD-Netzwerk die Nummer 172100.",
+"description:cs": "Má číslo 172100 v národní síti ČSAD.",
+"from": "Brno, Autobusové nádraží Hotel Grand",
+"name": "Flixbus 850: Brno, Autobusové nádraží Hotel Grand => Praha, ÚAN Florenc",
+"name:cs": "Flixbus 850: Brno, Autobusové nádraží Hotel Grand => Praha, ÚAN Florenc",
+"name:de": "Flixbus 850: Brünn, Busbahnhof Hotel Grand => Prag, ÚAN Florenc",
+"network": "Flixbus",
+"network:website": "https://global.flixbus.com/",
+"network:wikidata": "Q15712258",
+"network:wikipedia": "en:Flixbus",
+"operator": "UMBRELLA Coach & Buses s.r.o",
+"public_transport:version": "2",
+"ref": "850",
+"route": "bus",
+"to": "Praha, ÚAN Florenc",
+"type": "route"
+}
+},
+{
+"role": "platform",
+"rel": 9258416,
+"reltags": {
+"description": "Hat im nationalen ČSAD-Netzwerk die Nummer 172100.",
+"description:cs": "Má číslo 172100 v národní síti ČSAD.",
+"from": "Praha, ÚAN Florenc",
+"name": "Flixbus 850: Praha, ÚAN Florenc => Brno, Autobusové nádraží Hotel Grand",
+"name:cs": "Flixbus 850: Praha, ÚAN Florenc => Brno, Autobusové nádraží Hotel Grand",
+"name:de": "Flixbus 850: Prag, ÚAN Florenc => Brünn, Busbahnhof Hotel Grand",
+"network": "Flixbus",
+"network:website": "https://global.flixbus.com/",
+"network:wikidata": "Q15712258",
+"network:wikipedia": "en:Flixbus",
+"operator": "UMBRELLA Coach & Buses s.r.o",
+"public_transport:version": "2",
+"ref": "850",
+"route": "bus",
+"to": "Brno, Autobusové nádraží Hotel Grand",
+"type": "route"
+}
+}
+]
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+14.4758733,
+50.0382479
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "node/371444149",
+"access": "private",
+"name": "Myslivna",
+"source": "cuzk:km",
+"tourism": "chalet"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.5167116,
+49.1823969
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "node/3719788551",
+"addr:city": "Brno",
+"addr:housenumber": "52",
+"addr:postcode": "60200",
+"addr:street": "Bratislavská",
+"check_date": "2024-07-21",
+"internet_access": "wlan",
+"internet_access:fee": "yes",
+"name": "eFi Hotel",
+"phone": "+420 515 555 500",
+"tourism": "hotel",
+"website": "https://www.efihotel.cz/",
+"wheelchair": "yes"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.6205155,
+49.199622
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "node/3719839357",
+"addr:city": "Brno",
+"addr:housenumber": "96",
+"addr:postcode": "60300",
+"addr:street": "Hlinky",
+"check_date": "2026-03-06",
+"name": "Penzion Locanda",
+"tourism": "guest_house"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.5822753,
+49.1901784
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "node/3767114930",
+"name": "Hotel Garni",
+"tourism": "hotel"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.579067,
+49.1929927
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "node/3772636557",
+"name": "Victoria",
+"source": "survey",
+"tourism": "hotel"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.6388201,
+49.222414
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "node/3790214806",
+"@relations": [
+{
+"role": "guidepost",
+"rel": 536638,
+"reltags": {
+"colour": "green",
+"complete": "no",
+"destinations": "Devět křížů;Obora",
+"from": "Devět křížů (hotel)",
+"kct_green": "major",
+"name": "[Z] Devět křížů (hotel) - Stinská",
+"network": "lwn",
+"network:type": "lwn",
+"operator": "cz:KČT",
+"osmc:symbol": "green:white:green_bar",
+"ref": "134519",
+"route": "hiking",
+"to": "Stinská",
+"type": "route"
+}
+}
+]
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.2956377,
+49.2685718
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "node/3791832883",
+"@relations": [
+{
+"role": "guidepost",
+"rel": 536638,
+"reltags": {
+"colour": "green",
+"complete": "no",
+"destinations": "Devět křížů;Obora",
+"from": "Devět křížů (hotel)",
+"kct_green": "major",
+"name": "[Z] Devět křížů (hotel) - Stinská",
+"network": "lwn",
+"network:type": "lwn",
+"operator": "cz:KČT",
+"osmc:symbol": "green:white:green_bar",
+"ref": "134519",
+"route": "hiking",
+"to": "Stinská",
+"type": "route"
+}
+}
+]
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.3050476,
+49.2677929
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "node/3824679282",
+"addr:city": "Brno",
+"addr:housenumber": "409",
+"addr:postcode": "62000",
+"addr:street": "Písníky",
+"name": "Penzion Colatransport",
+"phone": "+420545229300",
+"tourism": "guest_house",
+"website": "http://www.colatransport.cz/ubytovani-brno"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.6562729,
+49.1423927
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "node/3929623723",
+"addr:city": "Brno",
+"addr:housenumber": "26",
+"addr:postcode": "62700",
+"addr:street": "Přemyslovo náměstí",
+"check_date": "2026-06-25",
+"name": "Sluneční dvůr",
+"tourism": "hotel"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.6841586,
+49.1781743
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "node/3932683315",
+"addr:city": "Brno",
+"addr:housenumber": "46",
+"addr:postcode": "60200",
+"addr:street": "Hybešova",
+"check_date": "2026-05-07",
+"name": "Starobrněnská ubytovna",
+"tourism": "hostel"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.5992179,
+49.1892688
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "node/3932697434",
+"addr:city": "Brno",
+"addr:housenumber": "3",
+"addr:postcode": "63900",
+"addr:street": "Táborského nábřeží",
+"amenity": "love_hotel",
+"name": "Hodinový hotel Brno",
+"phone": "+420 543 214 718",
+"website": "https://www.hodinovyhotel-brno.cz/"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.594284,
+49.1860261
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "node/4045576696",
+"addr:city": "Brno",
+"addr:housenumber": "29",
+"addr:postcode": "63400",
+"addr:street": "Rybnická",
+"check_date": "2025-11-20",
+"name": "Levandule",
+"phone": "+420 774 437 434",
+"tourism": "guest_house",
+"website": "https://www.penzionlevandule.com/",
+"wheelchair": "yes"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.5636995,
+49.1833479
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "node/4060292348",
+"addr:city": "Brno",
+"addr:housenumber": "4",
+"addr:postcode": "60200",
+"addr:street": "Běhounská",
+"check_date": "2026-03-25",
+"name": "Apartmánový Dům Centrum",
+"tourism": "hotel"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.6091807,
+49.1959239
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "node/413675313",
+"check_date": "2024-06-16",
+"name": "Penzion Kovárna",
+"source": "cuzk:km",
+"tourism": "guest_house"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.527575,
+49.1737111
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "node/4154254927",
+"check_date": "2026-06-02",
+"name": "Hotel Belcredi",
+"tourism": "hotel",
+"website": "http://www.hotelbelcredi.cz/"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.6975739,
+49.2054872
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "node/4166906881",
+"addr:city": "Brno",
+"addr:housenumber": "4",
+"addr:postcode": "60200",
+"addr:street": "Minoritská",
+"check_date": "2026-05-25",
+"email": "penzion@penzionplaczek.cz",
+"name": "Penzion Placzek",
+"phone": "+420 602 205 555",
+"tourism": "guest_house",
+"website": "http://www.penzionplaczek.cz/"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.6107167,
+49.1940501
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "node/4233327293",
+"addr:city": "Brno",
+"addr:housenumber": "61",
+"addr:postcode": "61200",
+"addr:street": "Poděbradova",
+"check_date": "2025-12-12",
+"internet_access": "wlan",
+"name": "Královská cesta",
+"phone": "+420 722 740 717",
+"tourism": "guest_house",
+"website": "https://www.kralovskacesta.com/"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.5991454,
+49.2197561
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "node/4244258089",
+"tourism": "hostel"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.665833,
+49.1830478
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "node/4336778490",
+"addr:housenumber": "3a",
+"addr:street": "Tkalcovská",
+"internet_access": "wlan",
+"name": "Albrecht Tkalcovská",
+"tourism": "guest_house"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.6267707,
+49.200034
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "node/448688070",
+"@relations": [
+{
+"role": "guidepost",
+"rel": 536638,
+"reltags": {
+"colour": "green",
+"complete": "no",
+"destinations": "Devět křížů;Obora",
+"from": "Devět křížů (hotel)",
+"kct_green": "major",
+"name": "[Z] Devět křížů (hotel) - Stinská",
+"network": "lwn",
+"network:type": "lwn",
+"operator": "cz:KČT",
+"osmc:symbol": "green:white:green_bar",
+"ref": "134519",
+"route": "hiking",
+"to": "Stinská",
+"type": "route"
+}
+}
+]
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.4530859,
+49.2541695
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "node/448688086",
+"@relations": [
+{
+"role": "guidepost",
+"rel": 536638,
+"reltags": {
+"colour": "green",
+"complete": "no",
+"destinations": "Devět křížů;Obora",
+"from": "Devět křížů (hotel)",
+"kct_green": "major",
+"name": "[Z] Devět křížů (hotel) - Stinská",
+"network": "lwn",
+"network:type": "lwn",
+"operator": "cz:KČT",
+"osmc:symbol": "green:white:green_bar",
+"ref": "134519",
+"route": "hiking",
+"to": "Stinská",
+"type": "route"
+}
+}
+]
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.4615703,
+49.254732
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "node/448856003",
+"@relations": [
+{
+"role": "guidepost",
+"rel": 536638,
+"reltags": {
+"colour": "green",
+"complete": "no",
+"destinations": "Devět křížů;Obora",
+"from": "Devět křížů (hotel)",
+"kct_green": "major",
+"name": "[Z] Devět křížů (hotel) - Stinská",
+"network": "lwn",
+"network:type": "lwn",
+"operator": "cz:KČT",
+"osmc:symbol": "green:white:green_bar",
+"ref": "134519",
+"route": "hiking",
+"to": "Stinská",
+"type": "route"
+}
+}
+]
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.4667242,
+49.2339336
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "node/448856005",
+"@relations": [
+{
+"role": "guidepost",
+"rel": 536638,
+"reltags": {
+"colour": "green",
+"complete": "no",
+"destinations": "Devět křížů;Obora",
+"from": "Devět křížů (hotel)",
+"kct_green": "major",
+"name": "[Z] Devět křížů (hotel) - Stinská",
+"network": "lwn",
+"network:type": "lwn",
+"operator": "cz:KČT",
+"osmc:symbol": "green:white:green_bar",
+"ref": "134519",
+"route": "hiking",
+"to": "Stinská",
+"type": "route"
+}
+}
+]
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.4565601,
+49.2253072
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "node/448856022",
+"@relations": [
+{
+"role": "guidepost",
+"rel": 536638,
+"reltags": {
+"colour": "green",
+"complete": "no",
+"destinations": "Devět křížů;Obora",
+"from": "Devět křížů (hotel)",
+"kct_green": "major",
+"name": "[Z] Devět křížů (hotel) - Stinská",
+"network": "lwn",
+"network:type": "lwn",
+"operator": "cz:KČT",
+"osmc:symbol": "green:white:green_bar",
+"ref": "134519",
+"route": "hiking",
+"to": "Stinská",
+"type": "route"
+}
+}
+]
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.4756775,
+49.2555888
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "node/467157741",
+"name": "Penzion Eliot",
+"sport": "horse_racing",
+"tourism": "guest_house"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.5031591,
+49.2106074
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "node/4708816690",
+"check_date": "2026-04-17",
+"name": "Ubytování Moravan",
+"name:uk": "Хостел Мораван",
+"service:copy": "yes",
+"service:scan": "yes",
+"tourism": "hostel"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.6246167,
+49.1939736
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "node/4720492832",
+"addr:conscriptionnumber": "797",
+"addr:housenumber": "797/1",
+"addr:place": "Bohunice",
+"addr:postcode": "62500",
+"addr:street": "Studentská",
+"addr:streetnumber": "1",
+"breakfast": "Mo-Fr 07:30-10:00; Sa-Su 08:00-10:00",
+"email": "info@campea-aparthotel.cz",
+"internet_access": "wlan",
+"internet_access:fee": "yes",
+"name": "Campea Aparthotel",
+"operator": "X line s.r.o.",
+"phone": "+420 601 367 426",
+"tourism": "hotel",
+"website": "https://www.campea-aparthotel.cz/"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.5684093,
+49.1796184
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "node/4730875621",
+"addr:housenumber": "1225/26",
+"addr:postcode": "62100",
+"addr:street": "Ječná",
+"check_date": "2024-04-25",
+"internet_access": "wlan",
+"name": "Building cz s.r.o.",
+"opening_hours": "Mo-Su 07:00-22:00",
+"phone": "549271298",
+"tourism": "hostel",
+"website": "http://www.buildingcz.cz"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.5798295,
+49.2427543
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "node/4836646021",
+"addr:city": "Brno",
+"addr:housenumber": "12",
+"addr:postcode": "63900",
+"addr:street": "Holandská",
+"check_date": "2025-04-25",
+"name": "Hotel Courtyard by Marriott Brno",
+"phone": "+420 515 519 519",
+"tourism": "hotel",
+"website": "https://www.marriott.com/hotels/travel/brqcy-courtyard-brno/"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.6056945,
+49.1821961
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "node/4911507036",
+"addr:city": "Brno",
+"addr:housenumber": "11",
+"addr:postcode": "60200",
+"addr:street": "Dominikánská",
+"air_conditioning": "no",
+"alt_name": "Hostel 11",
+"email": "info@hosteleleven.com",
+"guest_house": "hostel",
+"internet_access": "wlan",
+"internet_access:fee": "customers",
+"name": "Hostel Eleven",
+"payment:apple_pay": "yes",
+"payment:cards": "yes",
+"payment:cash": "yes",
+"payment:contactless": "yes",
+"payment:credit_cards": "yes",
+"payment:debit_cards": "yes",
+"payment:google_pay": "yes",
+"payment:mastercard": "yes",
+"payment:mastercard_contactless": "yes",
+"payment:visa": "yes",
+"payment:visa_debit": "yes",
+"phone": "+420734622338",
+"reservation": "recommended",
+"smoking": "no",
+"tourism": "hostel",
+"website": "https://www.hosteleleven.com/"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.60632,
+49.1930535
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "node/4930640681",
+"addr:city": "Brno",
+"addr:housenumber": "6",
+"addr:postcode": "61500",
+"addr:street": "Lazaretní",
+"check_date": "2025-05-09",
+"internet_access": "wlan",
+"name": "Hotel Lazaretní",
+"operator": "ATD stav s.r.o.",
+"phone": "+420 608 595 634",
+"rooms": "30",
+"tourism": "hotel",
+"website": "https://hotel-lazaretni.cz/"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.6328831,
+49.202777
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "node/4930640682",
+"addr:city": "Brno",
+"addr:housenumber": "6",
+"addr:postcode": "61500",
+"addr:street": "Lazaretní",
+"amenity": "restaurant",
+"check_date:opening_hours": "2022-11-25",
+"name": "Restaurace Hotel Lazaretní",
+"opening_hours": "Mo-Su 17:00-22:00",
+"phone": "+420 608 595 634",
+"website": "https://hotel-lazaretni.cz/"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.6328134,
+49.2025843
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "node/5316230185",
+"addr:city": "Brno",
+"addr:housenumber": "3",
+"addr:postcode": "60200",
+"addr:street": "Kopečná",
+"name": "Apartmány Kopečná",
+"phone": "+420 722 275 337",
+"tourism": "hotel",
+"website": "https://www.vcentrubrna.cz/"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.6056306,
+49.1899886
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "node/5316230186",
+"addr:city": "Brno",
+"addr:housenumber": "1a",
+"addr:postcode": "60200",
+"addr:street": "Vodní",
+"name": "Apartmán na Vodní",
+"phone": "+420 722 275 337",
+"tourism": "hotel",
+"website": "https://www.vcentrubrna.cz/"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.6055689,
+49.1896573
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "node/5316320862",
+"addr:city": "Brno",
+"addr:housenumber": "7",
+"addr:postcode": "60200",
+"addr:street": "Jakubské náměstí",
+"check_date": "2026-03-27",
+"name": "Apartmán Jakubské nám.",
+"phone": "+420 722 275 337",
+"tourism": "hotel",
+"website": "https://www.vcentrubrna.cz/"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.608769,
+49.1970978
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "node/5316335421",
+"addr:city": "Brno",
+"addr:housenumber": "6",
+"addr:postcode": "60200",
+"addr:street": "Jakubské náměstí",
+"check_date": "2026-07-07",
+"name": "Apartmán Voyages",
+"phone": "+420 722 275 337",
+"tourism": "hotel",
+"website": "https://www.vcentrubrna.cz/"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.6086228,
+49.1970242
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "node/5354511589",
+"name": "Global",
+"tourism": "hotel",
+"website": "http://www.hotel-global.cz/"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.553525,
+49.1968574
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "node/544147394",
+"@relations": [
+{
+"role": "platform",
+"rel": 9258415,
+"reltags": {
+"description": "Hat im nationalen ČSAD-Netzwerk die Nummer 172100.",
+"description:cs": "Má číslo 172100 v národní síti ČSAD.",
+"from": "Brno, Autobusové nádraží Hotel Grand",
+"name": "Flixbus 850: Brno, Autobusové nádraží Hotel Grand => Praha, ÚAN Florenc",
+"name:cs": "Flixbus 850: Brno, Autobusové nádraží Hotel Grand => Praha, ÚAN Florenc",
+"name:de": "Flixbus 850: Brünn, Busbahnhof Hotel Grand => Prag, ÚAN Florenc",
+"network": "Flixbus",
+"network:website": "https://global.flixbus.com/",
+"network:wikidata": "Q15712258",
+"network:wikipedia": "en:Flixbus",
+"operator": "UMBRELLA Coach & Buses s.r.o",
+"public_transport:version": "2",
+"ref": "850",
+"route": "bus",
+"to": "Praha, ÚAN Florenc",
+"type": "route"
+}
+},
+{
+"role": "platform",
+"rel": 9258416,
+"reltags": {
+"description": "Hat im nationalen ČSAD-Netzwerk die Nummer 172100.",
+"description:cs": "Má číslo 172100 v národní síti ČSAD.",
+"from": "Praha, ÚAN Florenc",
+"name": "Flixbus 850: Praha, ÚAN Florenc => Brno, Autobusové nádraží Hotel Grand",
+"name:cs": "Flixbus 850: Praha, ÚAN Florenc => Brno, Autobusové nádraží Hotel Grand",
+"name:de": "Flixbus 850: Prag, ÚAN Florenc => Brünn, Busbahnhof Hotel Grand",
+"network": "Flixbus",
+"network:website": "https://global.flixbus.com/",
+"network:wikidata": "Q15712258",
+"network:wikipedia": "en:Flixbus",
+"operator": "UMBRELLA Coach & Buses s.r.o",
+"public_transport:version": "2",
+"ref": "850",
+"route": "bus",
+"to": "Brno, Autobusové nádraží Hotel Grand",
+"type": "route"
+}
+}
+]
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+15.5812155,
+49.3999297
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "node/544178783",
+"addr:city": "Brno",
+"addr:housenumber": "2a",
+"addr:postcode": "60200",
+"addr:street": "Sportovní",
+"air_conditioning": "yes",
+"check_date": "2025-02-15",
+"internet_access": "wlan",
+"name": "Cosmopolitan Bobycentrum",
+"payment:cash": "yes",
+"phone": "+420 533 555 933",
+"stars": "4",
+"tourism": "hotel",
+"website": "http://hotelbobycentrum.cz/",
+"wheelchair": "yes",
+"wikidata": "Q96072477"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.6080133,
+49.2121747
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "node/544458154",
+"direction": "45-135",
+"name": "Hotel Myslivna",
+"tourism": "viewpoint"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.5538418,
+49.1886673
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "node/574986495",
+"addr:city": "Brno",
+"addr:housenumber": "269/6",
+"addr:postcode": "60300",
+"addr:street": "Pisárecká",
+"check_date": "2024-11-20",
+"name": "Santander",
+"tourism": "hotel",
+"website": "https://www.hotelsantander.cz/"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.563435,
+49.1926016
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "node/5823655043",
+"addr:street": "Husova",
+"email": "husova10Z@gmail.com",
+"internet_access": "wlan",
+"internet_access:fee": "no",
+"layer": "-1",
+"name": "10-Z",
+"tourism": "hostel",
+"website": "https://10-z.cz/"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.6044299,
+49.1938582
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "node/5941380116",
+"@relations": [
+{
+"role": "stop",
+"rel": 9256734,
+"reltags": {
+"description": "Streckenabschnitt Prag - Brünn wird nur einmal am Tag bedient. Hat im nationalen ČSAD-Netzwerk die Nummer 144100.",
+"description:cs": "Sekce Praha - Brno se podává pouze jednou denně. Má číslo 144100 v národní síti ČSAD.",
+"from": "Brno, autobusové nádraží Hotel Grand",
+"name": "Flixbus 851: Brno, autobusové nádraží Hotel Grand => Plzeň, CAN Husova",
+"name:de": "Flixbus 851: Brünn, Busbahnhof Hotel Grand => Pilsen, CAN Husova",
+"network": "Flixbus",
+"network:website": "https://www.flixbus.cz/",
+"network:wikidata": "Q15712258",
+"network:wikipedia": "en:Flixbus",
+"operator": "UMBRELLA Coach & Buses s.r.o",
+"public_transport:version": "2",
+"ref": "851",
+"route": "bus",
+"to": "Plzeň, CAN Husova",
+"type": "route"
+}
+}
+]
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+14.4403714,
+50.0893944
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "node/5941380117",
+"@relations": [
+{
+"role": "stop",
+"rel": 9256734,
+"reltags": {
+"description": "Streckenabschnitt Prag - Brünn wird nur einmal am Tag bedient. Hat im nationalen ČSAD-Netzwerk die Nummer 144100.",
+"description:cs": "Sekce Praha - Brno se podává pouze jednou denně. Má číslo 144100 v národní síti ČSAD.",
+"from": "Brno, autobusové nádraží Hotel Grand",
+"name": "Flixbus 851: Brno, autobusové nádraží Hotel Grand => Plzeň, CAN Husova",
+"name:de": "Flixbus 851: Brünn, Busbahnhof Hotel Grand => Pilsen, CAN Husova",
+"network": "Flixbus",
+"network:website": "https://www.flixbus.cz/",
+"network:wikidata": "Q15712258",
+"network:wikipedia": "en:Flixbus",
+"operator": "UMBRELLA Coach & Buses s.r.o",
+"public_transport:version": "2",
+"ref": "851",
+"route": "bus",
+"to": "Plzeň, CAN Husova",
+"type": "route"
+}
+}
+]
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+14.4404377,
+50.0894474
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "node/5941380119",
+"@relations": [
+{
+"role": "stop",
+"rel": 9256735,
+"reltags": {
+"description": "Streckenabschnitt Prag - Brünn wird nur einmal am Tag bedient. Hat im nationalen ČSAD-Netzwerk die Nummer 144100.",
+"description:cs": "Sekce Praha - Brno se podává pouze jednou denně. Má číslo 144100 v národní síti ČSAD.",
+"from": "Plzeň, CAN Husova",
+"name": "Flixbus 851: Plzeň, CAN Husova => Brno, autobusové nádraží Hotel Grand",
+"name:cs": "Flixbus 851: Plzeň, CAN Husova => Brno, autobusové nádraží Hotel Grand",
+"name:de": "Flixbus 851: Pilsen, CAN Husova => Brünn, Busbahnhof Hotel Grand",
+"network": "Flixbus",
+"network:website": "https://www.flixbus.cz/",
+"network:wikidata": "Q15712258",
+"network:wikipedia": "en:Flixbus",
+"operator": "UMBRELLA Coach & Buses s.r.o",
+"public_transport:version": "2",
+"ref": "851",
+"route": "bus",
+"to": "Brno, autobusové nádraží Hotel Grand",
+"type": "route"
+}
+}
+]
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+14.4405233,
+50.0893836
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "node/5941380133",
+"@relations": [
+{
+"role": "stop",
+"rel": 9258416,
+"reltags": {
+"description": "Hat im nationalen ČSAD-Netzwerk die Nummer 172100.",
+"description:cs": "Má číslo 172100 v národní síti ČSAD.",
+"from": "Praha, ÚAN Florenc",
+"name": "Flixbus 850: Praha, ÚAN Florenc => Brno, Autobusové nádraží Hotel Grand",
+"name:cs": "Flixbus 850: Praha, ÚAN Florenc => Brno, Autobusové nádraží Hotel Grand",
+"name:de": "Flixbus 850: Prag, ÚAN Florenc => Brünn, Busbahnhof Hotel Grand",
+"network": "Flixbus",
+"network:website": "https://global.flixbus.com/",
+"network:wikidata": "Q15712258",
+"network:wikipedia": "en:Flixbus",
+"operator": "UMBRELLA Coach & Buses s.r.o",
+"public_transport:version": "2",
+"ref": "850",
+"route": "bus",
+"to": "Brno, Autobusové nádraží Hotel Grand",
+"type": "route"
+}
+}
+]
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+14.441153,
+50.0893434
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "node/5975635880",
+"check_date": "2025-12-12",
+"name": "mija",
+"tourism": "guest_house"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.5986251,
+49.2211352
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "node/5975721401",
+"check_date": "2025-07-14",
+"name": "mija",
+"phone": "737 405 844",
+"tourism": "guest_house",
+"wheelchair": "no"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.5888485,
+49.2286734
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "node/6011911961",
+"disused:tourism": "guest_house",
+"name": "Penzion U Kašny"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.6168535,
+49.2014305
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "node/613184039",
+"addr:city": "Brno",
+"addr:housenumber": "2905/2",
+"addr:postcode": "612 00",
+"addr:street": "Kolejní",
+"amenity": "fast_food",
+"capacity": "112",
+"drive_through": "no",
+"fast_food": "cafeteria",
+"level": "1",
+"name": "Menza Kolejní",
+"opening_hours": "Mo-Th 11:00-14:30; Fr 11:00-14:00; Jan off",
+"operator": "Koleje a menzy VUT v Brně",
+"takeaway": "yes",
+"website": "https://www.kam.vutbr.cz/",
+"website:menu": "https://www.kam.vutbr.cz/21default.aspx?p=menu&provoz=20",
+"wheelchair": "yes"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.5700819,
+49.2316159
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "node/613375169",
+"name": "Palacký",
+"tourism": "hotel"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.5700243,
+49.2316944
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "node/6216870254",
+"@relations": [
+{
+"role": "stop",
+"rel": 9550930,
+"reltags": {
+"from": "Brno, autobusové nádraží Hotel Grand",
+"name": "Flixbus 895: Brno, autobusové nádraží Hotel Grand => Zagreb, autobusni kolodvor",
+"name:cs": "Flixbus 895: Brno, autobusové nádraží Hotel Grand => Záhřeb, autobusové nádraží",
+"name:de": "Flixbus 895: Brünn, Busbahnhof Hotel Grand => Zagreb, Busbahnhof",
+"name:hr": "Flixbus 895: Brno, autobusni kolodvor Hotel Grand => Zagreb, autobusni kolodvor",
+"name:sl": "Flixbus 895: Brno, avtobusna postaja Hotel Grand => Zagreb, avtobusna postaja",
+"network": "Flixbus",
+"network:wikidata": "Q15712258",
+"network:wikipedia": "en:Flixbus",
+"operator": "Hiems",
+"public_transport:version": "2",
+"ref": "895",
+"route": "bus",
+"to": "Zagreb, autobusni kolodvor",
+"type": "route",
+"website": "https://www.muenchen-zob.de/de/carriers/1/connections/895"
+}
+},
+{
+"role": "stop",
+"rel": 9550931,
+"reltags": {
+"from": "Zagreb, autobusna stanica",
+"name": "Flixbus 895: Zagreb, autobusna stanica => Brno, autobusové nádraží Hotel Grand",
+"name:cs": "Flixbus 895: Záhřeb, autobusové nádraží => Brno, autobusové nádraží Hotel Grand",
+"name:de": "Flixbus 895: Zagreb, Busbahnhof => Brünn, Busbahnhof Hotel Grand",
+"name:hr": "Flixbus 895: Zagreb, autobusna stanica => Brno, autobusna stanica Hotel Grand",
+"name:sl": "Flixbus 895: Zagreb, avtobusna postaja => Brno, avtobusna postaja Hotel Grand",
+"network": "Flixbus",
+"network:wikidata": "Q15712258",
+"network:wikipedia": "en:Flixbus",
+"operator": "Hiems",
+"public_transport:version": "2",
+"ref": "895",
+"route": "bus",
+"to": "Brno, autobusové nádraží Hotel Grand",
+"type": "route",
+"website": "https://www.muenchen-zob.de/de/carriers/1/connections/895"
+}
+}
+]
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+15.4100829,
+47.0365566
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "node/6237126772",
+"@relations": [
+{
+"role": "stop",
+"rel": 9256734,
+"reltags": {
+"description": "Streckenabschnitt Prag - Brünn wird nur einmal am Tag bedient. Hat im nationalen ČSAD-Netzwerk die Nummer 144100.",
+"description:cs": "Sekce Praha - Brno se podává pouze jednou denně. Má číslo 144100 v národní síti ČSAD.",
+"from": "Brno, autobusové nádraží Hotel Grand",
+"name": "Flixbus 851: Brno, autobusové nádraží Hotel Grand => Plzeň, CAN Husova",
+"name:de": "Flixbus 851: Brünn, Busbahnhof Hotel Grand => Pilsen, CAN Husova",
+"network": "Flixbus",
+"network:website": "https://www.flixbus.cz/",
+"network:wikidata": "Q15712258",
+"network:wikipedia": "en:Flixbus",
+"operator": "UMBRELLA Coach & Buses s.r.o",
+"public_transport:version": "2",
+"ref": "851",
+"route": "bus",
+"to": "Plzeň, CAN Husova",
+"type": "route"
+}
+},
+{
+"role": "stop",
+"rel": 9256735,
+"reltags": {
+"description": "Streckenabschnitt Prag - Brünn wird nur einmal am Tag bedient. Hat im nationalen ČSAD-Netzwerk die Nummer 144100.",
+"description:cs": "Sekce Praha - Brno se podává pouze jednou denně. Má číslo 144100 v národní síti ČSAD.",
+"from": "Plzeň, CAN Husova",
+"name": "Flixbus 851: Plzeň, CAN Husova => Brno, autobusové nádraží Hotel Grand",
+"name:cs": "Flixbus 851: Plzeň, CAN Husova => Brno, autobusové nádraží Hotel Grand",
+"name:de": "Flixbus 851: Pilsen, CAN Husova => Brünn, Busbahnhof Hotel Grand",
+"network": "Flixbus",
+"network:website": "https://www.flixbus.cz/",
+"network:wikidata": "Q15712258",
+"network:wikipedia": "en:Flixbus",
+"operator": "UMBRELLA Coach & Buses s.r.o",
+"public_transport:version": "2",
+"ref": "851",
+"route": "bus",
+"to": "Brno, autobusové nádraží Hotel Grand",
+"type": "route"
+}
+},
+{
+"role": "stop",
+"rel": 9258415,
+"reltags": {
+"description": "Hat im nationalen ČSAD-Netzwerk die Nummer 172100.",
+"description:cs": "Má číslo 172100 v národní síti ČSAD.",
+"from": "Brno, Autobusové nádraží Hotel Grand",
+"name": "Flixbus 850: Brno, Autobusové nádraží Hotel Grand => Praha, ÚAN Florenc",
+"name:cs": "Flixbus 850: Brno, Autobusové nádraží Hotel Grand => Praha, ÚAN Florenc",
+"name:de": "Flixbus 850: Brünn, Busbahnhof Hotel Grand => Prag, ÚAN Florenc",
+"network": "Flixbus",
+"network:website": "https://global.flixbus.com/",
+"network:wikidata": "Q15712258",
+"network:wikipedia": "en:Flixbus",
+"operator": "UMBRELLA Coach & Buses s.r.o",
+"public_transport:version": "2",
+"ref": "850",
+"route": "bus",
+"to": "Praha, ÚAN Florenc",
+"type": "route"
+}
+},
+{
+"role": "stop",
+"rel": 9258416,
+"reltags": {
+"description": "Hat im nationalen ČSAD-Netzwerk die Nummer 172100.",
+"description:cs": "Má číslo 172100 v národní síti ČSAD.",
+"from": "Praha, ÚAN Florenc",
+"name": "Flixbus 850: Praha, ÚAN Florenc => Brno, Autobusové nádraží Hotel Grand",
+"name:cs": "Flixbus 850: Praha, ÚAN Florenc => Brno, Autobusové nádraží Hotel Grand",
+"name:de": "Flixbus 850: Prag, ÚAN Florenc => Brünn, Busbahnhof Hotel Grand",
+"network": "Flixbus",
+"network:website": "https://global.flixbus.com/",
+"network:wikidata": "Q15712258",
+"network:wikipedia": "en:Flixbus",
+"operator": "UMBRELLA Coach & Buses s.r.o",
+"public_transport:version": "2",
+"ref": "850",
+"route": "bus",
+"to": "Brno, Autobusové nádraží Hotel Grand",
+"type": "route"
+}
+},
+{
+"role": "stop",
+"rel": 9550930,
+"reltags": {
+"from": "Brno, autobusové nádraží Hotel Grand",
+"name": "Flixbus 895: Brno, autobusové nádraží Hotel Grand => Zagreb, autobusni kolodvor",
+"name:cs": "Flixbus 895: Brno, autobusové nádraží Hotel Grand => Záhřeb, autobusové nádraží",
+"name:de": "Flixbus 895: Brünn, Busbahnhof Hotel Grand => Zagreb, Busbahnhof",
+"name:hr": "Flixbus 895: Brno, autobusni kolodvor Hotel Grand => Zagreb, autobusni kolodvor",
+"name:sl": "Flixbus 895: Brno, avtobusna postaja Hotel Grand => Zagreb, avtobusna postaja",
+"network": "Flixbus",
+"network:wikidata": "Q15712258",
+"network:wikipedia": "en:Flixbus",
+"operator": "Hiems",
+"public_transport:version": "2",
+"ref": "895",
+"route": "bus",
+"to": "Zagreb, autobusni kolodvor",
+"type": "route",
+"website": "https://www.muenchen-zob.de/de/carriers/1/connections/895"
+}
+},
+{
+"role": "stop",
+"rel": 9550931,
+"reltags": {
+"from": "Zagreb, autobusna stanica",
+"name": "Flixbus 895: Zagreb, autobusna stanica => Brno, autobusové nádraží Hotel Grand",
+"name:cs": "Flixbus 895: Záhřeb, autobusové nádraží => Brno, autobusové nádraží Hotel Grand",
+"name:de": "Flixbus 895: Zagreb, Busbahnhof => Brünn, Busbahnhof Hotel Grand",
+"name:hr": "Flixbus 895: Zagreb, autobusna stanica => Brno, autobusna stanica Hotel Grand",
+"name:sl": "Flixbus 895: Zagreb, avtobusna postaja => Brno, avtobusna postaja Hotel Grand",
+"network": "Flixbus",
+"network:wikidata": "Q15712258",
+"network:wikipedia": "en:Flixbus",
+"operator": "Hiems",
+"public_transport:version": "2",
+"ref": "895",
+"route": "bus",
+"to": "Brno, autobusové nádraží Hotel Grand",
+"type": "route",
+"website": "https://www.muenchen-zob.de/de/carriers/1/connections/895"
+}
+}
+]
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.6143377,
+49.1934378
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "node/6289926981",
+"@relations": [
+{
+"role": "stop",
+"rel": 9258415,
+"reltags": {
+"description": "Hat im nationalen ČSAD-Netzwerk die Nummer 172100.",
+"description:cs": "Má číslo 172100 v národní síti ČSAD.",
+"from": "Brno, Autobusové nádraží Hotel Grand",
+"name": "Flixbus 850: Brno, Autobusové nádraží Hotel Grand => Praha, ÚAN Florenc",
+"name:cs": "Flixbus 850: Brno, Autobusové nádraží Hotel Grand => Praha, ÚAN Florenc",
+"name:de": "Flixbus 850: Brünn, Busbahnhof Hotel Grand => Prag, ÚAN Florenc",
+"network": "Flixbus",
+"network:website": "https://global.flixbus.com/",
+"network:wikidata": "Q15712258",
+"network:wikipedia": "en:Flixbus",
+"operator": "UMBRELLA Coach & Buses s.r.o",
+"public_transport:version": "2",
+"ref": "850",
+"route": "bus",
+"to": "Praha, ÚAN Florenc",
+"type": "route"
+}
+},
+{
+"role": "stop",
+"rel": 9258416,
+"reltags": {
+"description": "Hat im nationalen ČSAD-Netzwerk die Nummer 172100.",
+"description:cs": "Má číslo 172100 v národní síti ČSAD.",
+"from": "Praha, ÚAN Florenc",
+"name": "Flixbus 850: Praha, ÚAN Florenc => Brno, Autobusové nádraží Hotel Grand",
+"name:cs": "Flixbus 850: Praha, ÚAN Florenc => Brno, Autobusové nádraží Hotel Grand",
+"name:de": "Flixbus 850: Prag, ÚAN Florenc => Brünn, Busbahnhof Hotel Grand",
+"network": "Flixbus",
+"network:website": "https://global.flixbus.com/",
+"network:wikidata": "Q15712258",
+"network:wikipedia": "en:Flixbus",
+"operator": "UMBRELLA Coach & Buses s.r.o",
+"public_transport:version": "2",
+"ref": "850",
+"route": "bus",
+"to": "Brno, Autobusové nádraží Hotel Grand",
+"type": "route"
+}
+}
+]
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+15.5812752,
+49.3999102
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "node/6604374385",
+"name": "ADC Apartments",
+"tourism": "apartment"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.6093953,
+49.1959179
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "node/6735521986",
+"check_date": "2025-09-21",
+"name": "Ubytovna Brno",
+"tourism": "hostel",
+"website": "https://www.ubytovnabrno.cz"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.5923557,
+49.175263
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "node/6735522643",
+"check_date": "2025-09-21",
+"name": "Hotel Brno",
+"tourism": "hotel"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.5924176,
+49.175509
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "node/7075801151",
+"addr:city": "Brno",
+"addr:housenumber": "93/22",
+"addr:postcode": "60200",
+"addr:street": "náměstí Svobody",
+"check_date": "2026-11-08",
+"contact:facebook": "https://www.facebook.com/zazijbrno/",
+"contact:instagram": "https://www.instagram.com/zazijbrnoutomana/",
+"email": "rezervace@utomana.cz",
+"internet_access": "wlan",
+"internet_access:fee": "no",
+"name": "U Tomana",
+"phone": "+ 420 602 615 815",
+"reservation": "required",
+"rooms": "5",
+"smoking": "no",
+"tourism": "apartment",
+"website": "https://www.utomana.cz/index.php/cz/u-tomana",
+"wheelchair": "limited"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.6070883,
+49.1951777
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "node/7083319309",
+"addr:city": "Brno",
+"addr:housenumber": "274/6",
+"addr:postcode": "61300",
+"addr:street": "Jugoslávská",
+"internet_access": "wlan",
+"name": "Ruta 80",
+"phone": "+420 775 396 382",
+"tourism": "hostel"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.624658,
+49.2042741
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "node/7124413670",
+"leisure": "fitness_centre",
+"name": "koleje Vinařská"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.5789056,
+49.1928634
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "node/7145112243",
+"addr:city": "Brno",
+"addr:housenumber": "75",
+"addr:postcode": "60200",
+"addr:street": "Křenová",
+"check_date": "2024-06-04",
+"name": "Euro Apartments",
+"tourism": "apartment"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.6256802,
+49.1913796
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "node/7145203424",
+"check_date": "2025-06-12",
+"name": "Lucie",
+"tourism": "hotel"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.6341703,
+49.1967681
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "node/7249421797",
+"check_date": "2025-08-12",
+"name": "Varadero",
+"tourism": "guest_house"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.6864647,
+49.2131817
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "node/7804657907",
+"guest_house": "bed_and_breakfast",
+"name": "Zahrada",
+"tourism": "guest_house"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.5764071,
+49.1940167
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "node/8033484631",
+"addr:city": "Brno",
+"addr:housenumber": "1130/62",
+"addr:postcode": "61500",
+"addr:street": "Šámalova",
+"name": "Ubytování Šámalka",
+"tourism": "hotel"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.6342789,
+49.1975168
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "node/8392335470",
+"check_date": "2024-05-01",
+"name": "ZKL, a.s.",
+"tourism": "hostel"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.6670912,
+49.1990716
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "node/8406113978",
+"@relations": [
+{
+"role": "stop",
+"rel": 9258415,
+"reltags": {
+"description": "Hat im nationalen ČSAD-Netzwerk die Nummer 172100.",
+"description:cs": "Má číslo 172100 v národní síti ČSAD.",
+"from": "Brno, Autobusové nádraží Hotel Grand",
+"name": "Flixbus 850: Brno, Autobusové nádraží Hotel Grand => Praha, ÚAN Florenc",
+"name:cs": "Flixbus 850: Brno, Autobusové nádraží Hotel Grand => Praha, ÚAN Florenc",
+"name:de": "Flixbus 850: Brünn, Busbahnhof Hotel Grand => Prag, ÚAN Florenc",
+"network": "Flixbus",
+"network:website": "https://global.flixbus.com/",
+"network:wikidata": "Q15712258",
+"network:wikipedia": "en:Flixbus",
+"operator": "UMBRELLA Coach & Buses s.r.o",
+"public_transport:version": "2",
+"ref": "850",
+"route": "bus",
+"to": "Praha, ÚAN Florenc",
+"type": "route"
+}
+}
+]
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+14.4407221,
+50.0896139
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "node/8459260837",
+"bench": "yes",
+"bin": "no",
+"bus": "yes",
+"highway": "bus_stop",
+"internet_access": "no",
+"lit": "yes",
+"name": "Kounicovy koleje",
+"network": "Integrovaný dopravní systém Jihomoravského kraje",
+"network:short": "IDS JMK",
+"network:wikidata": "Q12020731",
+"network:wikipedia": "cs:Integrovaný dopravní systém Jihomoravského kraje",
+"public_transport": "platform",
+"shelter": "no",
+"tactile_paving": "yes",
+"wheelchair": "yes"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.583313,
+49.2077363
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "node/8459260838",
+"bench": "yes",
+"bin": "yes",
+"bus": "yes",
+"highway": "bus_stop",
+"internet_access": "no",
+"lit": "yes",
+"name": "Kounicovy koleje",
+"network": "Integrovaný dopravní systém Jihomoravského kraje",
+"network:short": "IDS JMK",
+"network:wikidata": "Q12020731",
+"network:wikipedia": "cs:Integrovaný dopravní systém Jihomoravského kraje",
+"public_transport": "platform",
+"shelter": "no",
+"tactile_paving": "yes",
+"wheelchair": "yes"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.5829405,
+49.2076578
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "node/851587394",
+"@relations": [
+{
+"role": "guidepost",
+"rel": 536638,
+"reltags": {
+"colour": "green",
+"complete": "no",
+"destinations": "Devět křížů;Obora",
+"from": "Devět křížů (hotel)",
+"kct_green": "major",
+"name": "[Z] Devět křížů (hotel) - Stinská",
+"network": "lwn",
+"network:type": "lwn",
+"operator": "cz:KČT",
+"osmc:symbol": "green:white:green_bar",
+"ref": "134519",
+"route": "hiking",
+"to": "Stinská",
+"type": "route"
+}
+}
+]
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.4563254,
+49.2192352
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "node/872023970",
+"amenity": "restaurant",
+"name": "Penzion Nad Roklí",
+"tourism": "hotel"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.4819807,
+49.2473352
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "node/8931088618",
+"check_date": "2026-10-07",
+"name": "Anybody",
+"tourism": "hotel",
+"website": "https://www.anybody.cz/vitejte"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.6077379,
+49.1921007
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "node/9006948399",
+"addr:city": "Brno",
+"addr:housenumber": "23",
+"addr:street": "náměstí 28. října",
+"name": "EFI SPA",
+"tourism": "hotel",
+"website": "https://www.efihotel.cz/efispahotel"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.6139742,
+49.2018852
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "node/918827111",
+"@relations": [
+{
+"role": "guidepost",
+"rel": 536638,
+"reltags": {
+"colour": "green",
+"complete": "no",
+"destinations": "Devět křížů;Obora",
+"from": "Devět křížů (hotel)",
+"kct_green": "major",
+"name": "[Z] Devět křížů (hotel) - Stinská",
+"network": "lwn",
+"network:type": "lwn",
+"operator": "cz:KČT",
+"osmc:symbol": "green:white:green_bar",
+"ref": "134519",
+"route": "hiking",
+"to": "Stinská",
+"type": "route"
+}
+}
+]
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.3608592,
+49.2546073
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "node/918827168",
+"@relations": [
+{
+"role": "guidepost",
+"rel": 536638,
+"reltags": {
+"colour": "green",
+"complete": "no",
+"destinations": "Devět křížů;Obora",
+"from": "Devět křížů (hotel)",
+"kct_green": "major",
+"name": "[Z] Devět křížů (hotel) - Stinská",
+"network": "lwn",
+"network:type": "lwn",
+"operator": "cz:KČT",
+"osmc:symbol": "green:white:green_bar",
+"ref": "134519",
+"route": "hiking",
+"to": "Stinská",
+"type": "route"
+}
+}
+]
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.3706507,
+49.2508644
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "node/918827201",
+"@relations": [
+{
+"role": "guidepost",
+"rel": 536638,
+"reltags": {
+"colour": "green",
+"complete": "no",
+"destinations": "Devět křížů;Obora",
+"from": "Devět křížů (hotel)",
+"kct_green": "major",
+"name": "[Z] Devět křížů (hotel) - Stinská",
+"network": "lwn",
+"network:type": "lwn",
+"operator": "cz:KČT",
+"osmc:symbol": "green:white:green_bar",
+"ref": "134519",
+"route": "hiking",
+"to": "Stinská",
+"type": "route"
+}
+}
+]
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.426698,
+49.2470051
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "node/918827310",
+"@relations": [
+{
+"role": "guidepost",
+"rel": 536638,
+"reltags": {
+"colour": "green",
+"complete": "no",
+"destinations": "Devět křížů;Obora",
+"from": "Devět křížů (hotel)",
+"kct_green": "major",
+"name": "[Z] Devět křížů (hotel) - Stinská",
+"network": "lwn",
+"network:type": "lwn",
+"operator": "cz:KČT",
+"osmc:symbol": "green:white:green_bar",
+"ref": "134519",
+"route": "hiking",
+"to": "Stinská",
+"type": "route"
+}
+}
+]
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.3946352,
+49.2550725
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "node/919830370",
+"@relations": [
+{
+"role": "guidepost",
+"rel": 536638,
+"reltags": {
+"colour": "green",
+"complete": "no",
+"destinations": "Devět křížů;Obora",
+"from": "Devět křížů (hotel)",
+"kct_green": "major",
+"name": "[Z] Devět křížů (hotel) - Stinská",
+"network": "lwn",
+"network:type": "lwn",
+"operator": "cz:KČT",
+"osmc:symbol": "green:white:green_bar",
+"ref": "134519",
+"route": "hiking",
+"to": "Stinská",
+"type": "route"
+}
+}
+]
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.3190915,
+49.261793
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "node/919830392",
+"@relations": [
+{
+"role": "guidepost",
+"rel": 536638,
+"reltags": {
+"colour": "green",
+"complete": "no",
+"destinations": "Devět křížů;Obora",
+"from": "Devět křížů (hotel)",
+"kct_green": "major",
+"name": "[Z] Devět křížů (hotel) - Stinská",
+"network": "lwn",
+"network:type": "lwn",
+"operator": "cz:KČT",
+"osmc:symbol": "green:white:green_bar",
+"ref": "134519",
+"route": "hiking",
+"to": "Stinská",
+"type": "route"
+}
+}
+]
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.300079,
+49.2663074
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "node/939251630",
+"amenity": "college",
+"name": "Vysoká škola obchodní a hotelová",
+"wikidata": "Q11947366"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.5550901,
+49.1655449
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "node/9439171054",
+"addr:housenumber": "43",
+"addr:street": "Koliště",
+"email": "husova10z@gmail.com",
+"name": "Franz Kafka Spital",
+"operator": "Amerfo o. p. s.",
+"phone": "+420 602 580 796",
+"tourism": "hostel",
+"website": "https://franzkafkaspital.cz/"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.6146625,
+49.1975836
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "node/945816814",
+"addr:city": "Brno",
+"addr:housenumber": "17",
+"addr:postcode": "60200",
+"addr:street": "Solniční",
+"disused:tourism": "hotel",
+"name": "Hotel Slavia",
+"note": "Under reconstruction until 2023",
+"phone": "+420 542 321 249",
+"stars": "4",
+"website": "https://www.slaviabrno.cz/",
+"wikidata": "Q37815001"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.6048081,
+49.1963066
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "node/9706298150",
+"bus": "yes",
+"name": "Kounicovy koleje",
+"public_transport": "stop_position"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.5829871,
+49.2076303
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "node/9706298151",
+"bus": "yes",
+"name": "Kounicovy koleje",
+"public_transport": "stop_position"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.5832476,
+49.2077715
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "node/974278861",
+"@relations": [
+{
+"role": "guidepost",
+"rel": 536638,
+"reltags": {
+"colour": "green",
+"complete": "no",
+"destinations": "Devět křížů;Obora",
+"from": "Devět křížů (hotel)",
+"kct_green": "major",
+"name": "[Z] Devět křížů (hotel) - Stinská",
+"network": "lwn",
+"network:type": "lwn",
+"operator": "cz:KČT",
+"osmc:symbol": "green:white:green_bar",
+"ref": "134519",
+"route": "hiking",
+"to": "Stinská",
+"type": "route"
+}
+}
+]
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.4654552,
+49.2331971
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "node/989223666",
+"@relations": [
+{
+"role": "guidepost",
+"rel": 536638,
+"reltags": {
+"colour": "green",
+"complete": "no",
+"destinations": "Devět křížů;Obora",
+"from": "Devět křížů (hotel)",
+"kct_green": "major",
+"name": "[Z] Devět křížů (hotel) - Stinská",
+"network": "lwn",
+"network:type": "lwn",
+"operator": "cz:KČT",
+"osmc:symbol": "green:white:green_bar",
+"ref": "134519",
+"route": "hiking",
+"to": "Stinská",
+"type": "route"
+}
+}
+]
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.4555047,
+49.2146749
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "relation/1153342",
+"building": "hotel",
+"name": "Domov pro seniory Kociánka",
+"type": "multipolygon",
+"website": "http://www.koc.brno.cz/"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.6091006,
+49.227542
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "relation/18772043",
+"building": "yes",
+"check_date": "2025-02-26",
+"name": "Morávka",
+"ref:ruian:building": "18974503",
+"tourism": "hotel",
+"type": "multipolygon"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.6042055,
+49.1761515
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "relation/20084513",
+"building": "residential",
+"building:flats": "4",
+"building:levels": "2",
+"building:ruian:type": "3",
+"name": "Ubytovna Stella",
+"ref:ruian:building": "19166541",
+"roof:shape": "gabled",
+"tourism": "hostel",
+"type": "multipolygon"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.6307865,
+49.1904244
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "relation/20235340",
+"building": "hotel",
+"building:levels": "7",
+"roof:shape": "flat",
+"type": "multipolygon"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.6151819,
+49.190547
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "relation/408766",
+"addr:city": "Brno",
+"addr:housenumber": "605/18",
+"addr:postcode": "602 00",
+"addr:street": "Benešova",
+"architect": "Hubert Gessner",
+"building": "civic",
+"building:levels": "4",
+"building:ruian:type": "5",
+"dog": "yes",
+"email": "reservation@grandhotelbrno.cz",
+"internet_access": "wlan",
+"internet_access:fee": "customers",
+"name": "Grandhotel Brno",
+"phone": "+420 542 518 111",
+"ref:ruian:building": "18948243",
+"source": "cuzk:ruian",
+"stars": "4",
+"tourism": "hotel",
+"type": "multipolygon",
+"website": "https://grandhotelbrno.cz/",
+"wikidata": "Q30793114"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.6129962,
+49.1925969
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "relation/5946822",
+"building": "hotel",
+"building:levels": "4",
+"building:ruian:type": "11",
+"ref:ruian:building": "19041136",
+"roof:shape": "gabled",
+"source": "cuzk:ruian",
+"type": "multipolygon"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.6257232,
+49.1921329
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "relation/8315787",
+"barrier": "fence",
+"fee": "yes",
+"name": "Obora",
+"tourism": "caravan_site",
+"type": "multipolygon"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.4765251,
+49.2567657
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "way/101172061",
+"building": "hotel",
+"building:levels": "2",
+"roof:levels": "0",
+"roof:shape": "gabled",
+"source": "cuzk:km"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.6217673,
+49.1438886
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "way/101603681",
+"landuse": "residential",
+"name": "Kolej Josefa Taufera, Mendelova univerzita",
+"operator": "Správa kolejí a menz Mendelovy univerzity v Brně",
+"short_name": "Tauferovy koleje",
+"website": "https://skm.mendelu.cz/ubytovani/ubytovaci-zarizeni/27988-tauferovy-koleje"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.5887339,
+49.2149014
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "way/103681800",
+"building": "hotel",
+"building:flats": "1",
+"building:ruian:type": "11",
+"ref:ruian:building": "27350509",
+"source": "cuzk:ruian",
+"start_date": "2009-07-08"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.5205386,
+49.2348403
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "way/1050760788",
+"building": "hotel",
+"building:levels": "4",
+"building:ruian:type": "11",
+"ref:ruian:building": "105774936",
+"roof:shape": "flat",
+"source": "cuzk:ruian",
+"start_date": "2021-08-31"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.5476709,
+49.2192315
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "way/106418504",
+"building": "hotel",
+"building:levels": "5",
+"building:ruian:type": "11",
+"ref:ruian:building": "19252099",
+"roof:shape": "flat",
+"source": "cuzk:ruian",
+"start_date": "2021-07-30"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.6669723,
+49.1990372
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "way/106418541",
+"building": "hotel",
+"building:levels": "1",
+"building:ruian:type": "11",
+"ref:ruian:building": "26160340",
+"roof:levels": "0",
+"roof:shape": "gabled",
+"source": "cuzk:ruian"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.6784679,
+49.1995131
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "way/1069713797",
+"building": "hotel",
+"building:flats": "1",
+"building:levels": "3",
+"building:ruian:type": "11",
+"ref:ruian:building": "123177677",
+"source": "cuzk:ruian",
+"start_date": "2023-11-13"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.6443231,
+49.21894
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "way/1090684033",
+"building": "hotel",
+"building:levels": "13",
+"building:ruian:type": "11",
+"name": "Domeq II",
+"ref:ruian:building": "114025819",
+"roof:shape": "flat",
+"source": "cuzk:ruian",
+"start_date": "2022-06-21"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.6228225,
+49.1853388
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "way/1090684034",
+"building": "hotel",
+"building:levels": "13",
+"building:ruian:type": "11",
+"name": "Domeq III",
+"ref:ruian:building": "114025819",
+"roof:shape": "flat",
+"source": "cuzk:ruian",
+"start_date": "2022-06-21"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.622501,
+49.1856251
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "way/1178249468",
+"building": "hotel",
+"building:levels": "1",
+"building:ruian:type": "11",
+"ref:ruian:building": "19148429",
+"source": "cuzk:ruian"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.5072454,
+49.232511
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "way/120166675",
+"building": "hotel",
+"building:ruian:type": "11",
+"ref:ruian:building": "48448087",
+"source": "cuzk:ruian"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.6981369,
+49.2053262
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "way/120950031",
+"building": "hotel",
+"building:levels": "1",
+"building:ruian:type": "11",
+"ref:ruian:building": "27288200",
+"roof:levels": "0",
+"roof:shape": "gabled",
+"source": "cuzk:ruian",
+"start_date": "2008-08-28"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.6455913,
+49.2150247
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "way/120950092",
+"building": "hotel",
+"building:levels": "1",
+"building:ruian:type": "11",
+"ref:ruian:building": "26232669",
+"roof:shape": "flat",
+"source": "cuzk:ruian"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.6470758,
+49.2178024
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "way/121162539",
+"building": "yes",
+"building:levels": "3",
+"building:ruian:type": "11",
+"name": "Ubytovna",
+"ref:ruian:building": "19268076",
+"roof:shape": "flat",
+"source": "cuzk:ruian",
+"tourism": "hotel"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.6537192,
+49.2217381
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "way/125626222",
+"building": "hotel",
+"building:levels": "2",
+"building:ruian:type": "11",
+"ref:ruian:building": "49648152",
+"roof:shape": "flat",
+"source": "cuzk:ruian"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.5734902,
+49.1980462
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "way/1395936686",
+"name": "Ubytovna Radlas",
+"tourism": "hostel"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.6242205,
+49.1982513
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "way/1422499957",
+"addr:city": "Brno-Žabiny",
+"addr:postcode": "61600",
+"addr:street": "Královopolská",
+"building": "apartments",
+"building:colour": "Černo bílá",
+"building:flats": "118",
+"building:levels": "12",
+"name": "Lighthouse-apartmány v Žabinách",
+"start_date": "2025"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.5814684,
+49.2207311
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "way/1480413826",
+"addr:housenumber": "552/3",
+"addr:postcode": "60200",
+"addr:street": "Dornych",
+"brand": "Clarion Hotels",
+"check_in": "14:00",
+"check_out": "12:00",
+"contact:phone": "+420 543 122 018",
+"contact:website": "https://www.clarioncongresshotelbrno.com/",
+"name": "Clarion Congress Hotel Brno",
+"operator": "CPI Hotels, a.s.",
+"operator:wikidata": "Q11707167",
+"rooms": "201",
+"start_date": "2026-03-16",
+"tourism": "hotel",
+"wheelchair": "yes"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.6151504,
+49.1905559
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "way/149704877",
+"building": "dormitory",
+"building:levels": "2",
+"name": "B03",
+"roof:shape": "flat",
+"source": "cuzk:km"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.5824929,
+49.2230241
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "way/149704878",
+"building": "dormitory",
+"building:levels": "13",
+"building:roof": "flat",
+"name": "B04",
+"roof:shape": "flat",
+"source": "cuzk:km"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.5827838,
+49.2232691
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "way/157878157",
+"building": "hotel",
+"building:levels": "2",
+"building:ruian:type": "11",
+"ref:ruian:building": "26197731",
+"roof:levels": "0",
+"roof:shape": "flat",
+"source": "cuzk:ruian"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.6058006,
+49.1551405
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "way/157878516",
+"building": "hotel",
+"building:ruian:type": "11",
+"ref:ruian:building": "48588067",
+"source": "cuzk:ruian"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.6038585,
+49.1575165
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "way/1579361307",
+"building": "dormitory",
+"fixme": "resurvey shape",
+"name": "Augustin"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.6003739,
+49.1992282
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "way/169080844",
+"alt_name": "Kaunicovy koleje",
+"landuse": "residential",
+"name": "Kounicovy koleje",
+"operator": "Správa kolejí a menz Masarykovy univerzity",
+"wikidata": "Q12031197",
+"wikipedia": "cs:Kounicovy koleje"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.5828432,
+49.2082847
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "way/169330679",
+"building": "hotel",
+"building:levels": "4",
+"building:ruian:type": "11",
+"ref:ruian:building": "30447895",
+"roof:shape": "gabled",
+"source": "cuzk:ruian"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.4874874,
+49.2079273
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "way/186110784",
+"building": "hotel",
+"building:flats": "1",
+"building:levels": "2",
+"building:ruian:type": "11",
+"ref:ruian:building": "19264836",
+"roof:levels": "0",
+"roof:shape": "gabled",
+"source": "cuzk:ruian",
+"start_date": "1997-09-01"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.6451446,
+49.21706
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "way/186110797",
+"building": "hotel",
+"building:levels": "4",
+"building:ruian:type": "11",
+"ref:ruian:building": "19259506",
+"roof:shape": "flat",
+"source": "cuzk:ruian",
+"start_date": "2012-12-05"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.6438755,
+49.2191689
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "way/220942579",
+"building": "hotel",
+"building:levels": "5",
+"building:ruian:type": "11",
+"ref:ruian:building": "79564313",
+"roof:shape": "flat",
+"source": "cuzk:ruian",
+"start_date": "1989-01-13"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.5756265,
+49.2504847
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "way/221607546",
+"addr:housenumber": "15",
+"addr:postcode": "63500",
+"addr:street": "Rakovecká",
+"building": "hotel",
+"building:levels": "2",
+"building:ruian:type": "11",
+"internet_access": "wlan",
+"name": "Garn hotel Kozí Horka",
+"ref:ruian:building": "27016510",
+"roof:levels": "0",
+"roof:shape": "flat",
+"source": "cuzk:ruian",
+"start_date": "2007-10-31",
+"tourism": "hotel",
+"website": "http://www.hotelkozihorka.cz"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.5065096,
+49.2327903
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "way/221611034",
+"addr:city": "Brno",
+"addr:housenumber": "13",
+"addr:postcode": "63500",
+"addr:street": "Rakovecká",
+"building": "civic",
+"building:ruian:type": "15",
+"name": "Hotel Rakovec",
+"ref:ruian:building": "27350517",
+"source": "cuzk:ruian",
+"start_date": "2009-07-13",
+"tourism": "hotel",
+"website": "https://www.hotelrakovec.cz/",
+"wikidata": "Q112597583"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.5088439,
+49.2312195
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "way/224627443",
+"building": "hotel",
+"building:levels": "1",
+"building:ruian:type": "19",
+"ref:ruian:building": "39477312",
+"roof:levels": "0",
+"roof:shape": "gabled",
+"source": "cuzk:ruian"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.6467802,
+49.206964
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "way/224627444",
+"building": "hotel",
+"building:levels": "1",
+"building:ruian:type": "11",
+"ref:ruian:building": "49882392",
+"roof:levels": "0",
+"roof:shape": "gabled",
+"source": "cuzk:ruian",
+"start_date": "2012-03-31"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.6463959,
+49.2068989
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "way/226707559",
+"building": "hotel",
+"building:levels": "1",
+"roof:levels": "0",
+"roof:shape": "gabled"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.6460302,
+49.2068619
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "way/226707560",
+"building": "hotel",
+"building:levels": "1",
+"roof:levels": "0",
+"roof:shape": "gabled"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.6471951,
+49.2070507
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "way/22732165",
+"addr:city": "Brno",
+"addr:housenumber": "20",
+"addr:postcode": "60300",
+"addr:street": "Křížkovského",
+"building": "civic",
+"building:ruian:type": "15",
+"check_date": "2025-11-01",
+"internet_access": "yes",
+"internet_access:fee": "no",
+"name": "Quality Hotel Brno Exhibition Centre",
+"ref:ruian:building": "18985807",
+"roof:shape": "flat",
+"rooms": "200",
+"source": "cuzk:ruian",
+"tourism": "hotel"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.5805679,
+49.1843111
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "way/241726541",
+"building": "hotel",
+"building:levels": "1",
+"building:ruian:type": "11",
+"ref:ruian:building": "19357397",
+"roof:shape": "flat",
+"source": "cuzk:ruian"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.6647346,
+49.1873437
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "way/260246653",
+"building": "hotel",
+"building:levels": "3",
+"building:ruian:type": "11",
+"ref:ruian:building": "102195919",
+"source": "cuzk:ruian",
+"start_date": "2020-07-02"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.508354,
+49.2317136
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "way/260249826",
+"beds": "35",
+"building": "cabin",
+"building:ruian:type": "8",
+"name": "Chata Pohoda",
+"ref:ruian:building": "19162472",
+"rooms": "7",
+"smoking": "outside",
+"source": "cuzk:ruian",
+"tourism": "chalet",
+"wheelchair": "limited"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.4954891,
+49.2353435
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "way/26109179",
+"source": "uhul:wms",
+"tourism": "camp_site"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.4619228,
+49.2631328
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "way/262204547",
+"addr:city": "Brno",
+"addr:housenumber": "327/4a",
+"addr:postcode": "63500",
+"addr:street": "Hrázní",
+"building": "yes",
+"name": "Maximus Resort",
+"ref:ruian:building": "18880231",
+"source": "cuzk:km",
+"tourism": "hotel"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.5158799,
+49.2433695
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "way/276561100",
+"building": "house",
+"building:flats": "1",
+"building:levels": "2",
+"name": "H+M Penzion Beno",
+"ref:ruian:building": "18888844",
+"roof:shape": "hipped",
+"source": "local knowledge",
+"tourism": "guest_house"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.6220276,
+49.1438962
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "way/279059530",
+"addr:city": "Brno",
+"addr:housenumber": "680/6",
+"addr:postcode": "60200",
+"addr:street": "Kounicova",
+"architect": "Zdeněk Řihák, Alois Semela, Vladimír Kovařík",
+"building": "hotel",
+"building:ruian:type": "15",
+"contact:phone": "+420 541 519 305",
+"name": "Continental",
+"old_name": "Sport",
+"operator": "Continental Brno s.r.o.",
+"ref:ruian:building": "19011482",
+"roof:shape": "flat",
+"source": "cuzk:ruian",
+"start_date": "1964",
+"tourism": "hotel",
+"url": "https://www.continentalbrno.cz/",
+"wikidata": "Q30445219"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.6045715,
+49.2005507
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "way/291940080",
+"building": "hotel",
+"ref:ruian:building": "25356569"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.5083616,
+49.2326694
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "way/291940081",
+"building": "hotel",
+"ref:ruian:building": "26210738"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.5080264,
+49.2320443
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "way/291940082",
+"building": "hotel",
+"ref:ruian:building": "54509386"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.5076369,
+49.2309536
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "way/291940112",
+"building": "hotel",
+"ref:ruian:building": "54609747"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.5083546,
+49.232206
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "way/291940114",
+"building": "hotel",
+"building:levels": "4",
+"building:ruian:type": "11",
+"ref:ruian:building": "19146035",
+"source": "cuzk:ruian"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.4852853,
+49.2496087
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "way/292209624",
+"building": "hotel",
+"building:flats": "22",
+"building:levels": "3",
+"building:ruian:type": "11",
+"ref:ruian:building": "27780490",
+"roof:levels": "0",
+"roof:shape": "gabled",
+"source": "cuzk:ruian",
+"start_date": "2010-12-29"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.5901043,
+49.2589742
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "way/305942870",
+"building": "dormitory",
+"building:ruian:type": "5",
+"name": "Z",
+"ref:ruian:building": "19135831",
+"source": "cuzk:ruian",
+"wikidata": "Q96068819"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.6143605,
+49.2182031
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "way/306120890",
+"building": "dormitory",
+"building:levels": "5",
+"building:ruian:type": "15",
+"name": "A3",
+"ref:ruian:building": "18987915",
+"roof:shape": "flat",
+"source": "cuzk:ruian"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.5786984,
+49.1929333
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "way/310672836",
+"building": "hotel",
+"building:levels": "3",
+"building:ruian:type": "11",
+"ref:ruian:building": "80067298",
+"source": "cuzk:ruian",
+"start_date": "2015-04-15"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.5144807,
+49.2441797
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "way/32204112",
+"building": "dormitory",
+"building:colour": "#b1b8ce",
+"building:flats": "1",
+"building:levels": "7",
+"building:material": "plaster",
+"building:ruian:type": "3",
+"description": "Vysokoškolské koleje VUT",
+"name": "Penzion List (Koleje VUT)",
+"ref:ruian:building": "19529716",
+"roof:shape": "flat",
+"source": "cuzk:ruian",
+"source:building": "cuzk:km"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.5952975,
+49.2089581
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "way/32340049",
+"fee": "yes",
+"internet_access": "wlan",
+"internet_access:fee": "no",
+"name": "Stellplatz Brno",
+"opening_hours": "24/7",
+"power_supply": "yes",
+"sanitary_dump_station": "customers",
+"tourism": "caravan_site",
+"website": "https://www.stellplatzbrno.cz/"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.5880923,
+49.1799146
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "way/328034862",
+"building": "house",
+"building:flats": "3",
+"building:levels": "2",
+"building:ruian:type": "7",
+"name": "Penzion MÁMA",
+"ref:ruian:building": "19266634",
+"roof:levels": "0",
+"roof:shape": "gabled",
+"source": "cuzk:km",
+"tourism": "guest_house"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.6451242,
+49.2137999
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "way/329194519",
+"amenity": "college",
+"building": "civic",
+"building:levels": "1",
+"building:ruian:type": "5",
+"name": "Domov mládeže",
+"ref:ruian:building": "19217412",
+"roof:shape": "flat",
+"source": "cuzk:ruian"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.6204005,
+49.1772382
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "way/34040446",
+"building": "residential",
+"building:flats": "1",
+"building:levels": "2",
+"building:ruian:type": "3",
+"check_date": "2025-06-12",
+"name": "Penzion U Doležalů",
+"ref:ruian:building": "19433981",
+"roof:levels": "1",
+"roof:shape": "gabled",
+"source": "cuzk:ruian",
+"tourism": "guest_house"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.6412016,
+49.1921474
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "way/34168962",
+"building": "hotel",
+"building:levels": "2",
+"building:ruian:type": "19",
+"ref:ruian:building": "19351895",
+"source": "cuzk:ruian"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.684829,
+49.1752182
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "way/34732819",
+"amenity": "restaurant",
+"building": "residential",
+"building:flats": "4",
+"building:levels": "2",
+"building:ruian:type": "6",
+"name": "Club 68",
+"ref:ruian:building": "19167474",
+"source": "cuzk:ruian",
+"tourism": "guest_house"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.6309637,
+49.1906001
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "way/376542881",
+"building": "hotel",
+"building:ruian:type": "11",
+"ref:ruian:building": "70229520",
+"source": "cuzk:ruian",
+"start_date": "2013-12-02"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.6306125,
+49.1726403
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "way/376542889",
+"building": "hotel",
+"building:levels": "2",
+"building:ruian:type": "11",
+"ref:ruian:building": "70226610",
+"source": "cuzk:ruian",
+"start_date": "2013-12-02"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.6309757,
+49.1727913
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "way/380764827",
+"building": "hotel",
+"building:levels": "4",
+"building:ruian:type": "11",
+"ref:ruian:building": "79888933",
+"roof:shape": "flat",
+"source": "cuzk:ruian",
+"start_date": "2015-06-16"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.5964606,
+49.1883474
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "way/380794136",
+"building": "house",
+"building:flats": "3",
+"building:levels": "3",
+"building:ruian:type": "7",
+"name": "Klafé Bed and Breakfast",
+"ref:ruian:building": "18996477",
+"roof:shape": "hipped",
+"source": "cuzk:ruian",
+"tourism": "guest_house"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.5829803,
+49.2007685
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "way/38176505",
+"building": "dormitory",
+"building:levels": "1",
+"building:ruian:type": "5",
+"name": "D",
+"ref:ruian:building": "19086911",
+"roof:shape": "flat",
+"source": "cuzk:ruian"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.6298775,
+49.215974
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "way/383439134",
+"building": "hotel",
+"building:levels": "3",
+"building:ruian:type": "11",
+"ref:ruian:building": "77868811",
+"source": "cuzk:ruian",
+"start_date": "2013-12-09"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.598197,
+49.22023
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "way/390185572",
+"building": "civic",
+"building:flats": "1",
+"building:ruian:type": "15",
+"name": "U Šuláka",
+"ref:ruian:building": "18876871",
+"source": "cuzk:ruian",
+"tourism": "hotel"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.5060552,
+49.2465197
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "way/39213756",
+"building": "hotel",
+"building:levels": "8",
+"building:ruian:type": "19",
+"ref:ruian:building": "19046871",
+"roof:shape": "flat",
+"source": "cuzk:ruian"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.569923,
+49.1798592
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "way/39213757",
+"building": "hotel",
+"building:levels": "8",
+"building:material": "plaster",
+"building:ruian:type": "19",
+"ref:ruian:building": "48081434",
+"roof:shape": "flat",
+"source": "cuzk:ruian"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.570268,
+49.1795413
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "way/40493664",
+"building": "dormitory",
+"building:levels": "6",
+"building:ruian:type": "15",
+"name": "B05",
+"ref:ruian:building": "19508301",
+"roof:shape": "flat",
+"source": "cuzk:ruian"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.5813319,
+49.2240243
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "way/40493665",
+"building": "dormitory",
+"building:levels": "6",
+"building:roof": "flat",
+"building:ruian:type": "15",
+"name": "B02",
+"ref:ruian:building": "19509219",
+"roof:shape": "flat",
+"source": "cuzk:ruian"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.5820386,
+49.2229971
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "way/40493668",
+"building": "dormitory",
+"building:levels": "13",
+"building:roof": "flat",
+"name": "B07",
+"roof:shape": "flat",
+"source": "cuzk:km"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.5819751,
+49.2244506
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "way/40493669",
+"building": "dormitory",
+"building:levels": "2",
+"name": "B08",
+"roof:shape": "flat",
+"source": "cuzk:km",
+"wheelchair": "no"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.5825862,
+49.2244439
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "way/41224530",
+"building": "hotel",
+"building:levels": "4",
+"building:ruian:type": "11",
+"ref:ruian:building": "19246501",
+"roof:shape": "flat",
+"source": "cuzk:ruian",
+"start_date": "2023-09-20"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.683935,
+49.2003783
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "way/42979586",
+"building": "dormitory",
+"building:levels": "6",
+"building:ruian:type": "15",
+"ref:ruian:building": "19507496",
+"roof:levels": "0",
+"roof:shape": "flat",
+"source": "cuzk:ruian"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.5864079,
+49.2318936
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "way/42979587",
+"building": "dormitory",
+"building:levels": "3",
+"building:ruian:type": "15",
+"name": "D02",
+"ref:ruian:building": "19506678",
+"roof:levels": "1",
+"roof:shape": "hipped",
+"smoking": "outside",
+"source": "cuzk:ruian",
+"wheelchair": "no"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.5872166,
+49.2315103
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "way/44636419",
+"building": "hotel",
+"building:levels": "2",
+"building:ruian:type": "11",
+"ref:ruian:building": "30623324",
+"roof:levels": "1",
+"roof:shape": "gabled",
+"source": "cuzk:ruian"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.6090811,
+49.2417416
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "way/44684871",
+"building": "dormitory",
+"building:levels": "2",
+"name": "I",
+"old_name": "klauzura",
+"roof:levels": "0",
+"roof:shape": "gabled",
+"source": "cuzk:km"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.5968321,
+49.227518
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "way/44685377",
+"amenity": "dormitory",
+"building": "university",
+"building:levels": "2",
+"building:roof:orientation": "along",
+"name": "P",
+"roof:colour": "#44515a",
+"roof:levels": "1",
+"roof:shape": "pitched",
+"source": "cuzk:km",
+"wheelchair": "yes"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.5949367,
+49.2267991
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "way/45496589",
+"building": "dormitory",
+"building:flats": "1",
+"building:levels": "5",
+"building:ruian:type": "15",
+"name": "A2",
+"ref:ruian:building": "18987931",
+"roof:shape": "flat",
+"source": "cuzk:ruian"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.5798197,
+49.1925179
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "way/45496590",
+"building": "dormitory",
+"building:flats": "1",
+"building:levels": "5",
+"building:ruian:type": "15",
+"name": "A1",
+"ref:ruian:building": "18987923",
+"roof:shape": "flat",
+"source": "cuzk:ruian"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.5806867,
+49.1922575
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "way/45496595",
+"building": "dormitory",
+"building:levels": "5",
+"building:ruian:type": "15",
+"ref:ruian:building": "18988121",
+"source": "cuzk:ruian"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.5815779,
+49.1920107
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "way/46148730",
+"building": "hotel",
+"building:levels": "1",
+"building:ruian:type": "11",
+"name": "Ubytovna",
+"ref:ruian:building": "19318201",
+"roof:levels": "0",
+"roof:shape": "gabled",
+"source": "cuzk:ruian"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.5794828,
+49.2427491
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "way/46162604",
+"addr:city": "Brno",
+"addr:housenumber": "10",
+"addr:postcode": "63800",
+"addr:street": "Majdalenky",
+"building": "hotel",
+"building:levels": "4",
+"building:ruian:type": "20",
+"contact:phone": "+420 734 766 629",
+"internet_access": "wlan",
+"name": "Hotel JeštěBrno",
+"opening_hours": "Mo-Su 07:00-22:30 open \"reception\"",
+"phone": "+420 607 891 872",
+"ref:ruian:building": "26251680",
+"roof:shape": "flat",
+"source": "cuzk:ruian",
+"tourism": "hotel",
+"wheelchair": "no"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.6243091,
+49.2350986
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "way/47368337",
+"addr:housename": "Noem Arch",
+"addr:housenumber": "9",
+"addr:postcode": "62500",
+"addr:street": "Cimburkova",
+"building": "hotel",
+"building:levels": "1",
+"building:ruian:type": "19",
+"name": "Hotel Noem Arch",
+"ref:ruian:building": "24631060",
+"source": "cuzk:ruian",
+"tourism": "hotel",
+"wikidata": "Q109623268"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.6062255,
+49.2190751
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "way/473994226",
+"building:levels": "6",
+"building:part": "yes",
+"contact:email": "recepce@nconzo.cz",
+"contact:phone": "+420 543 559 151",
+"contact:website": "http://www.ubytovaninconzo.eu/",
+"roof:shape": "flat",
+"source": "cuzk:km",
+"tourism": "hotel"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.5837017,
+49.1921324
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "way/48922975",
+"building": "dormitory",
+"building:levels": "3",
+"building:ruian:type": "5",
+"height": "18",
+"ref:ruian:building": "18996485",
+"roof:height": "5",
+"roof:levels": "0",
+"roof:shape": "hipped",
+"source": "cuzk:ruian;survey"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.5824497,
+49.2010057
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "way/49182715",
+"building": "dormitory",
+"building:levels": "2",
+"name": "B06",
+"roof:shape": "flat",
+"source": "cuzk:km"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.5816723,
+49.22421
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "way/49182717",
+"building": "hotel",
+"building:levels": "1",
+"building:ruian:type": "19",
+"ref:ruian:building": "50085476",
+"roof:levels": "0",
+"roof:shape": "flat",
+"source": "cuzk:ruian"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.5833771,
+49.2214984
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "way/49182721",
+"building": "hotel",
+"building:flats": "16",
+"building:levels": "1",
+"building:ruian:type": "11",
+"ref:ruian:building": "54627818",
+"roof:height": "1",
+"roof:shape": "gabled",
+"source": "cuzk:ruian"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.5813867,
+49.2231106
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "way/49182743",
+"building": "dormitory",
+"building:levels": "2",
+"building:min_level": "1",
+"roof:shape": "flat",
+"source": "cuzk:km"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.5822418,
+49.2243723
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "way/49369125",
+"building": "dormitory",
+"source": "cuzk:km"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.5614836,
+49.215045
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "way/49635508",
+"building": "hotel",
+"building:flats": "3",
+"building:levels": "2",
+"building:ruian:type": "11",
+"ref:ruian:building": "19487096",
+"roof:levels": "1",
+"roof:shape": "gabled",
+"source": "cuzk:ruian"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.5934868,
+49.2266285
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "way/50002032",
+"building": "hotel",
+"building:levels": "4",
+"building:ruian:type": "11",
+"ref:ruian:building": "18946496",
+"source": "cuzk:ruian"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.6079203,
+49.1933592
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "way/50003854",
+"addr:city": "Brno",
+"addr:housenumber": "471/29",
+"addr:postcode": "60200",
+"addr:street": "Veveří",
+"building": "residential",
+"building:flats": "1",
+"building:levels": "3",
+"building:ruian:type": "3",
+"name": "Vysokoškolské koleje Veveří",
+"operator": "Správa kolejí a menz Masarykovy univerzity v Brně",
+"ref:ruian:building": "19009470",
+"roof:levels": "1",
+"roof:shape": "gabled",
+"short_name": "Koleje Veveří",
+"source": "cuzk:ruian",
+"website": "https://www.skm.muni.cz/ubytovani/koleje-muni/koleje-veveri"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.5997566,
+49.2008287
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "way/50004706",
+"building": "dormitory",
+"building:levels": "2",
+"roof:levels": "0",
+"roof:shape": "gabled",
+"source": "cuzk:km"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.597149,
+49.2007144
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "way/50171101",
+"addr:housenumber": "200/16",
+"addr:postcode": "60200",
+"addr:street": "Husova",
+"building": "hotel",
+"building:levels": "10",
+"building:ruian:type": "15",
+"check_in": "14:00",
+"check_out": "12:00",
+"contact:phone": "+420 542 122 111",
+"contact:website": "https://www.hotelinternational.cz/",
+"email": "reservation@hotelinternational.cz",
+"name": "International",
+"official_name": "Hotel International Brno",
+"opening_hours": "Mo-Fr 06:30-10:00; Sa-Su 06:30-10:30",
+"operator": "Hotel International Brno, a.s.",
+"ref:ruian:building": "18945376",
+"source": "cuzk:ruian",
+"stars": "4",
+"tourism": "hotel",
+"wikidata": "Q15696494",
+"wikipedia": "cs:Hotel International (Brno)"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.6055127,
+49.1949846
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "way/50171135",
+"building": "hotel",
+"building:levels": "7",
+"building:ruian:type": "11",
+"ref:ruian:building": "30613141",
+"source": "cuzk:ruian"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.6050595,
+49.1964053
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "way/50172447",
+"building": "hotel",
+"building:levels": "6",
+"building:ruian:type": "11",
+"ref:ruian:building": "18948928",
+"source": "cuzk:ruian"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.6061132,
+49.194662
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "way/50283742",
+"addr:city": "Brno",
+"addr:housenumber": "150/20",
+"addr:postcode": "602 00",
+"addr:street": "Česká",
+"building": "hotel",
+"building:levels": "7",
+"building:ruian:type": "5",
+"check_date": "2026-08-21",
+"heritage": "2",
+"heritage:operator": "Národní Kulturní Památka",
+"name": "Hotel Avion",
+"phone": "+420 515 919 701",
+"ref:ruian:building": "18945066",
+"source": "cuzk:ruian",
+"tourism": "hotel",
+"website": "https://www.avion-hotel.cz",
+"wikidata": "Q12020398",
+"wikipedia": "cs:Hotel Avion"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.6061337,
+49.1967283
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "way/50408752",
+"building": "dormitory",
+"building:levels": "5",
+"roof:shape": "flat",
+"source": "cuzk:km"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.6030178,
+49.2044504
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "way/50408759",
+"building": "dormitory",
+"building:levels": "5",
+"roof:shape": "flat",
+"source": "cuzk:km"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.6029541,
+49.2045351
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "way/50410812",
+"building": "hotel",
+"building:levels": "4",
+"roof:material": "roof_tiles",
+"roof:shape": "gabled",
+"source": "cuzk:km"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.6102379,
+49.202857
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "way/50437453",
+"addr:city": "Brno",
+"addr:housenumber": "92/9",
+"addr:postcode": "61200",
+"addr:street": "Křižíkova",
+"amenity": "animal_boarding",
+"building": "house",
+"building:flats": "1",
+"building:levels": "2",
+"building:ruian:type": "7",
+"email": "hotelpropsyakocky@seznam.cz",
+"name": "Hotel pro psy, kočky a jiná zvířata",
+"operator": "Dominik Tošnar",
+"phone": "+420 725 980 276",
+"ref:ruian:building": "30622735",
+"ref:vatin": "CZ08510008",
+"roof:levels": "0",
+"roof:shape": "hipped",
+"source": "cuzk:ruian",
+"website": "https://www.hotelpropsyakocky.cz/"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.6017506,
+49.2263113
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "way/50487742",
+"building": "hotel",
+"building:levels": "2",
+"building:ruian:type": "19",
+"ref:ruian:building": "19392320",
+"roof:levels": "0",
+"roof:shape": "hipped",
+"source": "cuzk:ruian"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.5745046,
+49.2140751
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "way/50544519",
+"building": "hotel",
+"building:flats": "1",
+"building:levels": "1",
+"building:ruian:type": "11",
+"ref:ruian:building": "18904556",
+"roof:shape": "flat",
+"source": "cuzk:ruian"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.6558714,
+49.1526249
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "way/50554829",
+"addr:housenumber": "5/501",
+"addr:postcode": "602 00",
+"addr:street": "Tvrdého",
+"building": "dormitory",
+"building:levels": "6",
+"building:ruian:type": "19",
+"ref:ruian:building": "18954341",
+"roof:levels": "1",
+"source": "cuzk:ruian"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.5933885,
+49.1968504
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "way/50554830",
+"building": "dormitory",
+"building:levels": "5",
+"roof:levels": "1",
+"source": "cuzk:km"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.5930457,
+49.1968055
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "way/50555272",
+"building": "hotel",
+"building:levels": "2",
+"building:ruian:type": "15",
+"old_name": "záchranná stanice Rakouské společnosti Červeného kříže",
+"ref:ruian:building": "19032188",
+"roof:levels": "1",
+"roof:shape": "double_saltbox",
+"source": "cuzk:ruian",
+"start_date": "1886"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.6139742,
+49.2019891
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "way/50593264",
+"building": "hotel",
+"building:levels": "5",
+"building:ruian:type": "19",
+"heritage": "3",
+"heritage:operator": "npu",
+"name": "nájemní dům - hotel Belveder",
+"ref:npu": "106704",
+"ref:ruian:building": "24749001",
+"roof:levels": "1",
+"source": "cuzk:ruian",
+"start_date": "1913",
+"wikidata": "Q37018070"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.6101254,
+49.2088524
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "way/50593314",
+"building": "yes",
+"building:flats": "2",
+"building:levels": "1",
+"building:ruian:type": "3",
+"check_date": "2024-07-21",
+"name": "Old Town Hotel",
+"ref:ruian:building": "19023073",
+"roof:shape": "gabled",
+"source": "cuzk:ruian",
+"tourism": "hotel"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.6235924,
+49.2024143
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "way/50593320",
+"building": "hotel",
+"building:ruian:type": "11",
+"ref:ruian:building": "19022379",
+"source": "cuzk:ruian"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.6167954,
+49.2014887
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "way/50595476",
+"building": "hotel",
+"building:flats": "2",
+"building:levels": "5",
+"building:ruian:type": "11",
+"ref:ruian:building": "18953425",
+"roof:shape": "gabled",
+"source": "cuzk:ruian"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.603479,
+49.1924889
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "way/50620352",
+"addr:city": "Brno",
+"addr:housenumber": "930/18a",
+"addr:postcode": "60300",
+"addr:street": "Václavská",
+"building": "yes",
+"building:flats": "12",
+"building:levels": "2",
+"building:ruian:type": "19",
+"name": "Hotel 7 Nights",
+"ref:ruian:building": "18957048",
+"source": "cuzk:ruian",
+"website": "http://www.7nights.cz/home_en/"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.5954246,
+49.1895703
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "way/50636576",
+"building": "hotel",
+"building:ruian:type": "11",
+"ref:ruian:building": "27695433",
+"source": "cuzk:ruian",
+"start_date": "2009-06-23"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.5908714,
+49.1769062
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "way/50652472",
+"addr:city": "Brno",
+"addr:conscriptionnumber": "458",
+"addr:country": "CZ",
+"addr:housenumber": "458/47",
+"addr:place": "Pisárky",
+"addr:postcode": "60300",
+"addr:street": "Křížkovského",
+"addr:streetnumber": "47",
+"building": "civic",
+"building:levels": "10",
+"building:ruian:type": "15",
+"check_date": "2026-07-08",
+"internet_access": "yes",
+"internet_access:fee": "no",
+"name": "Orea Congress Hotel Brno",
+"operator": "Orea",
+"ref:ruian:building": "18987826",
+"roof:shape": "flat",
+"stars": "4",
+"tourism": "hotel"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.5853471,
+49.1856465
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "way/50676039",
+"building": "hotel",
+"building:levels": "2",
+"building:ruian:type": "11",
+"name": "JK Ubytovna",
+"ref:ruian:building": "24631388",
+"roof:shape": "flat",
+"source": "cuzk:ruian",
+"tourism": "hotel"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.5921262,
+49.2298843
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "way/50690795",
+"building": "apartments",
+"building:flats": "1",
+"building:levels": "2",
+"building:ruian:type": "7",
+"name": "Venia",
+"ref:ruian:building": "19494068",
+"roof:levels": "0",
+"roof:shape": "gabled",
+"smoking": "no",
+"source": "cuzk:ruian",
+"stars": "3",
+"tourism": "guest_house",
+"website": "http://www.pensionvenia.cz/",
+"wheelchair": "no"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.5896935,
+49.2267391
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "way/50786453",
+"building": "hotel",
+"building:flats": "6",
+"building:levels": "5",
+"building:ruian:type": "11",
+"ref:ruian:building": "19486154",
+"roof:levels": "0",
+"roof:shape": "gabled",
+"source": "cuzk:ruian"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.5983634,
+49.2231743
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "way/50952565",
+"building": "hotel",
+"building:levels": "5",
+"building:ruian:type": "11",
+"ref:ruian:building": "27016595",
+"roof:levels": "1",
+"roof:shape": "gabled",
+"source": "cuzk:ruian",
+"start_date": "2008-06-02"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.6230046,
+49.2020646
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "way/50952575",
+"building": "hotel",
+"building:levels": "3",
+"building:ruian:type": "11",
+"ref:ruian:building": "19022875",
+"source": "cuzk:ruian"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.6231547,
+49.2018166
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "way/50955176",
+"building": "dormitory",
+"building:levels": "13",
+"building:ruian:type": "3",
+"name": "Koleje Kounicova",
+"old_name": "Koleje Družba",
+"ref:ruian:building": "19529732",
+"roof:shape": "flat",
+"source": "cuzk:ruian"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.5941839,
+49.2105618
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "way/50956243",
+"building": "service",
+"building:ruian:type": "16",
+"frequency": "50",
+"location": "indoor",
+"name": "Botanická Domov mládeže",
+"power": "substation",
+"ref": "TS 722",
+"ref:ruian:building": "45539898",
+"source": "cuzk:ruian",
+"substation": "minor_distribution",
+"voltage": "22000"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.6029731,
+49.2042006
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "way/51304723",
+"building": "dormitory",
+"building:levels": "9",
+"name": "A05",
+"roof:shape": "flat",
+"source": "cuzk:km"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.5703998,
+49.2322392
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "way/51304724",
+"building": "dormitory",
+"building:levels": "9",
+"name": "A04",
+"roof:shape": "flat",
+"source": "cuzk:km"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.5715465,
+49.232418
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "way/51304725",
+"building": "dormitory",
+"building:levels": "3",
+"roof:shape": "flat",
+"source": "cuzk:km"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.5703809,
+49.231326
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "way/51304726",
+"building": "dormitory",
+"building:levels": "9",
+"name": "A03",
+"roof:shape": "flat",
+"source": "cuzk:km"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.5705361,
+49.2307441
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "way/51304729",
+"building": "dormitory",
+"building:levels": "9",
+"name": "A02",
+"roof:shape": "flat",
+"source": "cuzk:km"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.5695603,
+49.231684
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "way/51308070",
+"building": "hotel",
+"building:flats": "2",
+"building:levels": "4",
+"building:ruian:type": "11",
+"ref:ruian:building": "27270521",
+"roof:levels": "0",
+"roof:shape": "flat",
+"source": "cuzk:ruian",
+"start_date": "2009-03-16"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.5757565,
+49.2284701
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "way/51371726",
+"building": "dormitory",
+"building:levels": "2",
+"building:ruian:type": "19",
+"ref:ruian:building": "18984967",
+"roof:shape": "hipped",
+"source": "cuzk:ruian"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.5761255,
+49.19222
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "way/51704035",
+"building": "dormitory",
+"building:levels": "4",
+"name": "Tauferovy koleje",
+"roof:levels": "1",
+"roof:shape": "hipped",
+"source": "cuzk:km"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.588771,
+49.2148324
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "way/51747111",
+"building": "hotel",
+"building:flats": "8",
+"building:levels": "6",
+"building:ruian:type": "11",
+"ref:ruian:building": "19021291",
+"source": "cuzk:ruian"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.6204114,
+49.199524
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "way/51754244",
+"addr:city": "Brno",
+"addr:housenumber": "72",
+"addr:postcode": "62100",
+"addr:street": "Hudcova",
+"alt_name": "Hotel Vista Brno",
+"building": "yes",
+"building:levels": "4",
+"building:ruian:type": "19",
+"name": "Vista",
+"phone": "+420 734 523 956",
+"ref:ruian:building": "19288484",
+"roof:shape": "flat",
+"source": "cuzk:ruian",
+"tourism": "hotel",
+"website": "https://www.vista-hotel.cz/"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.5822922,
+49.2361137
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "way/51754246",
+"building": "hotel",
+"building:levels": "4",
+"building:ruian:type": "19",
+"ref:ruian:building": "24629146",
+"roof:shape": "flat",
+"source": "cuzk:ruian"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.5818597,
+49.2362416
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "way/51755794",
+"architect": "Karel Hugo Kepka",
+"building": "dormitory",
+"building:levels": "6",
+"building:ruian:type": "15",
+"ref:ruian:building": "19383002",
+"roof:shape": "gabled",
+"source": "cuzk:ruian",
+"start_date": "1923"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.5827001,
+49.2080808
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "way/51792481",
+"building": "dormitory",
+"building:levels": "3",
+"building:ruian:type": "5",
+"ref:ruian:building": "18997422",
+"roof:levels": "0",
+"roof:shape": "hipped",
+"source": "cuzk:ruian"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.5808014,
+49.2023082
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "way/51886221",
+"building": "hotel",
+"building:levels": "5",
+"building:ruian:type": "11",
+"ref:ruian:building": "18952771",
+"source": "cuzk:ruian"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.599024,
+49.188206
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "way/51899495",
+"building": "hotel",
+"building:levels": "2",
+"ref:ruian:building": "19048629",
+"roof:levels": "0",
+"roof:shape": "hipped",
+"source": "cuzk:ruian"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.5800128,
+49.1738434
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "way/51899496",
+"building": "hotel",
+"building:levels": "3",
+"ref:ruian:building": "19048611",
+"roof:levels": "0",
+"roof:shape": "gabled",
+"source": "cuzk:ruian"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.5802365,
+49.1738313
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "way/51899497",
+"building": "hotel",
+"building:levels": "3",
+"ref:ruian:building": "19048602",
+"roof:levels": "0",
+"roof:shape": "gabled",
+"source": "cuzk:ruian"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.58046,
+49.1738192
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "way/52104431",
+"building": "hotel",
+"building:levels": "1",
+"building:ruian:type": "11",
+"ref:ruian:building": "26243245",
+"source": "cuzk:ruian"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.6169876,
+49.1942933
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "way/531475356",
+"building": "yes",
+"check_date": "2024-07-31",
+"name": "Grid",
+"source": "survey",
+"tourism": "hotel"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.4478903,
+49.2040906
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "way/532819955",
+"building": "hotel",
+"building:levels": "1",
+"building:ruian:type": "11",
+"ref:ruian:building": "25264729",
+"source": "cuzk:ruian",
+"start_date": "2003-04-11"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.5061738,
+49.2324798
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "way/53687661",
+"building": "hotel",
+"building:levels": "2",
+"building:ruian:type": "11",
+"ref:ruian:building": "19489404",
+"roof:levels": "0",
+"roof:shape": "hipped",
+"source": "cuzk:ruian",
+"start_date": "2015-11-02"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.599173,
+49.2197693
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "way/53697305",
+"addr:city": "Brno",
+"addr:housenumber": "599/4a",
+"addr:postcode": "61200",
+"addr:street": "Cimburkova",
+"building": "hotel",
+"building:levels": "3",
+"building:ruian:type": "11",
+"email": "recepce@hotelvaka.cz",
+"internet_access": "wlan",
+"internet_access:fee": "customers",
+"name": "Hotel Vaka",
+"phone": "+420 602 772 695",
+"ref:ruian:building": "27560121",
+"roof:levels": "0",
+"roof:shape": "gabled",
+"source": "cuzk:ruian",
+"start_date": "2009-09-09",
+"tourism": "hotel",
+"website": "https://www.hotelvaka.cz/",
+"wikidata": "Q109623505"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.6091756,
+49.2180473
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "way/54725445",
+"addr:city": "Brno",
+"addr:country": "CZ",
+"addr:housenumber": "5",
+"addr:postcode": "602 00",
+"addr:street": "Radlas",
+"building": "hotel",
+"building:levels": "2",
+"building:ruian:type": "11",
+"contact:mobile": "+420 724 553 332",
+"contact:phone": "+420 545 214 918",
+"email": "info@uheligonky.cz",
+"internet_access": "wlan",
+"internet_access:fee": "no",
+"name": "U Heligonky",
+"ref:ruian:building": "42216362",
+"roof:shape": "gabled",
+"source": "cuzk:ruian",
+"tourism": "guest_house",
+"website": "https://www.uheligonky.cz/"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.6252487,
+49.1980576
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "way/55258909",
+"building": "hotel",
+"building:flats": "1",
+"building:levels": "5",
+"building:ruian:type": "11",
+"ref:ruian:building": "24746169",
+"source": "cuzk:ruian",
+"start_date": "2000-04-01"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.5644421,
+49.1946
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "way/55258941",
+"building": "hotel",
+"building:levels": "3",
+"building:ruian:type": "11",
+"ref:ruian:building": "48817163",
+"source": "cuzk:ruian",
+"start_date": "1998-09-07"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.563962,
+49.1946751
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "way/55848577",
+"building": "hotel",
+"building:levels": "2",
+"building:ruian:type": "11",
+"ref:ruian:building": "45608091",
+"roof:levels": "0",
+"roof:shape": "gabled",
+"source": "cuzk:ruian"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.6769419,
+49.2016524
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "way/55848688",
+"building": "hotel",
+"building:levels": "2",
+"building:ruian:type": "11",
+"ref:ruian:building": "26971291",
+"roof:levels": "0",
+"roof:shape": "gabled",
+"source": "cuzk:ruian"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.6786202,
+49.2019632
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "way/56043864",
+"building": "hotel",
+"building:levels": "4",
+"building:ruian:type": "11",
+"ref:ruian:building": "39470571",
+"roof:shape": "flat",
+"source": "cuzk:ruian",
+"start_date": "1999-11-30"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.6329106,
+49.2027976
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "way/56145394",
+"building": "hotel",
+"building:levels": "1",
+"building:ruian:type": "11",
+"ref:ruian:building": "80490093",
+"source": "cuzk:ruian",
+"start_date": "1980-11-19"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.4576393,
+49.2615635
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "way/56145464",
+"building": "hotel",
+"building:levels": "1",
+"building:ruian:type": "11",
+"ref:ruian:building": "80478727",
+"source": "cuzk:ruian",
+"start_date": "1980-11-19"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.4581136,
+49.2614961
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "way/56216212",
+"building": "hotel",
+"building:flats": "3",
+"building:levels": "3",
+"building:ruian:type": "11",
+"ref:ruian:building": "19082231",
+"roof:levels": "0",
+"roof:shape": "gabled",
+"source": "cuzk:ruian"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.6278131,
+49.2067584
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "way/56216241",
+"building": "hotel",
+"building:levels": "4",
+"building:ruian:type": "11",
+"ref:ruian:building": "19082223",
+"roof:levels": "0",
+"roof:shape": "gabled"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.6281049,
+49.207085
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "way/572798861",
+"landuse": "residential",
+"name": "Vysokoškolské koleje Akademie",
+"operator": "Správa kolejí a menz Mendelovy univerzity v Brně",
+"website": "https://skm.mendelu.cz/ubytovani/ubytovaci-zarizeni/27987-kolej-akademie",
+"wikidata": "Q3500764"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.6146425,
+49.2181445
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "way/572798890",
+"landuse": "residential",
+"name": "Vysokoškolské koleje Jana Amose Komenského",
+"short_name": "VŠ koleje JAK",
+"source": "cuzk:km;survey",
+"website": "https://skm.mendelu.cz/ubytovani/ubytovaci-zarizeni/27982-koleje-jak"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.6306097,
+49.21585
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "way/579604765",
+"landuse": "residential",
+"name": "Vysokoškolské koleje Purkyňovy",
+"operator": "KAM VUT v Brně",
+"website": "http://www.kam.vutbr.cz/?p=arpu"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.581914,
+49.2234576
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "way/579625021",
+"landuse": "residential",
+"name": "Vysokoškolské koleje Mánesova",
+"operator": "KAM VUT v Brně",
+"short_name": "Koleje Mánesova"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.5868074,
+49.2318732
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "way/59571466",
+"addr:city": "Brno",
+"addr:housenumber": "49",
+"addr:postcode": "61700",
+"addr:street": "Jeneweinova",
+"building": "residential",
+"building:levels": "3",
+"building:ruian:type": "3",
+"check_date": "2024-08-04",
+"name": "Penzion U Leopolda",
+"ref:ruian:building": "19213531",
+"roof:levels": "0",
+"roof:shape": "gabled",
+"source": "cuzk:ruian",
+"tourism": "guest_house"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.6183363,
+49.1765258
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "way/64751933",
+"addr:city": "Brno",
+"addr:housenumber": "26",
+"addr:postcode": "61700",
+"addr:street": "Svatopetrská",
+"building": "civic",
+"building:levels": "3",
+"building:ruian:type": "15",
+"name": "Bílá růže",
+"ref:ruian:building": "19217935",
+"roof:shape": "gabled",
+"source": "cuzk:ruian",
+"tourism": "hotel"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.6211278,
+49.1794582
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "way/64751979",
+"addr:city": "Brno",
+"addr:housenumber": "11",
+"addr:postcode": "61700",
+"addr:street": "Komárovská",
+"building": "residential",
+"building:flats": "1",
+"building:levels": "1",
+"building:ruian:type": "3",
+"name": "Pension Malaník",
+"ref:ruian:building": "19215606",
+"source": "cuzk:ruian",
+"tourism": "guest_house"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.6196414,
+49.1810603
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "way/65089442",
+"addr:city": "Brno",
+"addr:country": "CZ",
+"addr:housenumber": "2",
+"addr:postcode": "61700",
+"addr:street": "Komárovské nábřeží",
+"building": "hotel",
+"building:flats": "1",
+"building:levels": "2",
+"building:ruian:type": "11",
+"email": "book.brno@city-aparthotel.com",
+"fax": "+420 5 45427 - 611",
+"internet_access": "wlan",
+"internet_access:fee": "no",
+"name": "City Apart Hotel Brno",
+"phone": "+420 5 45427 - 611",
+"ref:ruian:building": "19215894",
+"roof:levels": "0",
+"roof:shape": "gabled",
+"source": "cuzk:ruian",
+"stars": "3",
+"tourism": "hotel",
+"website": "http://www.city-aparthotel.com/"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.6194662,
+49.1790457
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "way/704394014",
+"landuse": "residential",
+"name": "Vysokoškolské koleje Komárov Bratří Žůrků, Masarykova univerzita",
+"operator": "Správa kolejí a menz Masarykovy univerzity v Brně",
+"short_name": "Koleje Bratří Žůrků"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.629765,
+49.1737811
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "way/71358272",
+"building": "dormitory",
+"building:levels": "1",
+"roof:levels": "0",
+"roof:shape": "flat",
+"source": "cuzk:km"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.6286647,
+49.1730703
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "way/71358322",
+"building": "dormitory",
+"building:levels": "8",
+"roof:shape": "flat",
+"source": "cuzk:km"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.6296839,
+49.1738102
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "way/71358329",
+"building": "dormitory",
+"building:levels": "10",
+"roof:shape": "flat",
+"source": "cuzk:km"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.6298273,
+49.1739452
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "way/71358330",
+"building": "dormitory",
+"building:levels": "6",
+"roof:shape": "flat",
+"source": "cuzk:km"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.628463,
+49.1729395
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "way/71358341",
+"building": "dormitory",
+"building:levels": "1",
+"building:ruian:type": "5",
+"ref:ruian:building": "19217161",
+"roof:shape": "flat",
+"source": "cuzk:ruian"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.6295764,
+49.1737041
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "way/71358360",
+"building": "dormitory",
+"building:levels": "10",
+"roof:shape": "flat",
+"source": "cuzk:km"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.6298643,
+49.1738088
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "way/71358371",
+"building": "dormitory",
+"building:levels": "6",
+"roof:shape": "flat",
+"source": "cuzk:km"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.6284328,
+49.1730528
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "way/71358390",
+"building": "dormitory",
+"building:levels": "1",
+"building:ruian:type": "5",
+"ref:ruian:building": "19216661",
+"roof:shape": "flat",
+"source": "cuzk:ruian"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.6287782,
+49.1732609
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "way/71358399",
+"building": "apartments",
+"building:levels": "8",
+"building:ruian:type": "1",
+"name": "Koleje MUNI - Lomená",
+"ref:ruian:building": "19217544",
+"roof:levels": "0",
+"roof:shape": "gabled",
+"source": "cuzk:ruian"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.6257756,
+49.1735651
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "way/71358405",
+"building": "dormitory",
+"building:levels": "3",
+"roof:levels": "0",
+"roof:shape": "flat",
+"source": "cuzk:km"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.6292147,
+49.1731133
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "way/71358423",
+"addr:city": "Brno",
+"addr:housenumber": "13",
+"addr:postcode": "61700",
+"addr:street": "Hněvkovského",
+"building": "residential",
+"building:levels": "2",
+"building:ruian:type": "3",
+"check_date": "2026-05-15",
+"name": "Bed & Breakfast",
+"ref:ruian:building": "19214031",
+"roof:levels": "0",
+"roof:shape": "gabled",
+"source": "cuzk:ruian",
+"tourism": "guest_house",
+"website": "http://www.penzion.orig.cz/"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.6232567,
+49.1739092
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "way/71361098",
+"landuse": "residential",
+"name": "Vysokoškolské koleje Komárov Sladkého, Masarykova univerzita",
+"operator": "Správa kolejí a menz Masarykovy univerzity v Brně",
+"short_name": "Koleje Sladkého"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.6288565,
+49.1731664
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "way/71776790",
+"addr:city": "Brno",
+"addr:housenumber": "8",
+"addr:postcode": "61400",
+"addr:street": "Dukelská",
+"building": "civic",
+"building:ruian:type": "5",
+"name": "Amfora",
+"ref:ruian:building": "19077581",
+"source": "cuzk:ruian",
+"tourism": "hotel"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.6349629,
+49.2136514
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "way/738049769",
+"landuse": "residential",
+"name": "Vysokoškolské koleje nám. Míru",
+"short_name": "Koleje nám. Míru"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.5807646,
+49.202399
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "way/738049770",
+"landuse": "residential",
+"name": "Vysokoškolské koleje Klácelova",
+"operator": "Správa kolejí a menz Masarykovy univerzity v Brně",
+"short_name": "Koleje Klácelova",
+"source": "survey; cuzk:km"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.5823942,
+49.2009754
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "way/738049772",
+"landuse": "residential",
+"name": "Vysokoškolské koleje Tvrdého",
+"operator": "Správa kolejí a menz Masarykovy univerzity v Brně",
+"short_name": "Koleje Tvrdého"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.5932738,
+49.1967379
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "way/75123605",
+"building": "hotel",
+"building:levels": "2",
+"building:ruian:type": "11",
+"ref:ruian:building": "48336157",
+"roof:levels": "0",
+"roof:shape": "gabled",
+"source": "cuzk:ruian",
+"start_date": "1960-12-01"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.5728099,
+49.251594
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "way/75123609",
+"building": "hotel",
+"building:levels": "2",
+"building:ruian:type": "11",
+"ref:ruian:building": "48326721",
+"roof:levels": "0",
+"roof:shape": "gabled",
+"source": "cuzk:ruian",
+"start_date": "1960-12-01"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.5736268,
+49.2513567
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "way/753685270",
+"guest_house": "bed_and_breakfast",
+"name": "Penzion Královo Pole",
+"tourism": "guest_house"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.583332,
+49.2216004
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "way/76131980",
+"building": "hotel",
+"building:levels": "1",
+"building:ruian:type": "19",
+"ref:ruian:building": "19145993",
+"source": "cuzk:ruian"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.5184399,
+49.2309499
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "way/762475742",
+"landuse": "residential",
+"name": "Vysokoškolské koleje Vinařská, Masarykova univerzita",
+"operator": "Správa kolejí a menz Masarykovy univerzity v Brně",
+"short_name": "Koleje Vinařská",
+"website": "https://www.skm.muni.cz/kolej/vinarska"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.5802974,
+49.1923836
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "way/763056959",
+"building": "hotel",
+"building:levels": "3",
+"building:ruian:type": "11",
+"ref:ruian:building": "99621487",
+"source": "cuzk:ruian",
+"start_date": "2019-11-22"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.5139492,
+49.2428109
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "way/78073893",
+"building": "hotel",
+"building:levels": "2",
+"building:ruian:type": "11",
+"ref:ruian:building": "27695158",
+"roof:levels": "0",
+"roof:shape": "flat",
+"source": "cuzk:ruian",
+"start_date": "2008-06-24"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.6110285,
+49.1613279
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "way/78902467",
+"building": "hotel",
+"building:levels": "3",
+"building:ruian:type": "19",
+"ref:ruian:building": "19430221",
+"roof:shape": "flat",
+"source": "cuzk:ruian"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.6340874,
+49.1967137
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "way/78902492",
+"addr:conscriptionnumber": "4299",
+"addr:housenumber": "4299/64",
+"addr:postcode": "61500",
+"addr:street": "Šámalova",
+"addr:streetnumber": "64",
+"building": "hotel",
+"building:levels": "2",
+"building:ruian:type": "11",
+"ref:ruian:addr": "19660936",
+"ref:ruian:building": "19454121",
+"roof:shape": "flat",
+"source": "cuzk:km",
+"source:addr": "cuzk:ruian",
+"start_date": "2015-05-30"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.6332064,
+49.1976978
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "way/81686976",
+"building": "hotel",
+"building:ruian:type": "11",
+"ref:ruian:building": "45521816",
+"source": "cuzk:ruian"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.5540106,
+49.1975573
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "way/81687042",
+"building": "hotel",
+"building:ruian:type": "11",
+"ref:ruian:building": "45521808",
+"source": "cuzk:ruian"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.5537354,
+49.1971603
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "way/81687214",
+"building": "hotel",
+"building:ruian:type": "11",
+"ref:ruian:building": "48620611",
+"source": "cuzk:ruian"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.5538498,
+49.1973168
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "way/81687252",
+"building": "hotel",
+"building:ruian:type": "11",
+"ref:ruian:building": "39445917",
+"source": "cuzk:ruian"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.5539378,
+49.1974398
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "way/82462795",
+"building": "hotel",
+"building:flats": "1",
+"building:levels": "2",
+"building:ruian:type": "11",
+"ref:ruian:building": "19209452",
+"roof:levels": "1",
+"roof:shape": "gabled",
+"source": "cuzk:ruian"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.5429796,
+49.1908776
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "way/840192526",
+"building": "hotel",
+"building:levels": "3",
+"building:ruian:type": "11",
+"ref:ruian:building": "84299444",
+"source": "cuzk:ruian",
+"start_date": "2016-09-29"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.601407,
+49.2142051
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "way/848774583",
+"building": "hotel",
+"building:levels": "1",
+"building:ruian:type": "11",
+"ref:ruian:building": "80481833",
+"source": "cuzk:ruian",
+"start_date": "1980-11-12"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.4574627,
+49.2615453
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "way/85212872",
+"building": "hotel",
+"building:levels": "1",
+"building:ruian:type": "11",
+"ref:ruian:building": "54185360",
+"roof:levels": "0",
+"roof:shape": "gabled",
+"source": "cuzk:ruian",
+"start_date": "2011-10-12"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.525319,
+49.2380765
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "way/85315250",
+"addr:city": "Brno",
+"addr:housenumber": "7",
+"addr:postcode": "62800",
+"addr:street": "Jedovnická",
+"building": "civic",
+"building:levels": "3",
+"building:ruian:type": "5",
+"check_date": "2025-03-02",
+"email": "ubytovani@klajdovka.cz",
+"internet_access": "wlan",
+"internet_access:fee": "no",
+"name": "Velká Klajdovka",
+"phone": "+420 544 424 911",
+"ref:ruian:building": "24640051",
+"roof:levels": "0",
+"roof:shape": "hipped",
+"smoking": "separated",
+"source": "cuzk:ruian",
+"tourism": "hotel",
+"website": "https://www.klajdovka.cz/"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.6806679,
+49.2169771
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "way/85570122",
+"access": "customers",
+"amenity": "parking",
+"fee": "no",
+"name": "Hotel Velká Klajdovka",
+"parking": "surface",
+"source": "uhul:ortofoto;cuzk:km"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.6803866,
+49.2169038
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "way/86488702",
+"building": "hotel",
+"building:levels": "3",
+"building:ruian:type": "11",
+"ref:ruian:building": "100247458",
+"source": "cuzk:ruian",
+"start_date": "2020-02-05"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.5134965,
+49.243441
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "way/86748638",
+"addr:city": "Brno",
+"addr:housenumber": "6",
+"addr:postcode": "61500",
+"addr:street": "Gebauerova",
+"building": "house",
+"building:flats": "1",
+"building:levels": "2",
+"building:ruian:type": "7",
+"name": "Máma",
+"ref:ruian:building": "19421478",
+"roof:levels": "1",
+"roof:shape": "gabled",
+"source": "cuzk:ruian",
+"start_date": "2014-02-28",
+"tourism": "hostel"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.6378137,
+49.2007349
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "way/885306498",
+"area": "yes",
+"bench": "yes",
+"bin": "yes",
+"bus": "yes",
+"lit": "yes",
+"name": "Brno, Benešova tř., hotel GRAND",
+"public_transport": "platform",
+"shelter": "yes",
+"tactile_paving": "yes"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.6145249,
+49.1935252
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "way/89632371",
+"building": "house",
+"building:flats": "1",
+"building:levels": "1",
+"building:ruian:type": "7",
+"name": "ACCOM - ubytování Brno",
+"ref:ruian:building": "19352450",
+"roof:shape": "flat",
+"source": "cuzk:ruian"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.665783,
+49.1830034
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "way/904694204",
+"building": "dormitory",
+"building:flats": "1",
+"building:levels": "6",
+"building:ruian:type": "11",
+"description": "Vysokoškolské koleje VUT",
+"name": "Penzion List (Koleje VUT)",
+"ref:ruian:building": "19529724",
+"roof:shape": "flat",
+"source": "cuzk:ruian"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.5948054,
+49.210055
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "way/91086650",
+"building": "hotel",
+"building:levels": "2",
+"building:ruian:type": "11",
+"ref:ruian:building": "19176015",
+"roof:levels": "0",
+"roof:shape": "flat",
+"source": "cuzk:ruian"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.6385194,
+49.1799653
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "way/921768563",
+"building": "hotel",
+"building:levels": "2",
+"roof:levels": "0",
+"roof:shape": "gabled"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.6281017,
+49.1715257
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "way/921780039",
+"building": "hotel",
+"building:flats": "2",
+"building:levels": "5",
+"building:ruian:type": "11",
+"ref:ruian:building": "100217664",
+"roof:shape": "flat",
+"source": "cuzk:ruian",
+"start_date": "2020-01-09"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.6020213,
+49.225053
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "way/97947239",
+"addr:city": "Brno",
+"addr:housenumber": "409",
+"addr:postcode": "62000",
+"addr:street": "Písníky",
+"building": "civic",
+"building:levels": "1",
+"building:ruian:type": "15",
+"name": "Penzion Colatransport",
+"ref:ruian:building": "26221519",
+"source": "cuzk:ruian",
+"tourism": "guest_house"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.6557285,
+49.1425302
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "way/98163035",
+"building": "hotel",
+"building:flats": "1",
+"building:levels": "1",
+"building:ruian:type": "11",
+"ref:ruian:building": "18901786",
+"roof:levels": "0",
+"roof:shape": "gabled",
+"source": "cuzk:ruian"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.6534507,
+49.1535692
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "way/98164460",
+"addr:city": "Brno",
+"addr:postcode": "62000",
+"addr:street": "Saidova",
+"building": "residential",
+"building:levels": "1",
+"building:ruian:type": "1",
+"name": "Ubytovna",
+"ref:ruian:building": "39503399",
+"roof:levels": "0",
+"roof:shape": "gabled",
+"source": "cuzk:ruian"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.6528151,
+49.1508772
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "way/99072905",
+"building": "dormitory",
+"building:levels": "6",
+"building:ruian:type": "5",
+"name": "B",
+"ref:ruian:building": "19083998",
+"roof:shape": "flat",
+"source": "cuzk:ruian"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.6308193,
+49.2154666
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "way/99072938",
+"building": "dormitory",
+"building:levels": "1",
+"building:ruian:type": "5",
+"name": "A",
+"ref:ruian:building": "19084188",
+"roof:shape": "flat",
+"source": "cuzk:ruian"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.6305742,
+49.2162582
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "way/99073169",
+"building": "dormitory",
+"building:levels": "1",
+"building:ruian:type": "5",
+"ref:ruian:building": "19086784",
+"roof:shape": "flat",
+"source": "cuzk:ruian"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.6313168,
+49.2151538
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "way/99073171",
+"building": "dormitory",
+"building:levels": "6",
+"building:ruian:type": "5",
+"name": "C",
+"ref:ruian:building": "19084439",
+"roof:shape": "flat",
+"source": "cuzk:ruian"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.6313717,
+49.2160269
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "way/993433875",
+"building": "hotel",
+"building:flats": "1",
+"building:levels": "3",
+"building:ruian:type": "11",
+"ref:ruian:building": "94995249",
+"source": "cuzk:ruian",
+"start_date": "2018-06-14"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.5640245,
+49.1949219
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"@id": "way/994030147",
+"building": "hotel",
+"building:levels": "3",
+"building:ruian:type": "11",
+"ref:ruian:building": "98334590",
+"source": "cuzk:ruian",
+"start_date": "2019-09-03"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.5994758,
+49.183532
+]
+}
+}
+]
+}

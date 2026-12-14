@@ -1,0 +1,7363 @@
+{
+"type": "FeatureCollection",
+"features": [
+{
+"type": "Feature",
+"properties": {
+"ID": 1,
+"Název": "Campea Aparthotel",
+"Druh zařízení": "hotel",
+"Adresa": "Studentská 797/1, 62500 Brno",
+"Městská část": "Brno-Bohunice",
+"Kapacita lůžek (přesná)": null,
+"Zdroj kapacity": "",
+"Kapacita lůžek – pásmo ČSÚ": "",
+"Počet pokojů – pásmo ČSÚ": "",
+"Kapacita pro součty (odhad)": null,
+"Telefon": "+420 601 367 426",
+"E-mail": "info@campea-aparthotel.cz",
+"Web": "https://www.campea-aparthotel.cz/",
+"Zdroje": "OSM",
+"Další názvy": "",
+"Poznámka": ""
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.568409,
+49.179618
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 2,
+"Název": "Pension Švejk",
+"Druh zařízení": "penzion",
+"Adresa": "Havelkova 112/20, 62500 Brno",
+"Městská část": "Brno-Bohunice",
+"Kapacita lůžek (přesná)": null,
+"Zdroj kapacity": "",
+"Kapacita lůžek – pásmo ČSÚ": "20 a méně",
+"Počet pokojů – pásmo ČSÚ": "10 a méně",
+"Kapacita pro součty (odhad)": 12,
+"Telefon": "",
+"E-mail": "",
+"Web": "",
+"Zdroje": "ČSÚ HUZ",
+"Další názvy": "",
+"Poznámka": ""
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.578913,
+49.169138
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 3,
+"Název": "Ubytovna zdravotních sester",
+"Druh zařízení": "ubytovna (dlouhodobé ubytování)",
+"Adresa": "Netroufalky 223/1, 62500 Brno",
+"Městská část": "Brno-Bohunice",
+"Kapacita lůžek (přesná)": 308,
+"Zdroj kapacity": "Analýza ETHOS 2025",
+"Kapacita lůžek – pásmo ČSÚ": "",
+"Počet pokojů – pásmo ČSÚ": "",
+"Kapacita pro součty (odhad)": 308,
+"Telefon": "",
+"E-mail": "",
+"Web": "",
+"Zdroje": "Analýza ETHOS 2025",
+"Další názvy": "",
+"Poznámka": ""
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.569892,
+49.179824
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 4,
+"Název": "Penzion Kovárna",
+"Druh zařízení": "penzion",
+"Adresa": "Pražská 192/96, 64200 Brno",
+"Městská část": "Brno-Bosonohy",
+"Kapacita lůžek (přesná)": null,
+"Zdroj kapacity": "",
+"Kapacita lůžek – pásmo ČSÚ": "",
+"Počet pokojů – pásmo ČSÚ": "",
+"Kapacita pro součty (odhad)": null,
+"Telefon": "",
+"E-mail": "",
+"Web": "",
+"Zdroje": "OSM",
+"Další názvy": "",
+"Poznámka": ""
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.527575,
+49.173711
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 5,
+"Název": "Hotel Rakovec",
+"Druh zařízení": "hotel ***",
+"Adresa": "Rakovecká 1335/13, 63500 Brno",
+"Městská část": "Brno-Bystrc",
+"Kapacita lůžek (přesná)": null,
+"Zdroj kapacity": "",
+"Kapacita lůžek – pásmo ČSÚ": "51 až 100",
+"Počet pokojů – pásmo ČSÚ": "26 až 50",
+"Kapacita pro součty (odhad)": 75,
+"Telefon": "",
+"E-mail": "",
+"Web": "https://www.hotelrakovec.cz/",
+"Zdroje": "ČSÚ HUZ, OSM",
+"Další názvy": "",
+"Poznámka": ""
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.508868,
+49.231284
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 6,
+"Název": "Orea Hotel Santon",
+"Druh zařízení": "hotel ***",
+"Adresa": "Přístavní 1064/38, 63500 Brno",
+"Městská část": "Brno-Bystrc",
+"Kapacita lůžek (přesná)": null,
+"Zdroj kapacity": "",
+"Kapacita lůžek – pásmo ČSÚ": "201 a více",
+"Počet pokojů – pásmo ČSÚ": "101 a více",
+"Kapacita pro součty (odhad)": 250,
+"Telefon": "+420546124444",
+"E-mail": "santon@santon.cz",
+"Web": "http://www.santon.cz",
+"Zdroje": "ČSÚ HUZ, OSM",
+"Další názvy": "OREA Wellness Hotel Santon",
+"Poznámka": ""
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.518574,
+49.230904
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 7,
+"Název": "Penzion Kozí Horka",
+"Druh zařízení": "penzion",
+"Adresa": "Rakovecká 1296/15, 63500 Brno",
+"Městská část": "Brno-Bystrc",
+"Kapacita lůžek (přesná)": null,
+"Zdroj kapacity": "",
+"Kapacita lůžek – pásmo ČSÚ": "21 až 50",
+"Počet pokojů – pásmo ČSÚ": "11 až 25",
+"Kapacita pro součty (odhad)": 35,
+"Telefon": "",
+"E-mail": "",
+"Web": "http://www.hotelkozihorka.cz",
+"Zdroje": "ČSÚ HUZ, OSM",
+"Další názvy": "Garn hotel Kozí Horka",
+"Poznámka": ""
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.506344,
+49.232999
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 8,
+"Název": "Penzion Smile",
+"Druh zařízení": "penzion",
+"Adresa": "náměstí 28. dubna 10/40, 63500 Brno",
+"Městská část": "Brno-Bystrc",
+"Kapacita lůžek (přesná)": null,
+"Zdroj kapacity": "",
+"Kapacita lůžek – pásmo ČSÚ": "21 až 50",
+"Počet pokojů – pásmo ČSÚ": "10 a méně",
+"Kapacita pro součty (odhad)": 35,
+"Telefon": "",
+"E-mail": "",
+"Web": "",
+"Zdroje": "ČSÚ HUZ",
+"Další názvy": "",
+"Poznámka": ""
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.530325,
+49.22694
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 9,
+"Název": "Penzion Ruland",
+"Druh zařízení": "penzion",
+"Adresa": "U viaduktu 851/39, 64300 Brno",
+"Městská část": "Brno-Chrlice",
+"Kapacita lůžek (přesná)": null,
+"Zdroj kapacity": "",
+"Kapacita lůžek – pásmo ČSÚ": "20 a méně",
+"Počet pokojů – pásmo ČSÚ": "10 a méně",
+"Kapacita pro součty (odhad)": 12,
+"Telefon": "",
+"E-mail": "",
+"Web": "",
+"Zdroje": "ČSÚ HUZ",
+"Další názvy": "",
+"Poznámka": ""
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.660524,
+49.13946
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 10,
+"Název": "Ubytovna Aldagenna a.s.",
+"Druh zařízení": "ubytovna (dlouhodobé ubytování)",
+"Adresa": "Roviny 712/2, 64300 Brno",
+"Městská část": "Brno-Chrlice",
+"Kapacita lůžek (přesná)": 139,
+"Zdroj kapacity": "Analýza ETHOS 2025",
+"Kapacita lůžek – pásmo ČSÚ": "",
+"Počet pokojů – pásmo ČSÚ": "",
+"Kapacita pro součty (odhad)": 139,
+"Telefon": "",
+"E-mail": "",
+"Web": "",
+"Zdroje": "Analýza ETHOS 2025",
+"Další názvy": "",
+"Poznámka": ""
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.680383,
+49.127073
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 11,
+"Název": "Ubytovna Chrlice",
+"Druh zařízení": "ubytovna (dlouhodobé ubytování)",
+"Adresa": "Tovární 739/1, 64300 Brno",
+"Městská část": "Brno-Chrlice",
+"Kapacita lůžek (přesná)": 37,
+"Zdroj kapacity": "Analýza ETHOS 2025",
+"Kapacita lůžek – pásmo ČSÚ": "",
+"Počet pokojů – pásmo ČSÚ": "",
+"Kapacita pro součty (odhad)": 37,
+"Telefon": "",
+"E-mail": "",
+"Web": "",
+"Zdroje": "Analýza ETHOS 2025",
+"Další názvy": "",
+"Poznámka": ""
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.677881,
+49.128534
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 12,
+"Název": "Ubytovna Tovární",
+"Druh zařízení": "ubytovna (dlouhodobé ubytování)",
+"Adresa": "Tovární 718/13, 64300 Brno",
+"Městská část": "Brno-Chrlice",
+"Kapacita lůžek (přesná)": null,
+"Zdroj kapacity": "",
+"Kapacita lůžek – pásmo ČSÚ": "",
+"Počet pokojů – pásmo ČSÚ": "",
+"Kapacita pro součty (odhad)": null,
+"Telefon": "",
+"E-mail": "",
+"Web": "",
+"Zdroje": "Analýza ETHOS 2025",
+"Další názvy": "",
+"Poznámka": "kapacita uvedena jako 28 bytů"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.669571,
+49.135853
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 13,
+"Název": "Pension Linden",
+"Druh zařízení": "penzion",
+"Adresa": "Mácova 188/5, 62100 Brno",
+"Městská část": "Brno-Ivanovice",
+"Kapacita lůžek (přesná)": null,
+"Zdroj kapacity": "",
+"Kapacita lůžek – pásmo ČSÚ": "20 a méně",
+"Počet pokojů – pásmo ČSÚ": "10 a méně",
+"Kapacita pro součty (odhad)": 12,
+"Telefon": "",
+"E-mail": "",
+"Web": "",
+"Zdroje": "ČSÚ HUZ",
+"Další názvy": "",
+"Poznámka": ""
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.564718,
+49.264396
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 14,
+"Název": "AS Club",
+"Druh zařízení": "hotel ***",
+"Adresa": "Veslařská 906/67, 63700 Brno",
+"Městská část": "Brno-Jundrov",
+"Kapacita lůžek (přesná)": null,
+"Zdroj kapacity": "",
+"Kapacita lůžek – pásmo ČSÚ": "21 až 50",
+"Počet pokojů – pásmo ČSÚ": "11 až 25",
+"Kapacita pro součty (odhad)": 35,
+"Telefon": "",
+"E-mail": "",
+"Web": "",
+"Zdroje": "ČSÚ HUZ",
+"Další názvy": "",
+"Poznámka": ""
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.556305,
+49.208224
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 15,
+"Název": "Parkhotel",
+"Druh zařízení": "hotel ****",
+"Adresa": "Veslařská 347/250, 63700 Brno",
+"Městská část": "Brno-Jundrov",
+"Kapacita lůžek (přesná)": null,
+"Zdroj kapacity": "",
+"Kapacita lůžek – pásmo ČSÚ": "21 až 50",
+"Počet pokojů – pásmo ČSÚ": "11 až 25",
+"Kapacita pro součty (odhad)": 35,
+"Telefon": "",
+"E-mail": "",
+"Web": "http://www.parkhotel.cz",
+"Zdroje": "ČSÚ HUZ, OSM",
+"Další názvy": "",
+"Poznámka": ""
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.564452,
+49.194645
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 16,
+"Název": "Penzion Vanessa",
+"Druh zařízení": "penzion",
+"Adresa": "Veslařská 251/78, 63700 Brno",
+"Městská část": "Brno-Jundrov",
+"Kapacita lůžek (přesná)": null,
+"Zdroj kapacity": "",
+"Kapacita lůžek – pásmo ČSÚ": "21 až 50",
+"Počet pokojů – pásmo ČSÚ": "10 a méně",
+"Kapacita pro součty (odhad)": 35,
+"Telefon": "",
+"E-mail": "",
+"Web": "",
+"Zdroje": "ČSÚ HUZ",
+"Další názvy": "",
+"Poznámka": ""
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.556805,
+49.206395
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 17,
+"Název": "Hotel Fontána",
+"Druh zařízení": "hotel ***",
+"Adresa": "Kníničky 814, 63500 Brno",
+"Městská část": "Brno-Kníničky",
+"Kapacita lůžek (přesná)": null,
+"Zdroj kapacity": "",
+"Kapacita lůžek – pásmo ČSÚ": "51 až 100",
+"Počet pokojů – pásmo ČSÚ": "26 až 50",
+"Kapacita pro součty (odhad)": 75,
+"Telefon": "",
+"E-mail": "",
+"Web": "",
+"Zdroje": "ČSÚ HUZ, OSM",
+"Další názvy": "",
+"Poznámka": "hvězdy: 3"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.513901,
+49.24618
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 18,
+"Název": "Hotel Fontána",
+"Druh zařízení": "hotel ***",
+"Adresa": "Rozdrojovická 344/45, 63500 Brno",
+"Městská část": "Brno-Kníničky",
+"Kapacita lůžek (přesná)": null,
+"Zdroj kapacity": "",
+"Kapacita lůžek – pásmo ČSÚ": "21 až 50",
+"Počet pokojů – pásmo ČSÚ": "11 až 25",
+"Kapacita pro součty (odhad)": 35,
+"Telefon": "",
+"E-mail": "",
+"Web": "",
+"Zdroje": "ČSÚ HUZ",
+"Další názvy": "",
+"Poznámka": ""
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.513901,
+49.24618
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 19,
+"Název": "Hotel Maximus Resort",
+"Druh zařízení": "hotel ****",
+"Adresa": "Hrázní 327/4a, 63500 Brno",
+"Městská část": "Brno-Kníničky",
+"Kapacita lůžek (přesná)": null,
+"Zdroj kapacity": "",
+"Kapacita lůžek – pásmo ČSÚ": "201 a více",
+"Počet pokojů – pásmo ČSÚ": "101 a více",
+"Kapacita pro součty (odhad)": 250,
+"Telefon": "",
+"E-mail": "",
+"Web": "",
+"Zdroje": "ČSÚ HUZ, OSM",
+"Další názvy": "",
+"Poznámka": ""
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.515904,
+49.243556
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 20,
+"Název": "Hotel U Šuláka",
+"Druh zařízení": "hotel ***",
+"Adresa": "Hrázní 166/6, 63500 Brno",
+"Městská část": "Brno-Kníničky",
+"Kapacita lůžek (přesná)": null,
+"Zdroj kapacity": "",
+"Kapacita lůžek – pásmo ČSÚ": "21 až 50",
+"Počet pokojů – pásmo ČSÚ": "11 až 25",
+"Kapacita pro součty (odhad)": 35,
+"Telefon": "",
+"E-mail": "",
+"Web": "",
+"Zdroje": "ČSÚ HUZ, OSM",
+"Další názvy": "",
+"Poznámka": ""
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.506096,
+49.246554
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 21,
+"Název": "Lion PARKK Apartments",
+"Druh zařízení": "apartmány",
+"Adresa": "Rekreační 316/17, 63500 Brno",
+"Městská část": "Brno-Kníničky",
+"Kapacita lůžek (přesná)": null,
+"Zdroj kapacity": "",
+"Kapacita lůžek – pásmo ČSÚ": "",
+"Počet pokojů – pásmo ČSÚ": "",
+"Kapacita pro součty (odhad)": null,
+"Telefon": "+420 777 718 522",
+"E-mail": "",
+"Web": "https://www.lionpark.cz/",
+"Zdroje": "OSM",
+"Další názvy": "",
+"Poznámka": "capacity (OSM): 30"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.52027,
+49.235191
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 22,
+"Název": "Neptun",
+"Druh zařízení": "hotel",
+"Adresa": "Kníničky 318, 63500 Brno",
+"Městská část": "Brno-Kníničky",
+"Kapacita lůžek (přesná)": null,
+"Zdroj kapacity": "",
+"Kapacita lůžek – pásmo ČSÚ": "",
+"Počet pokojů – pásmo ČSÚ": "",
+"Kapacita pro součty (odhad)": null,
+"Telefon": "",
+"E-mail": "",
+"Web": "",
+"Zdroje": "OSM",
+"Další názvy": "",
+"Poznámka": "hvězdy: 2"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.514277,
+49.245187
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 23,
+"Název": "Penzion Marie",
+"Druh zařízení": "penzion",
+"Adresa": "Kníničky 832, 63500 Brno",
+"Městská část": "Brno-Kníničky",
+"Kapacita lůžek (přesná)": null,
+"Zdroj kapacity": "",
+"Kapacita lůžek – pásmo ČSÚ": "21 až 50",
+"Počet pokojů – pásmo ČSÚ": "11 až 25",
+"Kapacita pro součty (odhad)": 35,
+"Telefon": "",
+"E-mail": "",
+"Web": "",
+"Zdroje": "ČSÚ HUZ, OSM",
+"Další názvy": "",
+"Poznámka": ""
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.50454,
+49.246966
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 24,
+"Název": "Rekreační Středisko Přehrada",
+"Druh zařízení": "ostatní HUZ",
+"Adresa": "Kníničky 144, 63500 Brno",
+"Městská část": "Brno-Kníničky",
+"Kapacita lůžek (přesná)": null,
+"Zdroj kapacity": "",
+"Kapacita lůžek – pásmo ČSÚ": "21 až 50",
+"Počet pokojů – pásmo ČSÚ": "10 a méně",
+"Kapacita pro součty (odhad)": 35,
+"Telefon": "",
+"E-mail": "",
+"Web": "",
+"Zdroje": "ČSÚ HUZ",
+"Další názvy": "",
+"Poznámka": ""
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.5095,
+49.244334
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 25,
+"Název": "Hotel Global",
+"Druh zařízení": "hotel ***",
+"Adresa": "Libušino údolí 511/58, 62300 Brno",
+"Městská část": "Brno-Kohoutovice",
+"Kapacita lůžek (přesná)": null,
+"Zdroj kapacity": "",
+"Kapacita lůžek – pásmo ČSÚ": "21 až 50",
+"Počet pokojů – pásmo ČSÚ": "11 až 25",
+"Kapacita pro součty (odhad)": 35,
+"Telefon": "",
+"E-mail": "",
+"Web": "http://www.hotel-global.cz/",
+"Zdroje": "ČSÚ HUZ, OSM",
+"Další názvy": "",
+"Poznámka": ""
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.553487,
+49.196771
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 26,
+"Název": "Hotel Myslivna",
+"Druh zařízení": "hotel",
+"Adresa": "",
+"Městská část": "Brno-Kohoutovice",
+"Kapacita lůžek (přesná)": null,
+"Zdroj kapacity": "",
+"Kapacita lůžek – pásmo ČSÚ": "",
+"Počet pokojů – pásmo ČSÚ": "",
+"Kapacita pro součty (odhad)": null,
+"Telefon": "",
+"E-mail": "",
+"Web": "",
+"Zdroje": "OSM",
+"Další názvy": "",
+"Poznámka": ""
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.553842,
+49.188667
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 27,
+"Název": "Hotel Santander",
+"Druh zařízení": "hotel ***",
+"Adresa": "Pisárecká 269/6, 60300 Brno",
+"Městská část": "Brno-Kohoutovice",
+"Kapacita lůžek (přesná)": null,
+"Zdroj kapacity": "",
+"Kapacita lůžek – pásmo ČSÚ": "20 a méně",
+"Počet pokojů – pásmo ČSÚ": "10 a méně",
+"Kapacita pro součty (odhad)": 12,
+"Telefon": "",
+"E-mail": "",
+"Web": "https://www.hotelsantander.cz/",
+"Zdroje": "ČSÚ HUZ, OSM",
+"Další názvy": "",
+"Poznámka": ""
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.563391,
+49.192646
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 28,
+"Název": "Soš A Sou Informatiky A Spojů",
+"Druh zařízení": "hotel garni",
+"Adresa": "Čichnova 982/23, 62400 Brno",
+"Městská část": "Brno-Komín",
+"Kapacita lůžek (přesná)": null,
+"Zdroj kapacity": "",
+"Kapacita lůžek – pásmo ČSÚ": "101 až 200",
+"Počet pokojů – pásmo ČSÚ": "51 až 100",
+"Kapacita pro součty (odhad)": 150,
+"Telefon": "",
+"E-mail": "",
+"Web": "",
+"Zdroje": "ČSÚ HUZ",
+"Další názvy": "",
+"Poznámka": ""
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.560308,
+49.214575
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 29,
+"Název": "A-Sport Hotel",
+"Druh zařízení": "hotel ***",
+"Adresa": "Vodova 336/108, 61200 Brno",
+"Městská část": "Brno-Královo Pole",
+"Kapacita lůžek (přesná)": null,
+"Zdroj kapacity": "",
+"Kapacita lůžek – pásmo ČSÚ": "51 až 100",
+"Počet pokojů – pásmo ČSÚ": "26 až 50",
+"Kapacita pro součty (odhad)": 75,
+"Telefon": "",
+"E-mail": "",
+"Web": "https://www.a-sporthotel.cz/",
+"Zdroje": "ČSÚ HUZ, OSM",
+"Další názvy": "",
+"Poznámka": "hvězdy: 3"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.58407,
+49.226824
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 30,
+"Název": "ABC Student & Home",
+"Druh zařízení": "penzion",
+"Adresa": "Tyršova 2375/70, 61200 Brno",
+"Městská část": "Brno-Královo Pole",
+"Kapacita lůžek (přesná)": null,
+"Zdroj kapacity": "",
+"Kapacita lůžek – pásmo ČSÚ": "",
+"Počet pokojů – pásmo ČSÚ": "",
+"Kapacita pro součty (odhad)": null,
+"Telefon": "+420 601 234 583",
+"E-mail": "",
+"Web": "https://www.abcstudenthome.cz/",
+"Zdroje": "OSM",
+"Další názvy": "",
+"Poznámka": ""
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.58471,
+49.22267
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 31,
+"Název": "Chata Pohoda",
+"Druh zařízení": "penzion",
+"Adresa": "Volfova 2136/5, 61200 Brno",
+"Městská část": "Brno-Královo Pole",
+"Kapacita lůžek (přesná)": null,
+"Zdroj kapacity": "",
+"Kapacita lůžek – pásmo ČSÚ": "20 a méně",
+"Počet pokojů – pásmo ČSÚ": "10 a méně",
+"Kapacita pro součty (odhad)": 12,
+"Telefon": "",
+"E-mail": "",
+"Web": "",
+"Zdroje": "ČSÚ HUZ",
+"Další názvy": "",
+"Poznámka": ""
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.587766,
+49.229194
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 32,
+"Název": "Design Hotel Noem Arch",
+"Druh zařízení": "hotel ****",
+"Adresa": "Cimburkova 564/9, 61200 Brno",
+"Městská část": "Brno-Královo Pole",
+"Kapacita lůžek (přesná)": null,
+"Zdroj kapacity": "",
+"Kapacita lůžek – pásmo ČSÚ": "21 až 50",
+"Počet pokojů – pásmo ČSÚ": "11 až 25",
+"Kapacita pro součty (odhad)": 35,
+"Telefon": "",
+"E-mail": "",
+"Web": "",
+"Zdroje": "ČSÚ HUZ, OSM",
+"Další názvy": "Hotel Noem Arch",
+"Poznámka": ""
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.606251,
+49.219117
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 33,
+"Název": "Domov mládeže",
+"Druh zařízení": "kolej / domov mládeže / internát",
+"Adresa": "Botanická 63/70, 60200 Brno",
+"Městská část": "Brno-Královo Pole",
+"Kapacita lůžek (přesná)": null,
+"Zdroj kapacity": "",
+"Kapacita lůžek – pásmo ČSÚ": "",
+"Počet pokojů – pásmo ČSÚ": "",
+"Kapacita pro součty (odhad)": null,
+"Telefon": "+420 541 212 176 112",
+"E-mail": "dm@sgldbrno.cz",
+"Web": "https://www.sgldbrno.cz/o-skole/domov-mladeze",
+"Zdroje": "OSM",
+"Další názvy": "",
+"Poznámka": ""
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.598736,
+49.210575
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 34,
+"Název": "Hostel Fléda",
+"Druh zařízení": "hostel",
+"Adresa": "Štefánikova 95/24, 60200 Brno",
+"Městská část": "Brno-Královo Pole",
+"Kapacita lůžek (přesná)": null,
+"Zdroj kapacity": "",
+"Kapacita lůžek – pásmo ČSÚ": "21 až 50",
+"Počet pokojů – pásmo ČSÚ": "11 až 25",
+"Kapacita pro součty (odhad)": 35,
+"Telefon": "+420 731 651 005",
+"E-mail": "info@hostelfleda.com",
+"Web": "https://hostelfleda.com/",
+"Zdroje": "ČSÚ HUZ, OSM",
+"Další názvy": "",
+"Poznámka": ""
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.603981,
+49.210058
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 35,
+"Název": "Hotel Avanti",
+"Druh zařízení": "hotel ****",
+"Adresa": "Střední 549/61, 60200 Brno",
+"Městská část": "Brno-Královo Pole",
+"Kapacita lůžek (přesná)": null,
+"Zdroj kapacity": "",
+"Kapacita lůžek – pásmo ČSÚ": "101 až 200",
+"Počet pokojů – pásmo ČSÚ": "51 až 100",
+"Kapacita pro součty (odhad)": 150,
+"Telefon": "+420 541 510 111",
+"E-mail": "hotel@hotelavanti.cz",
+"Web": "https://www.hotelavanti.cz/",
+"Zdroje": "ČSÚ HUZ, OSM",
+"Další názvy": "",
+"Poznámka": "hvězdy: 4"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.604645,
+49.212855
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 36,
+"Název": "Hotel Cosmopolitan Bobycentrum",
+"Druh zařízení": "hotel ****",
+"Adresa": "Sportovní 559/2A, 60200 Brno",
+"Městská část": "Brno-Královo Pole",
+"Kapacita lůžek (přesná)": null,
+"Zdroj kapacity": "",
+"Kapacita lůžek – pásmo ČSÚ": "201 a více",
+"Počet pokojů – pásmo ČSÚ": "101 a více",
+"Kapacita pro součty (odhad)": 250,
+"Telefon": "+420 533 555 933",
+"E-mail": "",
+"Web": "http://hotelbobycentrum.cz/",
+"Zdroje": "ČSÚ HUZ, OSM",
+"Další názvy": "",
+"Poznámka": "hvězdy: 4"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.608073,
+49.21232
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 37,
+"Název": "Hotel Palacký",
+"Druh zařízení": "hotel ***",
+"Adresa": "Kolejní 2905/2, 61200 Brno",
+"Městská část": "Brno-Královo Pole",
+"Kapacita lůžek (přesná)": null,
+"Zdroj kapacity": "",
+"Kapacita lůžek – pásmo ČSÚ": "51 až 100",
+"Počet pokojů – pásmo ČSÚ": "26 až 50",
+"Kapacita pro součty (odhad)": 75,
+"Telefon": "",
+"E-mail": "",
+"Web": "",
+"Zdroje": "ČSÚ HUZ, OSM",
+"Další názvy": "",
+"Poznámka": ""
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.570443,
+49.231343
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 38,
+"Název": "Hotel Vaka",
+"Druh zařízení": "hotel garni",
+"Adresa": "Cimburkova 599/4A, 61200 Brno",
+"Městská část": "Brno-Královo Pole",
+"Kapacita lůžek (přesná)": null,
+"Zdroj kapacity": "",
+"Kapacita lůžek – pásmo ČSÚ": "21 až 50",
+"Počet pokojů – pásmo ČSÚ": "11 až 25",
+"Kapacita pro součty (odhad)": 35,
+"Telefon": "+420 602 772 695",
+"E-mail": "recepce@hotelvaka.cz",
+"Web": "https://www.hotelvaka.cz/",
+"Zdroje": "ČSÚ HUZ, OSM",
+"Další názvy": "",
+"Poznámka": ""
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.609375,
+49.218134
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 39,
+"Název": "JK ubytovna Brno",
+"Druh zařízení": "ubytovna (dlouhodobé ubytování)",
+"Adresa": "Palackého třída 2844/148a, 61200 Brno",
+"Městská část": "Brno-Královo Pole",
+"Kapacita lůžek (přesná)": 30,
+"Zdroj kapacity": "Analýza ETHOS 2025",
+"Kapacita lůžek – pásmo ČSÚ": "",
+"Počet pokojů – pásmo ČSÚ": "",
+"Kapacita pro součty (odhad)": 30,
+"Telefon": "545 221 015",
+"E-mail": "",
+"Web": "www.jkubytovani.cz",
+"Zdroje": "Analýza ETHOS 2025, OSM, katalog zivefirmy.cz",
+"Další názvy": "",
+"Poznámka": ""
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.592045,
+49.229862
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 40,
+"Název": "Juventus Club",
+"Druh zařízení": "penzion",
+"Adresa": "Pionýrská 245/7, 60200 Brno",
+"Městská část": "Brno-Královo Pole",
+"Kapacita lůžek (přesná)": null,
+"Zdroj kapacity": "",
+"Kapacita lůžek – pásmo ČSÚ": "",
+"Počet pokojů – pásmo ČSÚ": "",
+"Kapacita pro součty (odhad)": null,
+"Telefon": "+420 549 251 180",
+"E-mail": "",
+"Web": "",
+"Zdroje": "OSM",
+"Další názvy": "",
+"Poznámka": ""
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.605204,
+49.208102
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 41,
+"Název": "Kolej Akademie",
+"Druh zařízení": "vysokoškolská kolej",
+"Adresa": "třída Generála Píky 2005/7, 61300 Brno",
+"Městská část": "Brno-Královo Pole",
+"Kapacita lůžek (přesná)": 283,
+"Zdroj kapacity": "web skm.mendelu.cz",
+"Kapacita lůžek – pásmo ČSÚ": "201 a více",
+"Počet pokojů – pásmo ČSÚ": "101 a více",
+"Kapacita pro součty (odhad)": 283,
+"Telefon": "",
+"E-mail": "",
+"Web": "https://skm.mendelu.cz/ubytovani/ubytovaci-zarizeni/27987-kolej-akademie",
+"Zdroje": "ČSÚ HUZ, web skm.mendelu.cz, OSM",
+"Další názvy": "Kolej Akademie (MENDELU)",
+"Poznámka": ""
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.614315,
+49.218277
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 42,
+"Název": "Koleje Dobrovského 25 AP",
+"Druh zařízení": "kolej / domov mládeže / internát",
+"Adresa": "Dobrovského 2550/25, 61200 Brno",
+"Městská část": "Brno-Královo Pole",
+"Kapacita lůžek (přesná)": null,
+"Zdroj kapacity": "",
+"Kapacita lůžek – pásmo ČSÚ": "21 až 50",
+"Počet pokojů – pásmo ČSÚ": "26 až 50",
+"Kapacita pro součty (odhad)": 35,
+"Telefon": "",
+"E-mail": "",
+"Web": "",
+"Zdroje": "ČSÚ HUZ",
+"Další názvy": "",
+"Poznámka": ""
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.592195,
+49.219074
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 43,
+"Název": "Koleje Dobrovského 27 B",
+"Druh zařízení": "kolej / domov mládeže / internát",
+"Adresa": "Dobrovského 2549/27, 61200 Brno",
+"Městská část": "Brno-Královo Pole",
+"Kapacita lůžek (přesná)": null,
+"Zdroj kapacity": "",
+"Kapacita lůžek – pásmo ČSÚ": "101 až 200",
+"Počet pokojů – pásmo ČSÚ": "51 až 100",
+"Kapacita pro součty (odhad)": 150,
+"Telefon": "",
+"E-mail": "",
+"Web": "",
+"Zdroje": "ČSÚ HUZ",
+"Další názvy": "",
+"Poznámka": ""
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.590763,
+49.218254
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 44,
+"Název": "Koleje Kounicova (MU)",
+"Druh zařízení": "vysokoškolská kolej",
+"Adresa": "Kounicova 507/50, 60200 Brno",
+"Městská část": "Brno-Královo Pole",
+"Kapacita lůžek (přesná)": 594,
+"Zdroj kapacity": "web skm.muni.cz",
+"Kapacita lůžek – pásmo ČSÚ": "",
+"Počet pokojů – pásmo ČSÚ": "",
+"Kapacita pro součty (odhad)": 594,
+"Telefon": "549 492 737; +420 549 49 2737",
+"E-mail": "koleje.kounicova@skm.muni.cz",
+"Web": "https://www.skm.muni.cz/ubytovani/koleje-muni/koleje-kounicova",
+"Zdroje": "web skm.muni.cz, OSM",
+"Další názvy": "Koleje Kounicova",
+"Poznámka": "pokojů (OSM): 297"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.594184,
+49.210403
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 45,
+"Název": "Koleje Mánesova (MU)",
+"Druh zařízení": "vysokoškolská kolej",
+"Adresa": "Mánesova 2556/12a, 61200 Brno",
+"Městská část": "Brno-Královo Pole",
+"Kapacita lůžek (přesná)": 344,
+"Zdroj kapacity": "web skm.muni.cz",
+"Kapacita lůžek – pásmo ČSÚ": "",
+"Počet pokojů – pásmo ČSÚ": "",
+"Kapacita pro součty (odhad)": 344,
+"Telefon": "549 492 736",
+"E-mail": "koleje.manesova@skm.muni.cz",
+"Web": "",
+"Zdroje": "web skm.muni.cz, OSM",
+"Další názvy": "Mánesovy Koleje Masarykovy Univerzity | Vysokoškolské koleje Mánesova",
+"Poznámka": ""
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.586471,
+49.231922
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 46,
+"Název": "Koleje Pod Palackého vrchem (VUT)",
+"Druh zařízení": "vysokoškolská kolej",
+"Adresa": "Kolejní 2905/2, 61200 Brno",
+"Městská část": "Brno-Královo Pole",
+"Kapacita lůžek (přesná)": 2796,
+"Zdroj kapacity": "web kam.vutbr.cz (stav 2015)",
+"Kapacita lůžek – pásmo ČSÚ": "",
+"Počet pokojů – pásmo ČSÚ": "",
+"Kapacita pro součty (odhad)": 2796,
+"Telefon": "",
+"E-mail": "",
+"Web": "",
+"Zdroje": "web kam.vutbr.cz (stav 2015)",
+"Další názvy": "",
+"Poznámka": ""
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.570683,
+49.231234
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 47,
+"Název": "Listovy koleje (VUT)",
+"Druh zařízení": "vysokoškolská kolej",
+"Adresa": "Kounicova 506/48, 60200 Brno",
+"Městská část": "Brno-Královo Pole",
+"Kapacita lůžek (přesná)": 1019,
+"Zdroj kapacity": "web kam.vutbr.cz (stav 2015)",
+"Kapacita lůžek – pásmo ČSÚ": "",
+"Počet pokojů – pásmo ČSÚ": "",
+"Kapacita pro součty (odhad)": 1019,
+"Telefon": "",
+"E-mail": "",
+"Web": "",
+"Zdroje": "web kam.vutbr.cz (stav 2015), OSM",
+"Další názvy": "Penzion List (Koleje VUT)",
+"Poznámka": ""
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.594878,
+49.209697
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 48,
+"Název": "Mánesovy koleje (VUT)",
+"Druh zařízení": "vysokoškolská kolej",
+"Adresa": "Mánesova 2524/12, 61200 Brno",
+"Městská část": "Brno-Královo Pole",
+"Kapacita lůžek (přesná)": 266,
+"Zdroj kapacity": "web kam.vutbr.cz (stav 2015)",
+"Kapacita lůžek – pásmo ČSÚ": "",
+"Počet pokojů – pásmo ČSÚ": "",
+"Kapacita pro součty (odhad)": 266,
+"Telefon": "",
+"E-mail": "",
+"Web": "",
+"Zdroje": "web kam.vutbr.cz (stav 2015), OSM",
+"Další názvy": "Mánesovy koleje Vysokého učení technického v Brně",
+"Poznámka": ""
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.587293,
+49.232144
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 49,
+"Název": "Pension Edison",
+"Druh zařízení": "penzion",
+"Adresa": "Edisonova 3047/1, 61200 Brno",
+"Městská část": "Brno-Královo Pole",
+"Kapacita lůžek (přesná)": null,
+"Zdroj kapacity": "",
+"Kapacita lůžek – pásmo ČSÚ": "20 a méně",
+"Počet pokojů – pásmo ČSÚ": "10 a méně",
+"Kapacita pro součty (odhad)": 12,
+"Telefon": "",
+"E-mail": "",
+"Web": "http://www.pension-edison.cz/",
+"Zdroje": "ČSÚ HUZ, OSM",
+"Další názvy": "",
+"Poznámka": ""
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.575779,
+49.228526
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 50,
+"Název": "Penzion Krpole",
+"Druh zařízení": "penzion",
+"Adresa": "Královopolská 2804/141, 61200 Brno",
+"Městská část": "Brno-Královo Pole",
+"Kapacita lůžek (přesná)": null,
+"Zdroj kapacity": "",
+"Kapacita lůžek – pásmo ČSÚ": "20 a méně",
+"Počet pokojů – pásmo ČSÚ": "10 a méně",
+"Kapacita pro součty (odhad)": 12,
+"Telefon": "",
+"E-mail": "",
+"Web": "",
+"Zdroje": "ČSÚ HUZ, OSM",
+"Další názvy": "Penzion Královo Pole",
+"Poznámka": ""
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.583327,
+49.221715
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 51,
+"Název": "Penzion Královská Cesta",
+"Druh zařízení": "penzion",
+"Adresa": "Poděbradova 490/61, 61200 Brno",
+"Městská část": "Brno-Královo Pole",
+"Kapacita lůžek (přesná)": null,
+"Zdroj kapacity": "",
+"Kapacita lůžek – pásmo ČSÚ": "20 a méně",
+"Počet pokojů – pásmo ČSÚ": "10 a méně",
+"Kapacita pro součty (odhad)": 12,
+"Telefon": "+420 722 740 717",
+"E-mail": "",
+"Web": "https://www.kralovskacesta.com/",
+"Zdroje": "ČSÚ HUZ, OSM",
+"Další názvy": "",
+"Poznámka": ""
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.599136,
+49.219807
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 52,
+"Název": "Penzion Luna",
+"Druh zařízení": "penzion",
+"Adresa": "Štefánikova 81/12, 60200 Brno",
+"Městská část": "Brno-Královo Pole",
+"Kapacita lůžek (přesná)": null,
+"Zdroj kapacity": "",
+"Kapacita lůžek – pásmo ČSÚ": "20 a méně",
+"Počet pokojů – pásmo ČSÚ": "10 a méně",
+"Kapacita pro součty (odhad)": 12,
+"Telefon": "+420 541 235 781",
+"E-mail": "luna@penzion-luna.cz",
+"Web": "https://www.penzion-luna.cz/",
+"Zdroje": "ČSÚ HUZ, OSM",
+"Další názvy": "",
+"Poznámka": ""
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.604155,
+49.20873
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 53,
+"Název": "Penzion Patron",
+"Druh zařízení": "penzion",
+"Adresa": "Kociánka 73/25c, 61200 Brno",
+"Městská část": "Brno-Královo Pole",
+"Kapacita lůžek (přesná)": null,
+"Zdroj kapacity": "",
+"Kapacita lůžek – pásmo ČSÚ": "21 až 50",
+"Počet pokojů – pásmo ČSÚ": "11 až 25",
+"Kapacita pro součty (odhad)": 35,
+"Telefon": "",
+"E-mail": "",
+"Web": "",
+"Zdroje": "ČSÚ HUZ",
+"Další názvy": "",
+"Poznámka": ""
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.609097,
+49.241786
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 54,
+"Název": "Penzion Starý pivovar (VUT)",
+"Druh zařízení": "vysokoškolská kolej",
+"Adresa": "Božetěchova 22/1, 61200 Brno",
+"Městská část": "Brno-Královo Pole",
+"Kapacita lůžek (přesná)": 35,
+"Zdroj kapacity": "web kam.vutbr.cz (stav 2015)",
+"Kapacita lůžek – pásmo ČSÚ": "",
+"Počet pokojů – pásmo ČSÚ": "",
+"Kapacita pro součty (odhad)": 35,
+"Telefon": "",
+"E-mail": "",
+"Web": "",
+"Zdroje": "web kam.vutbr.cz (stav 2015)",
+"Další názvy": "",
+"Poznámka": ""
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.595955,
+49.226112
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 55,
+"Název": "Purkyňovy koleje (VUT)",
+"Druh zařízení": "vysokoškolská kolej",
+"Adresa": "Purkyňova 2640/93, 61200 Brno",
+"Městská část": "Brno-Královo Pole",
+"Kapacita lůžek (přesná)": 2275,
+"Zdroj kapacity": "web kam.vutbr.cz (stav 2015)",
+"Kapacita lůžek – pásmo ČSÚ": "",
+"Počet pokojů – pásmo ČSÚ": "",
+"Kapacita pro součty (odhad)": 2275,
+"Telefon": "",
+"E-mail": "",
+"Web": "http://www.kam.vutbr.cz/?p=arpu",
+"Zdroje": "web kam.vutbr.cz (stav 2015), OSM",
+"Další názvy": "Vysokoškolské koleje Purkyňovy",
+"Poznámka": ""
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.581475,
+49.22401
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 56,
+"Název": "Tauferovy Koleje",
+"Druh zařízení": "vysokoškolská kolej",
+"Adresa": "Jana Babáka 1861/3, 61600 Brno",
+"Městská část": "Brno-Královo Pole",
+"Kapacita lůžek (přesná)": 781,
+"Zdroj kapacity": "web skm.mendelu.cz",
+"Kapacita lůžek – pásmo ČSÚ": "201 a více",
+"Počet pokojů – pásmo ČSÚ": "101 a více",
+"Kapacita pro součty (odhad)": 781,
+"Telefon": "",
+"E-mail": "",
+"Web": "https://skm.mendelu.cz/ubytovani/ubytovaci-zarizeni/27988-tauferovy-koleje",
+"Zdroje": "ČSÚ HUZ, web skm.mendelu.cz, OSM",
+"Další názvy": "Kolej Josefa Taufera (MENDELU) | Kolej Josefa Taufera, Mendelova univerzita",
+"Poznámka": ""
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.589522,
+49.21485
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 57,
+"Název": "Ubytovna Poděbradova",
+"Druh zařízení": "ubytovna (dlouhodobé ubytování)",
+"Adresa": "Poděbradova 279/102, 61200 Brno",
+"Městská část": "Brno-Královo Pole",
+"Kapacita lůžek (přesná)": 102,
+"Zdroj kapacity": "Analýza ETHOS 2025",
+"Kapacita lůžek – pásmo ČSÚ": "",
+"Počet pokojů – pásmo ČSÚ": "",
+"Kapacita pro součty (odhad)": 102,
+"Telefon": "602 711 999",
+"E-mail": "",
+"Web": "www.ubytovani-prostudenty.cz",
+"Zdroje": "Analýza ETHOS 2025, OSM, katalog zivefirmy.cz",
+"Další názvy": "UBYTOVÁNÍ PRO STUDENTY",
+"Poznámka": ""
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.600741,
+49.21629
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 58,
+"Název": "Ubytovny Brno",
+"Druh zařízení": "ubytovna (dlouhodobé ubytování)",
+"Adresa": "Purkyňova 2736/95b, 61200 Brno",
+"Městská část": "Brno-Královo Pole",
+"Kapacita lůžek (přesná)": null,
+"Zdroj kapacity": "",
+"Kapacita lůžek – pásmo ČSÚ": "",
+"Počet pokojů – pásmo ČSÚ": "",
+"Kapacita pro součty (odhad)": null,
+"Telefon": "",
+"E-mail": "",
+"Web": "",
+"Zdroje": "Analýza ETHOS 2025",
+"Další názvy": "",
+"Poznámka": ""
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.582271,
+49.222833
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 59,
+"Název": "Venia",
+"Druh zařízení": "penzion",
+"Adresa": "Riegrova 1077/27, 61200 Brno",
+"Městská část": "Brno-Královo Pole",
+"Kapacita lůžek (přesná)": null,
+"Zdroj kapacity": "",
+"Kapacita lůžek – pásmo ČSÚ": "",
+"Počet pokojů – pásmo ČSÚ": "",
+"Kapacita pro součty (odhad)": null,
+"Telefon": "",
+"E-mail": "",
+"Web": "http://www.pensionvenia.cz/",
+"Zdroje": "OSM",
+"Další názvy": "",
+"Poznámka": "hvězdy: 3"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.589693,
+49.226739
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 60,
+"Název": "mija",
+"Druh zařízení": "penzion",
+"Adresa": "Poděbradova 165/25 , 61200 Brno",
+"Městská část": "Brno-Královo Pole",
+"Kapacita lůžek (přesná)": null,
+"Zdroj kapacity": "",
+"Kapacita lůžek – pásmo ČSÚ": "",
+"Počet pokojů – pásmo ČSÚ": "",
+"Kapacita pro součty (odhad)": null,
+"Telefon": "",
+"E-mail": "",
+"Web": "",
+"Zdroje": "OSM",
+"Další názvy": "",
+"Poznámka": ""
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.598625,
+49.221135
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 61,
+"Název": "mija",
+"Druh zařízení": "penzion",
+"Adresa": "Boženy Němcové 1360/31, 61200 Brno",
+"Městská část": "Brno-Královo Pole",
+"Kapacita lůžek (přesná)": null,
+"Zdroj kapacity": "",
+"Kapacita lůžek – pásmo ČSÚ": "",
+"Počet pokojů – pásmo ČSÚ": "",
+"Kapacita pro součty (odhad)": null,
+"Telefon": "737 405 844",
+"E-mail": "",
+"Web": "",
+"Zdroje": "OSM",
+"Další názvy": "",
+"Poznámka": ""
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.588849,
+49.228673
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 62,
+"Název": "Hotel Belcredi",
+"Druh zařízení": "hotel ***",
+"Adresa": "Pohankova 34/8, 62800 Brno",
+"Městská část": "Brno-Líšeň",
+"Kapacita lůžek (přesná)": null,
+"Zdroj kapacity": "",
+"Kapacita lůžek – pásmo ČSÚ": "21 až 50",
+"Počet pokojů – pásmo ČSÚ": "11 až 25",
+"Kapacita pro součty (odhad)": 35,
+"Telefon": "",
+"E-mail": "",
+"Web": "http://www.hotelbelcredi.cz/",
+"Zdroje": "ČSÚ HUZ, OSM",
+"Další názvy": "",
+"Poznámka": ""
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.697215,
+49.205398
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 63,
+"Název": "Kadlcův Mlýn",
+"Druh zařízení": "penzion",
+"Adresa": "Mariánské údolí 2169/3, 62800 Brno",
+"Městská část": "Brno-Líšeň",
+"Kapacita lůžek (přesná)": null,
+"Zdroj kapacity": "",
+"Kapacita lůžek – pásmo ČSÚ": "21 až 50",
+"Počet pokojů – pásmo ČSÚ": "11 až 25",
+"Kapacita pro součty (odhad)": 35,
+"Telefon": "",
+"E-mail": "",
+"Web": "",
+"Zdroje": "ČSÚ HUZ",
+"Další názvy": "",
+"Poznámka": ""
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.711259,
+49.209927
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 64,
+"Název": "Pension U Libušky",
+"Druh zařízení": "penzion",
+"Adresa": "náměstí Karla IV. 25/29, 62800 Brno",
+"Městská část": "Brno-Líšeň",
+"Kapacita lůžek (přesná)": null,
+"Zdroj kapacity": "",
+"Kapacita lůžek – pásmo ČSÚ": "21 až 50",
+"Počet pokojů – pásmo ČSÚ": "11 až 25",
+"Kapacita pro součty (odhad)": 35,
+"Telefon": "",
+"E-mail": "",
+"Web": "",
+"Zdroje": "ČSÚ HUZ, OSM",
+"Další názvy": "",
+"Poznámka": ""
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.69435,
+49.205259
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 65,
+"Název": "Ubytovna Hochmanova",
+"Druh zařízení": "ubytovna (dlouhodobé ubytování)",
+"Adresa": "Hochmanova 2470/8, 62800 Brno",
+"Městská část": "Brno-Líšeň",
+"Kapacita lůžek (přesná)": 20,
+"Zdroj kapacity": "Analýza ETHOS 2025",
+"Kapacita lůžek – pásmo ČSÚ": "",
+"Počet pokojů – pásmo ČSÚ": "",
+"Kapacita pro součty (odhad)": 20,
+"Telefon": "",
+"E-mail": "",
+"Web": "",
+"Zdroje": "Analýza ETHOS 2025",
+"Další názvy": "",
+"Poznámka": ""
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.683118,
+49.212119
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 66,
+"Název": "Ubytovna Hvězda",
+"Druh zařízení": "ubytovna (dlouhodobé ubytování)",
+"Adresa": "Zaoralova 2833/1a, 62800 Brno",
+"Městská část": "Brno-Líšeň",
+"Kapacita lůžek (přesná)": null,
+"Zdroj kapacity": "",
+"Kapacita lůžek – pásmo ČSÚ": "",
+"Počet pokojů – pásmo ČSÚ": "",
+"Kapacita pro součty (odhad)": null,
+"Telefon": "",
+"E-mail": "",
+"Web": "",
+"Zdroje": "Analýza ETHOS 2025",
+"Další názvy": "",
+"Poznámka": ""
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.678777,
+49.199565
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 67,
+"Název": "Ubytovna Jedovnická",
+"Druh zařízení": "ubytovna (dlouhodobé ubytování)",
+"Adresa": "Jedovnická 2348/10, 62800 Brno",
+"Městská část": "Brno-Líšeň",
+"Kapacita lůžek (přesná)": null,
+"Zdroj kapacity": "",
+"Kapacita lůžek – pásmo ČSÚ": "",
+"Počet pokojů – pásmo ČSÚ": "",
+"Kapacita pro součty (odhad)": null,
+"Telefon": "",
+"E-mail": "",
+"Web": "",
+"Zdroje": "Analýza ETHOS 2025",
+"Další názvy": "",
+"Poznámka": ""
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.66705,
+49.199907
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 68,
+"Název": "Ubytovna ROBKA",
+"Druh zařízení": "ubytovna (dlouhodobé ubytování)",
+"Adresa": "Hochmanova 2448/23, 62800 Brno",
+"Městská část": "Brno-Líšeň",
+"Kapacita lůžek (přesná)": 23,
+"Zdroj kapacity": "Analýza ETHOS 2025",
+"Kapacita lůžek – pásmo ČSÚ": "",
+"Počet pokojů – pásmo ČSÚ": "",
+"Kapacita pro součty (odhad)": 23,
+"Telefon": "",
+"E-mail": "",
+"Web": "",
+"Zdroje": "Analýza ETHOS 2025",
+"Další názvy": "",
+"Poznámka": ""
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.684712,
+49.211084
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 69,
+"Název": "Ubytovna Šilarova",
+"Druh zařízení": "ubytovna (dlouhodobé ubytování)",
+"Adresa": "Šilarova 1351/2, 62800 Brno",
+"Městská část": "Brno-Líšeň",
+"Kapacita lůžek (přesná)": 15,
+"Zdroj kapacity": "Analýza ETHOS 2025",
+"Kapacita lůžek – pásmo ČSÚ": "",
+"Počet pokojů – pásmo ČSÚ": "",
+"Kapacita pro součty (odhad)": 15,
+"Telefon": "",
+"E-mail": "",
+"Web": "",
+"Zdroje": "Analýza ETHOS 2025",
+"Další názvy": "",
+"Poznámka": ""
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.687759,
+49.20253
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 70,
+"Název": "Varadero",
+"Druh zařízení": "penzion",
+"Adresa": "Molákova 2510, 62800 Brno",
+"Městská část": "Brno-Líšeň",
+"Kapacita lůžek (přesná)": null,
+"Zdroj kapacity": "",
+"Kapacita lůžek – pásmo ČSÚ": "",
+"Počet pokojů – pásmo ČSÚ": "",
+"Kapacita pro součty (odhad)": null,
+"Telefon": "",
+"E-mail": "",
+"Web": "",
+"Zdroje": "OSM",
+"Další názvy": "",
+"Poznámka": ""
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.686465,
+49.213182
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 71,
+"Název": "ZKL Reality Ubytovací Zařízení",
+"Druh zařízení": "ubytovna (dlouhodobé ubytování)",
+"Adresa": "Jedovnická 2346/8, 62800 Brno",
+"Městská část": "Brno-Líšeň",
+"Kapacita lůžek (přesná)": 300,
+"Zdroj kapacity": "Analýza ETHOS 2025",
+"Kapacita lůžek – pásmo ČSÚ": "21 až 50",
+"Počet pokojů – pásmo ČSÚ": "11 až 25",
+"Kapacita pro součty (odhad)": 300,
+"Telefon": "544 135 124",
+"E-mail": "",
+"Web": "www.uzb.cz",
+"Zdroje": "ČSÚ HUZ, Analýza ETHOS 2025, OSM, katalog zivefirmy.cz",
+"Další názvy": "Ubytovna ZKL Reality | ZKL, a.s.",
+"Poznámka": ""
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.66718,
+49.199211
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 72,
+"Název": "ATD invest",
+"Druh zařízení": "hotel",
+"Adresa": "Obřanská 1010/65, 61400 Brno",
+"Městská část": "Brno-Maloměřice a Obřany",
+"Kapacita lůžek (přesná)": null,
+"Zdroj kapacity": "",
+"Kapacita lůžek – pásmo ČSÚ": "",
+"Počet pokojů – pásmo ČSÚ": "",
+"Kapacita pro součty (odhad)": null,
+"Telefon": "",
+"E-mail": "",
+"Web": "",
+"Zdroje": "OSM",
+"Další názvy": "",
+"Poznámka": ""
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.644591,
+49.224249
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 73,
+"Název": "Hotel Panská Lícha",
+"Druh zařízení": "hotel ***",
+"Adresa": "Panská lícha 632/6, 61400 Brno",
+"Městská část": "Brno-Maloměřice a Obřany",
+"Kapacita lůžek (přesná)": null,
+"Zdroj kapacity": "",
+"Kapacita lůžek – pásmo ČSÚ": "51 až 100",
+"Počet pokojů – pásmo ČSÚ": "26 až 50",
+"Kapacita pro součty (odhad)": 75,
+"Telefon": "",
+"E-mail": "",
+"Web": "",
+"Zdroje": "ČSÚ HUZ, OSM",
+"Další názvy": "",
+"Poznámka": "hvězdy: 3"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.635584,
+49.246542
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 74,
+"Název": "Hotel Zannam",
+"Druh zařízení": "hotel ***",
+"Adresa": "Selská 35/74, 61400 Brno",
+"Městská část": "Brno-Maloměřice a Obřany",
+"Kapacita lůžek (přesná)": null,
+"Zdroj kapacity": "",
+"Kapacita lůžek – pásmo ČSÚ": "51 až 100",
+"Počet pokojů – pásmo ČSÚ": "26 až 50",
+"Kapacita pro součty (odhad)": 75,
+"Telefon": "+420 601 372 556",
+"E-mail": "",
+"Web": "https://www.zannam.cz/",
+"Zdroje": "ČSÚ HUZ, OSM",
+"Další názvy": "",
+"Poznámka": "hvězdy: 3"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.643493,
+49.219077
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 75,
+"Název": "Michal Hack",
+"Druh zařízení": "hostel",
+"Adresa": "Borky 552/23, 61400 Brno",
+"Městská část": "Brno-Maloměřice a Obřany",
+"Kapacita lůžek (přesná)": null,
+"Zdroj kapacity": "",
+"Kapacita lůžek – pásmo ČSÚ": "",
+"Počet pokojů – pásmo ČSÚ": "",
+"Kapacita pro součty (odhad)": null,
+"Telefon": "",
+"E-mail": "",
+"Web": "",
+"Zdroje": "OSM",
+"Další názvy": "",
+"Poznámka": ""
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.645163,
+49.218012
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 76,
+"Název": "Penzion Hády",
+"Druh zařízení": "penzion",
+"Adresa": "Jarní 27/54, 61400 Brno",
+"Městská část": "Brno-Maloměřice a Obřany",
+"Kapacita lůžek (přesná)": null,
+"Zdroj kapacity": "",
+"Kapacita lůžek – pásmo ČSÚ": "21 až 50",
+"Počet pokojů – pásmo ČSÚ": "10 a méně",
+"Kapacita pro součty (odhad)": 35,
+"Telefon": "",
+"E-mail": "",
+"Web": "",
+"Zdroje": "ČSÚ HUZ",
+"Další názvy": "",
+"Poznámka": ""
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.653275,
+49.220591
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 77,
+"Název": "Penzion MÁMA",
+"Druh zařízení": "penzion",
+"Adresa": "Mateří 813/16, 61400 Brno",
+"Městská část": "Brno-Maloměřice a Obřany",
+"Kapacita lůžek (přesná)": null,
+"Zdroj kapacity": "",
+"Kapacita lůžek – pásmo ČSÚ": "",
+"Počet pokojů – pásmo ČSÚ": "",
+"Kapacita pro součty (odhad)": null,
+"Telefon": "731 112 616",
+"E-mail": "",
+"Web": "www.penzionmama.cz",
+"Zdroje": "OSM, katalog zivefirmy.cz",
+"Další názvy": "",
+"Poznámka": ""
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.645124,
+49.2138
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 78,
+"Název": "Ubytovna AB",
+"Druh zařízení": "ubytovna (dlouhodobé ubytování)",
+"Adresa": "Borky 1011/35, 61400 Brno",
+"Městská část": "Brno-Maloměřice a Obřany",
+"Kapacita lůžek (přesná)": 14,
+"Zdroj kapacity": "Analýza ETHOS 2025",
+"Kapacita lůžek – pásmo ČSÚ": "",
+"Počet pokojů – pásmo ČSÚ": "",
+"Kapacita pro součty (odhad)": 14,
+"Telefon": "545 230 931",
+"E-mail": "",
+"Web": "www.ubytovani-brno.cz",
+"Zdroje": "Analýza ETHOS 2025, OSM, katalog zivefirmy.cz",
+"Další názvy": "AB-Brněnská Ubytovací",
+"Poznámka": ""
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.64696,
+49.217782
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 79,
+"Název": "Ubytovna Maloměřice",
+"Druh zařízení": "ubytovna (dlouhodobé ubytování)",
+"Adresa": "Podzimní 966/4, 61400 Brno",
+"Městská část": "Brno-Maloměřice a Obřany",
+"Kapacita lůžek (přesná)": 50,
+"Zdroj kapacity": "Analýza ETHOS 2025",
+"Kapacita lůžek – pásmo ČSÚ": "20 a méně",
+"Počet pokojů – pásmo ČSÚ": "10 a méně",
+"Kapacita pro součty (odhad)": 50,
+"Telefon": "",
+"E-mail": "",
+"Web": "",
+"Zdroje": "ČSÚ HUZ, Analýza ETHOS 2025, OSM",
+"Další názvy": "Ubytovna – dříve název BOBY | Ubytovna",
+"Poznámka": ""
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.653732,
+49.221898
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 80,
+"Název": "Ubytovny Brno - TRANSPEX",
+"Druh zařízení": "hostel",
+"Adresa": "Rázusova 617/14, 61400 Brno",
+"Městská část": "Brno-Maloměřice a Obřany",
+"Kapacita lůžek (přesná)": null,
+"Zdroj kapacity": "",
+"Kapacita lůžek – pásmo ČSÚ": "",
+"Počet pokojů – pásmo ČSÚ": "",
+"Kapacita pro součty (odhad)": null,
+"Telefon": "777 799 900",
+"E-mail": "",
+"Web": "www.brno-ubytovny.cz",
+"Zdroje": "OSM, katalog zivefirmy.cz",
+"Další názvy": "",
+"Poznámka": ""
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.645042,
+49.217075
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 81,
+"Název": "Victoria",
+"Druh zařízení": "hotel",
+"Adresa": "Cacovice 970/4, 61400 Brno",
+"Městská část": "Brno-Maloměřice a Obřany",
+"Kapacita lůžek (přesná)": null,
+"Zdroj kapacity": "",
+"Kapacita lůžek – pásmo ČSÚ": "",
+"Počet pokojů – pásmo ČSÚ": "",
+"Kapacita pro součty (odhad)": null,
+"Telefon": "",
+"E-mail": "",
+"Web": "",
+"Zdroje": "OSM",
+"Další názvy": "",
+"Poznámka": ""
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.63882,
+49.222414
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 82,
+"Název": "Hotel Vista",
+"Druh zařízení": "hotel ****",
+"Adresa": "Hudcova 250/72, 62100 Brno",
+"Městská část": "Brno-Medlánky",
+"Kapacita lůžek (přesná)": null,
+"Zdroj kapacity": "",
+"Kapacita lůžek – pásmo ČSÚ": "201 a více",
+"Počet pokojů – pásmo ČSÚ": "101 a více",
+"Kapacita pro součty (odhad)": 250,
+"Telefon": "+420 734 523 956",
+"E-mail": "",
+"Web": "https://www.vista-hotel.cz/",
+"Zdroje": "ČSÚ HUZ, OSM",
+"Další názvy": "",
+"Poznámka": ""
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.582312,
+49.23614
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 83,
+"Název": "Pivovarská Restaurace Moravia",
+"Druh zařízení": "penzion",
+"Adresa": "Kytnerova 6/1, 62100 Brno",
+"Městská část": "Brno-Medlánky",
+"Kapacita lůžek (přesná)": null,
+"Zdroj kapacity": "",
+"Kapacita lůžek – pásmo ČSÚ": "20 a méně",
+"Počet pokojů – pásmo ČSÚ": "10 a méně",
+"Kapacita pro součty (odhad)": 12,
+"Telefon": "",
+"E-mail": "",
+"Web": "",
+"Zdroje": "ČSÚ HUZ",
+"Další názvy": "",
+"Poznámka": ""
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.574135,
+49.241999
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 84,
+"Název": "Prometheus",
+"Druh zařízení": "hotel",
+"Adresa": "Hudcova 367/78, 61200 Brno",
+"Městská část": "Brno-Medlánky",
+"Kapacita lůžek (přesná)": null,
+"Zdroj kapacity": "",
+"Kapacita lůžek – pásmo ČSÚ": "",
+"Počet pokojů – pásmo ČSÚ": "",
+"Kapacita pro součty (odhad)": null,
+"Telefon": "",
+"E-mail": "",
+"Web": "https://hotel-prometheus.cz/",
+"Zdroje": "OSM",
+"Další názvy": "",
+"Poznámka": ""
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.583547,
+49.233873
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 85,
+"Název": "Levandule",
+"Druh zařízení": "penzion",
+"Adresa": "Rybnická 541/29, 63400 Brno",
+"Městská část": "Brno-Nový Lískovec",
+"Kapacita lůžek (přesná)": null,
+"Zdroj kapacity": "",
+"Kapacita lůžek – pásmo ČSÚ": "",
+"Počet pokojů – pásmo ČSÚ": "",
+"Kapacita pro součty (odhad)": null,
+"Telefon": "+420 774 437 434",
+"E-mail": "",
+"Web": "https://www.penzionlevandule.com/",
+"Zdroje": "OSM",
+"Další názvy": "",
+"Poznámka": ""
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.563699,
+49.183348
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 86,
+"Název": "Ubytovny Brno",
+"Druh zařízení": "ubytovna (dlouhodobé ubytování)",
+"Adresa": "Rybnická 88/17, 63400 Brno",
+"Městská část": "Brno-Nový Lískovec",
+"Kapacita lůžek (přesná)": null,
+"Zdroj kapacity": "",
+"Kapacita lůžek – pásmo ČSÚ": "",
+"Počet pokojů – pásmo ČSÚ": "",
+"Kapacita pro součty (odhad)": null,
+"Telefon": "",
+"E-mail": "",
+"Web": "",
+"Zdroje": "Analýza ETHOS 2025",
+"Další názvy": "",
+"Poznámka": ""
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.564417,
+49.184129
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 87,
+"Název": "ACCOM - ubytování Brno",
+"Druh zařízení": "ubytovna",
+"Adresa": "Olomoucká 633/182, 62700 Brno",
+"Městská část": "Brno-Slatina",
+"Kapacita lůžek (přesná)": null,
+"Zdroj kapacity": "",
+"Kapacita lůžek – pásmo ČSÚ": "",
+"Počet pokojů – pásmo ČSÚ": "",
+"Kapacita pro součty (odhad)": null,
+"Telefon": "604 507 030",
+"E-mail": "",
+"Web": "www.svomi-ubytovani.cz",
+"Zdroje": "OSM, katalog zivefirmy.cz",
+"Další názvy": "ACCOM UBYTOVÁNÍ Olomoucká",
+"Poznámka": ""
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.665783,
+49.183003
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 88,
+"Název": "Elendris - Ubytování u kostela",
+"Druh zařízení": "hotel",
+"Adresa": "Krejčího 550/2, 62700 Brno",
+"Městská část": "Brno-Slatina",
+"Kapacita lůžek (přesná)": null,
+"Zdroj kapacity": "",
+"Kapacita lůžek – pásmo ČSÚ": "",
+"Počet pokojů – pásmo ČSÚ": "",
+"Kapacita pro součty (odhad)": null,
+"Telefon": "",
+"E-mail": "",
+"Web": "",
+"Zdroje": "OSM",
+"Další názvy": "",
+"Poznámka": "pokojů (OSM): 5"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.691809,
+49.177659
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 89,
+"Název": "Hotel Sluneční Dvůr",
+"Druh zařízení": "hotel ***",
+"Adresa": "Přemyslovo náměstí 1325/26, 62700 Brno",
+"Městská část": "Brno-Slatina",
+"Kapacita lůžek (přesná)": null,
+"Zdroj kapacity": "",
+"Kapacita lůžek – pásmo ČSÚ": "21 až 50",
+"Počet pokojů – pásmo ČSÚ": "11 až 25",
+"Kapacita pro součty (odhad)": 35,
+"Telefon": "",
+"E-mail": "",
+"Web": "",
+"Zdroje": "ČSÚ HUZ, OSM",
+"Další názvy": "",
+"Poznámka": ""
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.684152,
+49.178018
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 90,
+"Název": "Motel Lazza",
+"Druh zařízení": "motel",
+"Adresa": "Tuřanka 574/34, 62700 Brno",
+"Městská část": "Brno-Slatina",
+"Kapacita lůžek (přesná)": null,
+"Zdroj kapacity": "",
+"Kapacita lůžek – pásmo ČSÚ": "201 a více",
+"Počet pokojů – pásmo ČSÚ": "51 až 100",
+"Kapacita pro součty (odhad)": 250,
+"Telefon": "545 216 483",
+"E-mail": "",
+"Web": "lazza.cz",
+"Zdroje": "ČSÚ HUZ, katalog zivefirmy.cz",
+"Další názvy": "LAZZA, a.s.",
+"Poznámka": ""
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.684865,
+49.175244
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 91,
+"Název": "Penzion Stefanie",
+"Druh zařízení": "penzion",
+"Adresa": "Tuřanka 399/46, 62700 Brno",
+"Městská část": "Brno-Slatina",
+"Kapacita lůžek (přesná)": null,
+"Zdroj kapacity": "",
+"Kapacita lůžek – pásmo ČSÚ": "20 a méně",
+"Počet pokojů – pásmo ČSÚ": "10 a méně",
+"Kapacita pro součty (odhad)": 12,
+"Telefon": "",
+"E-mail": "",
+"Web": "",
+"Zdroje": "ČSÚ HUZ",
+"Další názvy": "",
+"Poznámka": ""
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.684226,
+49.174471
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 92,
+"Název": "Ubytovna Adra",
+"Druh zařízení": "ubytovna (dlouhodobé ubytování)",
+"Adresa": "Hviezdoslavova 1317/53b, 62700 Brno",
+"Městská část": "Brno-Slatina",
+"Kapacita lůžek (přesná)": 35,
+"Zdroj kapacity": "Analýza ETHOS 2025",
+"Kapacita lůžek – pásmo ČSÚ": "",
+"Počet pokojů – pásmo ČSÚ": "",
+"Kapacita pro součty (odhad)": 35,
+"Telefon": "739 809 099",
+"E-mail": "",
+"Web": "www.levneubytovnybrno.cz",
+"Zdroje": "Analýza ETHOS 2025, katalog zivefirmy.cz",
+"Další názvy": "Ubytovna Hviezdoslavova (Roman Ruský)",
+"Poznámka": ""
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.686089,
+49.183234
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 93,
+"Název": "Restaurace Cola Transport",
+"Druh zařízení": "penzion",
+"Adresa": "Písníky 409/18, 62000 Brno",
+"Městská část": "Brno-Tuřany",
+"Kapacita lůžek (přesná)": null,
+"Zdroj kapacity": "",
+"Kapacita lůžek – pásmo ČSÚ": "21 až 50",
+"Počet pokojů – pásmo ČSÚ": "11 až 25",
+"Kapacita pro součty (odhad)": 35,
+"Telefon": "+420545229300",
+"E-mail": "",
+"Web": "http://www.colatransport.cz/ubytovani-brno",
+"Zdroje": "ČSÚ HUZ, OSM",
+"Další názvy": "Penzion Colatransport",
+"Poznámka": ""
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.656271,
+49.142482
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 94,
+"Název": "Ubytovna",
+"Druh zařízení": "ubytovna",
+"Adresa": "Saidova 19/9, 62000 Brno",
+"Městská část": "Brno-Tuřany",
+"Kapacita lůžek (přesná)": null,
+"Zdroj kapacity": "",
+"Kapacita lůžek – pásmo ČSÚ": "",
+"Počet pokojů – pásmo ČSÚ": "",
+"Kapacita pro součty (odhad)": null,
+"Telefon": "",
+"E-mail": "",
+"Web": "",
+"Zdroje": "OSM",
+"Další názvy": "",
+"Poznámka": ""
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.652815,
+49.150877
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 95,
+"Název": "Ubytovna Alfa",
+"Druh zařízení": "ubytovna (dlouhodobé ubytování)",
+"Adresa": "Saidova 272/5, 62000 Brno",
+"Městská část": "Brno-Tuřany",
+"Kapacita lůžek (přesná)": 51,
+"Zdroj kapacity": "Analýza ETHOS 2025",
+"Kapacita lůžek – pásmo ČSÚ": "",
+"Počet pokojů – pásmo ČSÚ": "",
+"Kapacita pro součty (odhad)": 51,
+"Telefon": "604 925 780",
+"E-mail": "",
+"Web": "www.levneubytovny-brno.cz",
+"Zdroje": "Analýza ETHOS 2025, katalog zivefirmy.cz",
+"Další názvy": "",
+"Poznámka": ""
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.65419,
+49.151154
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 96,
+"Název": "Ubytovna U Rudy",
+"Druh zařízení": "ubytovna (dlouhodobé ubytování)",
+"Adresa": "Ivanovické náměstí 4/27, 62000 Brno",
+"Městská část": "Brno-Tuřany",
+"Kapacita lůžek (přesná)": null,
+"Zdroj kapacity": "",
+"Kapacita lůžek – pásmo ČSÚ": "",
+"Počet pokojů – pásmo ČSÚ": "",
+"Kapacita pro součty (odhad)": null,
+"Telefon": "",
+"E-mail": "",
+"Web": "",
+"Zdroje": "Analýza ETHOS 2025",
+"Další názvy": "",
+"Poznámka": ""
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.653598,
+49.15356
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 97,
+"Název": "Ubytovny Brno",
+"Druh zařízení": "ubytovna (dlouhodobé ubytování)",
+"Adresa": "Jahodová 55/28, 62000 Brno",
+"Městská část": "Brno-Tuřany",
+"Kapacita lůžek (přesná)": null,
+"Zdroj kapacity": "",
+"Kapacita lůžek – pásmo ČSÚ": "",
+"Počet pokojů – pásmo ČSÚ": "",
+"Kapacita pro součty (odhad)": null,
+"Telefon": "",
+"E-mail": "",
+"Web": "",
+"Zdroje": "Analýza ETHOS 2025",
+"Další názvy": "",
+"Poznámka": ""
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.655908,
+49.153264
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 98,
+"Název": "Ariana agentura s.r.o.",
+"Druh zařízení": "ubytovna",
+"Adresa": "Valtická 4118/13, 62800 Brno",
+"Městská část": "Brno-Vinohrady",
+"Kapacita lůžek (přesná)": null,
+"Zdroj kapacity": "",
+"Kapacita lůžek – pásmo ČSÚ": "",
+"Počet pokojů – pásmo ČSÚ": "",
+"Kapacita pro součty (odhad)": null,
+"Telefon": "603 824 624",
+"E-mail": "",
+"Web": "ariana.cz",
+"Zdroje": "katalog zivefirmy.cz",
+"Další názvy": "",
+"Poznámka": ""
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.658401,
+49.204561
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 99,
+"Název": "Hotel Velká Klajdovka",
+"Druh zařízení": "hotel ***",
+"Adresa": "Jedovnická 3912/7, 62800 Brno",
+"Městská část": "Brno-Vinohrady",
+"Kapacita lůžek (přesná)": null,
+"Zdroj kapacity": "",
+"Kapacita lůžek – pásmo ČSÚ": "51 až 100",
+"Počet pokojů – pásmo ČSÚ": "26 až 50",
+"Kapacita pro součty (odhad)": 75,
+"Telefon": "+420 544 424 911",
+"E-mail": "ubytovani@klajdovka.cz",
+"Web": "https://www.klajdovka.cz/",
+"Zdroje": "ČSÚ HUZ, OSM",
+"Další názvy": "",
+"Poznámka": ""
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.680743,
+49.216971
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 100,
+"Název": "Bed & Breakfast Penzion Brno",
+"Druh zařízení": "penzion",
+"Adresa": "Hněvkovského 187/13, 61700 Brno",
+"Městská část": "Brno-jih",
+"Kapacita lůžek (přesná)": null,
+"Zdroj kapacity": "",
+"Kapacita lůžek – pásmo ČSÚ": "20 a méně",
+"Počet pokojů – pásmo ČSÚ": "10 a méně",
+"Kapacita pro součty (odhad)": 12,
+"Telefon": "",
+"E-mail": "",
+"Web": "http://www.penzion.orig.cz/",
+"Zdroje": "ČSÚ HUZ, OSM",
+"Další názvy": "",
+"Poznámka": ""
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.623298,
+49.173956
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 101,
+"Název": "CITY Hotel Brno",
+"Druh zařízení": "hotel",
+"Adresa": "Vídeňská 183/124, 61900 Brno",
+"Městská část": "Brno-jih",
+"Kapacita lůžek (přesná)": null,
+"Zdroj kapacity": "",
+"Kapacita lůžek – pásmo ČSÚ": "",
+"Počet pokojů – pásmo ČSÚ": "",
+"Kapacita pro součty (odhad)": null,
+"Telefon": "",
+"E-mail": "",
+"Web": "",
+"Zdroje": "OSM",
+"Další názvy": "",
+"Poznámka": ""
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.602569,
+49.138273
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 102,
+"Název": "City Apart Hotel Brno",
+"Druh zařízení": "hotel",
+"Adresa": "Komárovské nábřeží 405/2, 61700 Brno",
+"Městská část": "Brno-jih",
+"Kapacita lůžek (přesná)": null,
+"Zdroj kapacity": "",
+"Kapacita lůžek – pásmo ČSÚ": "",
+"Počet pokojů – pásmo ČSÚ": "",
+"Kapacita pro součty (odhad)": null,
+"Telefon": "+420 5 45427 - 611",
+"E-mail": "book.brno@city-aparthotel.com",
+"Web": "http://www.city-aparthotel.com/",
+"Zdroje": "OSM",
+"Další názvy": "",
+"Poznámka": "hvězdy: 3"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.619466,
+49.179046
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 103,
+"Název": "Domeq II",
+"Druh zařízení": "hotel",
+"Adresa": "Dornych 487/47c, 61700 Brno",
+"Městská část": "Brno-jih",
+"Kapacita lůžek (přesná)": null,
+"Zdroj kapacity": "",
+"Kapacita lůžek – pásmo ČSÚ": "",
+"Počet pokojů – pásmo ČSÚ": "",
+"Kapacita pro součty (odhad)": null,
+"Telefon": "",
+"E-mail": "",
+"Web": "",
+"Zdroje": "OSM",
+"Další názvy": "Domeq III",
+"Poznámka": ""
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.622823,
+49.185339
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 104,
+"Název": "Expres Atack",
+"Druh zařízení": "ubytovna (dlouhodobé ubytování)",
+"Adresa": "Černovické nábřeží 423/7, 61800 Brno",
+"Městská část": "Brno-jih",
+"Kapacita lůžek (přesná)": 59,
+"Zdroj kapacity": "Analýza ETHOS 2025",
+"Kapacita lůžek – pásmo ČSÚ": "51 až 100",
+"Počet pokojů – pásmo ČSÚ": "26 až 50",
+"Kapacita pro součty (odhad)": 59,
+"Telefon": "548 210 264",
+"E-mail": "",
+"Web": "",
+"Zdroje": "ČSÚ HUZ, Analýza ETHOS 2025, katalog zivefirmy.cz",
+"Další názvy": "Ubytovna a penzion EXPRES ATACK",
+"Poznámka": ""
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.6286,
+49.182401
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 105,
+"Název": "Guesthouse Nikol",
+"Druh zařízení": "penzion",
+"Adresa": "Pěšina 363/6, 61900 Brno",
+"Městská část": "Brno-jih",
+"Kapacita lůžek (přesná)": null,
+"Zdroj kapacity": "",
+"Kapacita lůžek – pásmo ČSÚ": "",
+"Počet pokojů – pásmo ČSÚ": "",
+"Kapacita pro součty (odhad)": null,
+"Telefon": "",
+"E-mail": "",
+"Web": "http://www.ubytovaninikol.cz",
+"Zdroje": "OSM",
+"Další názvy": "",
+"Poznámka": ""
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.616028,
+49.171906
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 106,
+"Název": "H+M Pension",
+"Druh zařízení": "penzion",
+"Adresa": "Staré náměstí 37/37, 61900 Brno",
+"Městská část": "Brno-jih",
+"Kapacita lůžek (přesná)": null,
+"Zdroj kapacity": "",
+"Kapacita lůžek – pásmo ČSÚ": "20 a méně",
+"Počet pokojů – pásmo ČSÚ": "10 a méně",
+"Kapacita pro součty (odhad)": 12,
+"Telefon": "",
+"E-mail": "",
+"Web": "",
+"Zdroje": "ČSÚ HUZ, OSM",
+"Další názvy": "H+M Penzion Beno",
+"Poznámka": ""
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.622029,
+49.143939
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 107,
+"Název": "Hotel Bílá Růže",
+"Druh zařízení": "ubytovna (dlouhodobé ubytování)",
+"Adresa": "Svatopetrská 672/26, 61700 Brno",
+"Městská část": "Brno-jih",
+"Kapacita lůžek (přesná)": 30,
+"Zdroj kapacity": "Analýza ETHOS 2025",
+"Kapacita lůžek – pásmo ČSÚ": "20 a méně",
+"Počet pokojů – pásmo ČSÚ": "10 a méně",
+"Kapacita pro součty (odhad)": 30,
+"Telefon": "",
+"E-mail": "",
+"Web": "",
+"Zdroje": "ČSÚ HUZ, Analýza ETHOS 2025, OSM",
+"Další názvy": "",
+"Poznámka": ""
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.621231,
+49.179536
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 108,
+"Název": "INTERDOOS",
+"Druh zařízení": "ubytovna",
+"Adresa": "Vídeňská 286/116a, 61900 Brno",
+"Městská část": "Brno-jih",
+"Kapacita lůžek (přesná)": null,
+"Zdroj kapacity": "",
+"Kapacita lůžek – pásmo ČSÚ": "",
+"Počet pokojů – pásmo ČSÚ": "",
+"Kapacita pro součty (odhad)": null,
+"Telefon": "777 797 725",
+"E-mail": "",
+"Web": "www.interdoos.cz",
+"Zdroje": "katalog zivefirmy.cz",
+"Další názvy": "",
+"Poznámka": ""
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.598747,
+49.143267
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 109,
+"Název": "Koleje Komárov Sladkého (MU)",
+"Druh zařízení": "vysokoškolská kolej",
+"Adresa": "Sladkého 537/13, 61700 Brno",
+"Městská část": "Brno-jih",
+"Kapacita lůžek (přesná)": 432,
+"Zdroj kapacity": "web skm.muni.cz",
+"Kapacita lůžek – pásmo ČSÚ": "",
+"Počet pokojů – pásmo ČSÚ": "",
+"Kapacita pro součty (odhad)": 432,
+"Telefon": "549 492 725",
+"E-mail": "koleje.komarov@skm.muni.cz",
+"Web": "",
+"Zdroje": "web skm.muni.cz",
+"Další názvy": "",
+"Poznámka": ""
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.628699,
+49.173728
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 110,
+"Název": "Koleje MUNI - Lomená",
+"Druh zařízení": "kolej / domov mládeže / internát",
+"Adresa": "Lomená 633/48, 61700 Brno",
+"Městská část": "Brno-jih",
+"Kapacita lůžek (přesná)": null,
+"Zdroj kapacity": "",
+"Kapacita lůžek – pásmo ČSÚ": "",
+"Počet pokojů – pásmo ČSÚ": "",
+"Kapacita pro součty (odhad)": null,
+"Telefon": "",
+"E-mail": "",
+"Web": "",
+"Zdroje": "OSM",
+"Další názvy": "",
+"Poznámka": ""
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.625776,
+49.173565
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 111,
+"Název": "Pension Malaník",
+"Druh zařízení": "penzion",
+"Adresa": "Komárovská 351/11, 61700 Brno",
+"Městská část": "Brno-jih",
+"Kapacita lůžek (přesná)": null,
+"Zdroj kapacity": "",
+"Kapacita lůžek – pásmo ČSÚ": "",
+"Počet pokojů – pásmo ČSÚ": "",
+"Kapacita pro součty (odhad)": null,
+"Telefon": "",
+"E-mail": "",
+"Web": "",
+"Zdroje": "OSM",
+"Další názvy": "",
+"Poznámka": ""
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.619641,
+49.18106
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 112,
+"Název": "Penzion U Leopolda",
+"Druh zařízení": "penzion",
+"Adresa": "Jeneweinova 134/49, 61700 Brno",
+"Městská část": "Brno-jih",
+"Kapacita lůžek (přesná)": null,
+"Zdroj kapacity": "",
+"Kapacita lůžek – pásmo ČSÚ": "21 až 50",
+"Počet pokojů – pásmo ČSÚ": "11 až 25",
+"Kapacita pro součty (odhad)": 35,
+"Telefon": "",
+"E-mail": "",
+"Web": "",
+"Zdroje": "ČSÚ HUZ, OSM",
+"Další názvy": "",
+"Poznámka": ""
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.618385,
+49.17657
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 113,
+"Název": "Ubytovna ACCOM",
+"Druh zařízení": "ubytovna (dlouhodobé ubytování)",
+"Adresa": "K terminálu 718/9a, 61900 Brno",
+"Městská část": "Brno-jih",
+"Kapacita lůžek (přesná)": 80,
+"Zdroj kapacity": "Analýza ETHOS 2025",
+"Kapacita lůžek – pásmo ČSÚ": "",
+"Počet pokojů – pásmo ČSÚ": "",
+"Kapacita pro součty (odhad)": 80,
+"Telefon": "604 507 030",
+"E-mail": "",
+"Web": "www.svomi-ubytovani.cz",
+"Zdroje": "Analýza ETHOS 2025, katalog zivefirmy.cz",
+"Další názvy": "ACCOM UBYTOVÁNÍ K Terminálu",
+"Poznámka": ""
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.610843,
+49.161342
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 114,
+"Název": "Ubytovna ACCOM",
+"Druh zařízení": "ubytovna (dlouhodobé ubytování)",
+"Adresa": "Vídeňská 264/120b, 61900 Brno",
+"Městská část": "Brno-jih",
+"Kapacita lůžek (přesná)": 90,
+"Zdroj kapacity": "Analýza ETHOS 2025",
+"Kapacita lůžek – pásmo ČSÚ": "",
+"Počet pokojů – pásmo ČSÚ": "",
+"Kapacita pro součty (odhad)": 90,
+"Telefon": "604 507 030",
+"E-mail": "",
+"Web": "www.svomi-ubytovani.cz",
+"Zdroje": "Analýza ETHOS 2025, katalog zivefirmy.cz",
+"Další názvy": "ACCOM UBYTOVÁNÍ Vídeňská II.",
+"Poznámka": ""
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.601851,
+49.140447
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 115,
+"Název": "Ubytovna ACCOM",
+"Druh zařízení": "ubytovna (dlouhodobé ubytování)",
+"Adresa": "Vídeňská 38/116, 61900 Brno",
+"Městská část": "Brno-jih",
+"Kapacita lůžek (přesná)": 138,
+"Zdroj kapacity": "Analýza ETHOS 2025",
+"Kapacita lůžek – pásmo ČSÚ": "",
+"Počet pokojů – pásmo ČSÚ": "",
+"Kapacita pro součty (odhad)": 138,
+"Telefon": "604 507 030",
+"E-mail": "",
+"Web": "www.svomi-ubytovani.cz",
+"Zdroje": "Analýza ETHOS 2025, katalog zivefirmy.cz",
+"Další názvy": "ACCOM UBYTOVÁNÍ Vídeňská",
+"Poznámka": ""
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.599504,
+49.142806
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 116,
+"Název": "Ubytovna DAKARE",
+"Druh zařízení": "ubytovna (dlouhodobé ubytování)",
+"Adresa": "Vídeňská 152/117c, 61900 Brno",
+"Městská část": "Brno-jih",
+"Kapacita lůžek (přesná)": 68,
+"Zdroj kapacity": "Analýza ETHOS 2025",
+"Kapacita lůžek – pásmo ČSÚ": "",
+"Počet pokojů – pásmo ČSÚ": "",
+"Kapacita pro součty (odhad)": 68,
+"Telefon": "",
+"E-mail": "",
+"Web": "",
+"Zdroje": "Analýza ETHOS 2025",
+"Další názvy": "",
+"Poznámka": ""
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.605829,
+49.155094
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 117,
+"Název": "Ubytovna Lotto",
+"Druh zařízení": "ubytovna (dlouhodobé ubytování)",
+"Adresa": "Moravanská 273/89, 61900 Brno",
+"Městská část": "Brno-jih",
+"Kapacita lůžek (přesná)": 33,
+"Zdroj kapacity": "Analýza ETHOS 2025",
+"Kapacita lůžek – pásmo ČSÚ": "",
+"Počet pokojů – pásmo ČSÚ": "",
+"Kapacita pro součty (odhad)": 33,
+"Telefon": "",
+"E-mail": "",
+"Web": "",
+"Zdroje": "Analýza ETHOS 2025",
+"Další názvy": "",
+"Poznámka": ""
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.598814,
+49.143955
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 118,
+"Název": "Ubytovna OLMAN",
+"Druh zařízení": "ubytovna (dlouhodobé ubytování)",
+"Adresa": "Masná 180/7, 60200 Brno",
+"Městská část": "Brno-jih",
+"Kapacita lůžek (přesná)": 30,
+"Zdroj kapacity": "Analýza ETHOS 2025",
+"Kapacita lůžek – pásmo ČSÚ": "",
+"Počet pokojů – pásmo ČSÚ": "",
+"Kapacita pro součty (odhad)": 30,
+"Telefon": "",
+"E-mail": "",
+"Web": "",
+"Zdroje": "Analýza ETHOS 2025",
+"Další názvy": "",
+"Poznámka": ""
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.626427,
+49.187112
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 119,
+"Název": "Ubytovna Výpravní",
+"Druh zařízení": "ubytovna (dlouhodobé ubytování)",
+"Adresa": "Výpravní 727/1a, 61900 Brno",
+"Městská část": "Brno-jih",
+"Kapacita lůžek (přesná)": 60,
+"Zdroj kapacity": "Analýza ETHOS 2025",
+"Kapacita lůžek – pásmo ČSÚ": "",
+"Počet pokojů – pásmo ČSÚ": "",
+"Kapacita pro součty (odhad)": 60,
+"Telefon": "",
+"E-mail": "",
+"Web": "",
+"Zdroje": "Analýza ETHOS 2025",
+"Další názvy": "",
+"Poznámka": ""
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.606319,
+49.168054
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 120,
+"Název": "VV Penzion",
+"Druh zařízení": "penzion",
+"Adresa": "Sokolova 264/37, 61900 Brno",
+"Městská část": "Brno-jih",
+"Kapacita lůžek (přesná)": null,
+"Zdroj kapacity": "",
+"Kapacita lůžek – pásmo ČSÚ": "20 a méně",
+"Počet pokojů – pásmo ČSÚ": "10 a méně",
+"Kapacita pro součty (odhad)": 12,
+"Telefon": "",
+"E-mail": "",
+"Web": "",
+"Zdroje": "ČSÚ HUZ",
+"Další názvy": "",
+"Poznámka": ""
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.611605,
+49.164828
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 121,
+"Název": "Vysokoškolské Koleje Komárov",
+"Druh zařízení": "vysokoškolská kolej",
+"Adresa": "bratří Žůrků 591/5, 61700 Brno",
+"Městská část": "Brno-jih",
+"Kapacita lůžek (přesná)": 498,
+"Zdroj kapacity": "web skm.muni.cz",
+"Kapacita lůžek – pásmo ČSÚ": "21 až 50",
+"Počet pokojů – pásmo ČSÚ": "11 až 25",
+"Kapacita pro součty (odhad)": 498,
+"Telefon": "549 492 715",
+"E-mail": "koleje.komarov@skm.muni.cz",
+"Web": "",
+"Zdroje": "ČSÚ HUZ, web skm.muni.cz, OSM",
+"Další názvy": "Koleje Komárov Bří Žůrků (MU) | Vysokoškolské koleje Komárov Bratří Žůrků, Masarykova univerzita | Vysokoškolské koleje Komárov Sladkého, Masarykova univerzita",
+"Poznámka": ""
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.62956,
+49.173741
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 122,
+"Název": "Albrecht Tkalcovská",
+"Druh zařízení": "penzion",
+"Adresa": "Tkalcovská 874/3a, 60200 Brno",
+"Městská část": "Brno-sever",
+"Kapacita lůžek (přesná)": null,
+"Zdroj kapacity": "",
+"Kapacita lůžek – pásmo ČSÚ": "",
+"Počet pokojů – pásmo ČSÚ": "",
+"Kapacita pro součty (odhad)": null,
+"Telefon": "",
+"E-mail": "",
+"Web": "",
+"Zdroje": "OSM",
+"Další názvy": "",
+"Poznámka": ""
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.626771,
+49.200034
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 123,
+"Název": "Amfora",
+"Druh zařízení": "hotel",
+"Adresa": "Dukelská třída 1556/8, 61400 Brno",
+"Městská část": "Brno-sever",
+"Kapacita lůžek (přesná)": null,
+"Zdroj kapacity": "",
+"Kapacita lůžek – pásmo ČSÚ": "",
+"Počet pokojů – pásmo ČSÚ": "",
+"Kapacita pro součty (odhad)": null,
+"Telefon": "",
+"E-mail": "",
+"Web": "",
+"Zdroje": "OSM",
+"Další názvy": "",
+"Poznámka": ""
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.634963,
+49.213651
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 124,
+"Název": "Apartia",
+"Druh zařízení": "apartmány",
+"Adresa": "Cejl 533/79, 60200 Brno",
+"Městská část": "Brno-sever",
+"Kapacita lůžek (přesná)": null,
+"Zdroj kapacity": "",
+"Kapacita lůžek – pásmo ČSÚ": "",
+"Počet pokojů – pásmo ČSÚ": "",
+"Kapacita pro součty (odhad)": null,
+"Telefon": "",
+"E-mail": "",
+"Web": "",
+"Zdroje": "OSM",
+"Další názvy": "",
+"Poznámka": ""
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.623837,
+49.199781
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 125,
+"Název": "Apartmány Brno",
+"Druh zařízení": "penzion",
+"Adresa": "Francouzská 381/47, 60200 Brno",
+"Městská část": "Brno-sever",
+"Kapacita lůžek (přesná)": null,
+"Zdroj kapacity": "",
+"Kapacita lůžek – pásmo ČSÚ": "20 a méně",
+"Počet pokojů – pásmo ČSÚ": "11 až 25",
+"Kapacita pro součty (odhad)": 12,
+"Telefon": "",
+"E-mail": "",
+"Web": "",
+"Zdroje": "ČSÚ HUZ",
+"Další názvy": "",
+"Poznámka": ""
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.619515,
+49.202002
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 126,
+"Název": "Hotel Arte",
+"Druh zařízení": "hotel",
+"Adresa": "Drobného 289/6, 60200 Brno",
+"Městská část": "Brno-sever",
+"Kapacita lůžek (přesná)": null,
+"Zdroj kapacity": "",
+"Kapacita lůžek – pásmo ČSÚ": "21 až 50",
+"Počet pokojů – pásmo ČSÚ": "11 až 25",
+"Kapacita pro součty (odhad)": 35,
+"Telefon": "+420 530 321 281",
+"E-mail": "",
+"Web": "https://hotelarte.cz/",
+"Zdroje": "ČSÚ HUZ, OSM",
+"Další názvy": "",
+"Poznámka": "hvězdy: 4"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.613689,
+49.204584
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 127,
+"Název": "Hotel Orion",
+"Druh zařízení": "hotel ***",
+"Adresa": "Majdalenky 885/10, 63800 Brno",
+"Městská část": "Brno-sever",
+"Kapacita lůžek (přesná)": null,
+"Zdroj kapacity": "",
+"Kapacita lůžek – pásmo ČSÚ": "21 až 50",
+"Počet pokojů – pásmo ČSÚ": "11 až 25",
+"Kapacita pro součty (odhad)": 35,
+"Telefon": "+420 607 891 872",
+"E-mail": "",
+"Web": "",
+"Zdroje": "ČSÚ HUZ, OSM",
+"Další názvy": "Hotel JeštěBrno",
+"Poznámka": ""
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.624337,
+49.235148
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 128,
+"Název": "Kolej J. A. Komenského",
+"Druh zařízení": "vysokoškolská kolej",
+"Adresa": "Kohoutova 1550/11, 61300 Brno",
+"Městská část": "Brno-sever",
+"Kapacita lůžek (přesná)": 1600,
+"Zdroj kapacity": "web skm.mendelu.cz",
+"Kapacita lůžek – pásmo ČSÚ": "51 až 100",
+"Počet pokojů – pásmo ČSÚ": "26 až 50",
+"Kapacita pro součty (odhad)": 1600,
+"Telefon": "545 128 340",
+"E-mail": "skm.koleje.jak@mendelu.cz",
+"Web": "https://skm.mendelu.cz/ubytovani/ubytovaci-zarizeni/27982-koleje-jak",
+"Zdroje": "ČSÚ HUZ, web skm.mendelu.cz, OSM",
+"Další názvy": "Koleje J. A. Komenského (MENDELU) | Vysokoškolské koleje Jana Amose Komenského",
+"Poznámka": ""
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.629824,
+49.21621
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 129,
+"Název": "Lipka - Pracoviště Jezírko",
+"Druh zařízení": "turistická ubytovna",
+"Adresa": "Soběšice 97, 64400 Brno",
+"Městská část": "Brno-sever",
+"Kapacita lůžek (přesná)": null,
+"Zdroj kapacity": "",
+"Kapacita lůžek – pásmo ČSÚ": "21 až 50",
+"Počet pokojů – pásmo ČSÚ": "10 a méně",
+"Kapacita pro součty (odhad)": 35,
+"Telefon": "",
+"E-mail": "",
+"Web": "",
+"Zdroje": "ČSÚ HUZ",
+"Další názvy": "",
+"Poznámka": ""
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.624354,
+49.251204
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 130,
+"Název": "Old Town Hotel",
+"Druh zařízení": "hotel",
+"Adresa": "Francouzská 425/97, 60200 Brno",
+"Městská část": "Brno-sever",
+"Kapacita lůžek (přesná)": null,
+"Zdroj kapacity": "",
+"Kapacita lůžek – pásmo ČSÚ": "",
+"Počet pokojů – pásmo ČSÚ": "",
+"Kapacita pro součty (odhad)": null,
+"Telefon": "",
+"E-mail": "",
+"Web": "",
+"Zdroje": "OSM",
+"Další názvy": "",
+"Poznámka": ""
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.623592,
+49.202414
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 131,
+"Název": "Pension Point",
+"Druh zařízení": "penzion",
+"Adresa": "Vranovská 489/58, 61400 Brno",
+"Městská část": "Brno-sever",
+"Kapacita lůžek (přesná)": null,
+"Zdroj kapacity": "",
+"Kapacita lůžek – pásmo ČSÚ": "20 a méně",
+"Počet pokojů – pásmo ČSÚ": "11 až 25",
+"Kapacita pro součty (odhad)": 12,
+"Telefon": "",
+"E-mail": "",
+"Web": "",
+"Zdroje": "ČSÚ HUZ, OSM",
+"Další názvy": "",
+"Poznámka": ""
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.627924,
+49.208467
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 132,
+"Název": "Penzion Bird's Nest",
+"Druh zařízení": "penzion",
+"Adresa": "Tišnovská 1469/94, 61300 Brno",
+"Městská část": "Brno-sever",
+"Kapacita lůžek (přesná)": null,
+"Zdroj kapacity": "",
+"Kapacita lůžek – pásmo ČSÚ": "20 a méně",
+"Počet pokojů – pásmo ČSÚ": "10 a méně",
+"Kapacita pro součty (odhad)": 12,
+"Telefon": "",
+"E-mail": "",
+"Web": "",
+"Zdroje": "ČSÚ HUZ, OSM",
+"Další názvy": "",
+"Poznámka": ""
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.625832,
+49.210502
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 133,
+"Název": "Penzion Derivia",
+"Druh zařízení": "penzion",
+"Adresa": "Vranovská 516/68, 61300 Brno",
+"Městská část": "Brno-sever",
+"Kapacita lůžek (přesná)": null,
+"Zdroj kapacity": "",
+"Kapacita lůžek – pásmo ČSÚ": "20 a méně",
+"Počet pokojů – pásmo ČSÚ": "10 a méně",
+"Kapacita pro součty (odhad)": 12,
+"Telefon": "",
+"E-mail": "",
+"Web": "",
+"Zdroje": "ČSÚ HUZ, OSM",
+"Další názvy": "",
+"Poznámka": ""
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.628125,
+49.208827
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 134,
+"Název": "Penzion U Kašny",
+"Druh zařízení": "penzion",
+"Adresa": "Francouzská 353/15, 60200 Brno",
+"Městská část": "Brno-sever",
+"Kapacita lůžek (přesná)": null,
+"Zdroj kapacity": "",
+"Kapacita lůžek – pásmo ČSÚ": "",
+"Počet pokojů – pásmo ČSÚ": "",
+"Kapacita pro součty (odhad)": null,
+"Telefon": "",
+"E-mail": "",
+"Web": "",
+"Zdroje": "OSM",
+"Další názvy": "",
+"Poznámka": ""
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.616854,
+49.201431
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 135,
+"Název": "R.C.P.R. - reality, s. r.o.",
+"Druh zařízení": "hostel",
+"Adresa": "Cejl 469/71, 60200 Brno",
+"Městská část": "Brno-sever",
+"Kapacita lůžek (přesná)": null,
+"Zdroj kapacity": "",
+"Kapacita lůžek – pásmo ČSÚ": "",
+"Počet pokojů – pásmo ČSÚ": "",
+"Kapacita pro součty (odhad)": null,
+"Telefon": "",
+"E-mail": "",
+"Web": "",
+"Zdroje": "OSM",
+"Další názvy": "",
+"Poznámka": ""
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.622696,
+49.199012
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 136,
+"Název": "Ruta 80",
+"Druh zařízení": "hostel",
+"Adresa": "Jugoslávská 274/6, 61300 Brno",
+"Městská část": "Brno-sever",
+"Kapacita lůžek (přesná)": null,
+"Zdroj kapacity": "",
+"Kapacita lůžek – pásmo ČSÚ": "",
+"Počet pokojů – pásmo ČSÚ": "",
+"Kapacita pro součty (odhad)": null,
+"Telefon": "+420 775 396 382",
+"E-mail": "",
+"Web": "",
+"Zdroje": "OSM",
+"Další názvy": "",
+"Poznámka": ""
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.624658,
+49.204274
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 137,
+"Název": "Twill Apartments",
+"Druh zařízení": "ubytovna (dlouhodobé ubytování)",
+"Adresa": "Francouzská 405/70, 60200 Brno",
+"Městská část": "Brno-sever",
+"Kapacita lůžek (přesná)": 39,
+"Zdroj kapacity": "Analýza ETHOS 2025",
+"Kapacita lůžek – pásmo ČSÚ": "201 a více",
+"Počet pokojů – pásmo ČSÚ": "51 až 100",
+"Kapacita pro součty (odhad)": 250,
+"Telefon": "",
+"E-mail": "",
+"Web": "",
+"Zdroje": "ČSÚ HUZ, Analýza ETHOS 2025, OSM",
+"Další názvy": "Ubytování Pyramida",
+"Poznámka": "rozpor: Analýza ETHOS 2025 uvádí 39 lůžek, ČSÚ pásmo 201 a více (pro součet použito pásmo ČSÚ)"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.623176,
+49.201863
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 138,
+"Název": "Ubytování v Brně - Schodová",
+"Druh zařízení": "penzion",
+"Adresa": "Schodová 1288/9, 60200 Brno",
+"Městská část": "Brno-sever",
+"Kapacita lůžek (přesná)": null,
+"Zdroj kapacity": "",
+"Kapacita lůžek – pásmo ČSÚ": "",
+"Počet pokojů – pásmo ČSÚ": "",
+"Kapacita pro součty (odhad)": null,
+"Telefon": "+420 777 014 292",
+"E-mail": "info@ubytovanivbrne.eu",
+"Web": "https://www.ubytovanivbrne.eu/",
+"Zdroje": "OSM",
+"Další názvy": "",
+"Poznámka": "pokojů (OSM): 5"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.612721,
+49.207786
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 139,
+"Název": "A-Austerlitz Hotel ***",
+"Druh zařízení": "hotel ***",
+"Adresa": "Táborského nábřeží 790/3, 63900 Brno",
+"Městská část": "Brno-střed",
+"Kapacita lůžek (přesná)": null,
+"Zdroj kapacity": "",
+"Kapacita lůžek – pásmo ČSÚ": "51 až 100",
+"Počet pokojů – pásmo ČSÚ": "26 až 50",
+"Kapacita pro součty (odhad)": 75,
+"Telefon": "",
+"E-mail": "",
+"Web": "",
+"Zdroje": "ČSÚ HUZ, OSM",
+"Další názvy": "",
+"Poznámka": ""
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.594392,
+49.18605
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 140,
+"Název": "ACCOM UBYTOVÁNÍ Křenová-Podnásepní",
+"Druh zařízení": "ubytovna",
+"Adresa": "Podnásepní 450/1a, 60200 Brno",
+"Městská část": "Brno-střed",
+"Kapacita lůžek (přesná)": null,
+"Zdroj kapacity": "",
+"Kapacita lůžek – pásmo ČSÚ": "",
+"Počet pokojů – pásmo ČSÚ": "",
+"Kapacita pro součty (odhad)": null,
+"Telefon": "604 507 030",
+"E-mail": "",
+"Web": "www.svomi-ubytovani.cz",
+"Zdroje": "katalog zivefirmy.cz",
+"Další názvy": "",
+"Poznámka": ""
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.625002,
+49.194209
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 141,
+"Název": "ADC Design Apartmány",
+"Druh zařízení": "apartmány",
+"Adresa": "Běhounská 4/20, 60200 Brno",
+"Městská část": "Brno-střed",
+"Kapacita lůžek (přesná)": null,
+"Zdroj kapacity": "",
+"Kapacita lůžek – pásmo ČSÚ": "21 až 50",
+"Počet pokojů – pásmo ČSÚ": "11 až 25",
+"Kapacita pro součty (odhad)": 35,
+"Telefon": "",
+"E-mail": "",
+"Web": "",
+"Zdroje": "ČSÚ HUZ, OSM",
+"Další názvy": "ADC Apartments",
+"Poznámka": ""
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.609217,
+49.197122
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 142,
+"Název": "AMI penzion",
+"Druh zařízení": "penzion",
+"Adresa": "Hroznová 100/67, 60300 Brno",
+"Městská část": "Brno-střed",
+"Kapacita lůžek (přesná)": null,
+"Zdroj kapacity": "",
+"Kapacita lůžek – pásmo ČSÚ": "",
+"Počet pokojů – pásmo ČSÚ": "",
+"Kapacita pro součty (odhad)": null,
+"Telefon": "",
+"E-mail": "",
+"Web": "",
+"Zdroje": "OSM",
+"Další názvy": "",
+"Poznámka": ""
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.568693,
+49.197449
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 143,
+"Název": "Antik apartments",
+"Druh zařízení": "hostel",
+"Adresa": "Jana Uhra 170/12, 60200 Brno",
+"Městská část": "Brno-střed",
+"Kapacita lůžek (přesná)": null,
+"Zdroj kapacity": "",
+"Kapacita lůžek – pásmo ČSÚ": "",
+"Počet pokojů – pásmo ČSÚ": "",
+"Kapacita pro součty (odhad)": null,
+"Telefon": "",
+"E-mail": "",
+"Web": "",
+"Zdroje": "OSM",
+"Další názvy": "",
+"Poznámka": ""
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.595557,
+49.202425
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 144,
+"Název": "Anybody Hotel",
+"Druh zařízení": "hotel garni",
+"Adresa": "Zelný trh 293/10, 60200 Brno",
+"Městská část": "Brno-střed",
+"Kapacita lůžek (přesná)": null,
+"Zdroj kapacity": "",
+"Kapacita lůžek – pásmo ČSÚ": "20 a méně",
+"Počet pokojů – pásmo ČSÚ": "10 a méně",
+"Kapacita pro součty (odhad)": 12,
+"Telefon": "",
+"E-mail": "",
+"Web": "https://www.anybody.cz/vitejte",
+"Zdroje": "ČSÚ HUZ, OSM",
+"Další názvy": "",
+"Poznámka": ""
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.607751,
+49.192104
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 145,
+"Název": "Apartmán Voyages",
+"Druh zařízení": "hotel",
+"Adresa": "Jakubské náměstí 128/6, 60200 Brno",
+"Městská část": "Brno-střed",
+"Kapacita lůžek (přesná)": null,
+"Zdroj kapacity": "",
+"Kapacita lůžek – pásmo ČSÚ": "",
+"Počet pokojů – pásmo ČSÚ": "",
+"Kapacita pro součty (odhad)": null,
+"Telefon": "+420 722 275 337",
+"E-mail": "",
+"Web": "https://www.vcentrubrna.cz/",
+"Zdroje": "OSM",
+"Další názvy": "",
+"Poznámka": ""
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.608623,
+49.197024
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 146,
+"Název": "Apartmánový Dům Centrum",
+"Druh zařízení": "apartmány",
+"Adresa": "Běhounská 115/4, 60200 Brno",
+"Městská část": "Brno-střed",
+"Kapacita lůžek (přesná)": null,
+"Zdroj kapacity": "",
+"Kapacita lůžek – pásmo ČSÚ": "21 až 50",
+"Počet pokojů – pásmo ČSÚ": "11 až 25",
+"Kapacita pro součty (odhad)": 35,
+"Telefon": "",
+"E-mail": "",
+"Web": "",
+"Zdroje": "ČSÚ HUZ, OSM",
+"Další názvy": "",
+"Poznámka": ""
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.609077,
+49.195939
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 147,
+"Název": "Apartmánový Dům U Tomana",
+"Druh zařízení": "apartmány",
+"Adresa": "náměstí Svobody 93/22, 60200 Brno",
+"Městská část": "Brno-střed",
+"Kapacita lůžek (přesná)": null,
+"Zdroj kapacity": "",
+"Kapacita lůžek – pásmo ČSÚ": "21 až 50",
+"Počet pokojů – pásmo ČSÚ": "11 až 25",
+"Kapacita pro součty (odhad)": 35,
+"Telefon": "+ 420 602 615 815",
+"E-mail": "rezervace@utomana.cz",
+"Web": "https://www.utomana.cz/index.php/cz/u-tomana",
+"Zdroje": "ČSÚ HUZ, OSM",
+"Další názvy": "U Tomana",
+"Poznámka": "pokojů (OSM): 5"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.607127,
+49.195228
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 148,
+"Název": "Apartmány Arte",
+"Druh zařízení": "apartmány",
+"Adresa": "náměstí Svobody 74/10, 60200 Brno",
+"Městská část": "Brno-střed",
+"Kapacita lůžek (přesná)": null,
+"Zdroj kapacity": "",
+"Kapacita lůžek – pásmo ČSÚ": "20 a méně",
+"Počet pokojů – pásmo ČSÚ": "10 a méně",
+"Kapacita pro součty (odhad)": 12,
+"Telefon": "",
+"E-mail": "",
+"Web": "",
+"Zdroje": "ČSÚ HUZ",
+"Další názvy": "",
+"Poznámka": ""
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.60892,
+49.194691
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 149,
+"Název": "Apartmány Kopečná",
+"Druh zařízení": "apartmány",
+"Adresa": "Kopečná 938/3, 60200 Brno",
+"Městská část": "Brno-střed",
+"Kapacita lůžek (přesná)": null,
+"Zdroj kapacity": "",
+"Kapacita lůžek – pásmo ČSÚ": "20 a méně",
+"Počet pokojů – pásmo ČSÚ": "10 a méně",
+"Kapacita pro součty (odhad)": 12,
+"Telefon": "+420 722 275 337",
+"E-mail": "",
+"Web": "https://www.vcentrubrna.cz/",
+"Zdroje": "ČSÚ HUZ, OSM",
+"Další názvy": "",
+"Poznámka": ""
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.605859,
+49.189895
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 150,
+"Název": "Augustin",
+"Druh zařízení": "kolej / domov mládeže / internát",
+"Adresa": "Jaselská 1033/16b, 60200 Brno",
+"Městská část": "Brno-střed",
+"Kapacita lůžek (přesná)": null,
+"Zdroj kapacity": "",
+"Kapacita lůžek – pásmo ČSÚ": "",
+"Počet pokojů – pásmo ČSÚ": "",
+"Kapacita pro součty (odhad)": null,
+"Telefon": "",
+"E-mail": "",
+"Web": "",
+"Zdroje": "OSM",
+"Další názvy": "",
+"Poznámka": ""
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.600374,
+49.199228
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 151,
+"Název": "BERMONI UBYTOVÁNÍ BRNO",
+"Druh zařízení": "ubytovna",
+"Adresa": "Hybešova 307/59, 60200 Brno",
+"Městská část": "Brno-střed",
+"Kapacita lůžek (přesná)": null,
+"Zdroj kapacity": "",
+"Kapacita lůžek – pásmo ČSÚ": "",
+"Počet pokojů – pásmo ČSÚ": "",
+"Kapacita pro součty (odhad)": null,
+"Telefon": "608 055 354",
+"E-mail": "",
+"Web": "",
+"Zdroje": "katalog zivefirmy.cz",
+"Další názvy": "",
+"Poznámka": ""
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.59938,
+49.189058
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 152,
+"Název": "Best Place And Comfort Apartments",
+"Druh zařízení": "apartmány",
+"Adresa": "náměstí Svobody 74/10, 60200 Brno",
+"Městská část": "Brno-střed",
+"Kapacita lůžek (přesná)": null,
+"Zdroj kapacity": "",
+"Kapacita lůžek – pásmo ČSÚ": "20 a méně",
+"Počet pokojů – pásmo ČSÚ": "10 a méně",
+"Kapacita pro součty (odhad)": 12,
+"Telefon": "",
+"E-mail": "",
+"Web": "",
+"Zdroje": "ČSÚ HUZ",
+"Další názvy": "",
+"Poznámka": ""
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.60892,
+49.194691
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 153,
+"Název": "Best Western Premier Hotel",
+"Druh zařízení": "hotel ****",
+"Adresa": "Husova 200/16, 60200 Brno",
+"Městská část": "Brno-střed",
+"Kapacita lůžek (přesná)": null,
+"Zdroj kapacity": "",
+"Kapacita lůžek – pásmo ČSÚ": "201 a více",
+"Počet pokojů – pásmo ČSÚ": "101 a více",
+"Kapacita pro součty (odhad)": 250,
+"Telefon": "+420 542 122 111",
+"E-mail": "reservation@hotelinternational.cz",
+"Web": "https://www.hotelinternational.cz/",
+"Zdroje": "ČSÚ HUZ, OSM",
+"Další názvy": "International",
+"Poznámka": "hvězdy: 4"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.605497,
+49.195012
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 154,
+"Název": "Botanica",
+"Druh zařízení": "hotel",
+"Adresa": "Hlinky 216/28a, 60300 Brno",
+"Městská část": "Brno-střed",
+"Kapacita lůžek (přesná)": null,
+"Zdroj kapacity": "",
+"Kapacita lůžek – pásmo ČSÚ": "",
+"Počet pokojů – pásmo ČSÚ": "",
+"Kapacita pro součty (odhad)": null,
+"Telefon": "+420 530 334 330",
+"E-mail": "info@goodnite.cz",
+"Web": "https://hotelbotanica.cz/",
+"Zdroje": "OSM",
+"Další názvy": "",
+"Poznámka": ""
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.59009,
+49.190378
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 155,
+"Název": "Botanická Domov mládeže",
+"Druh zařízení": "kolej / domov mládeže / internát",
+"Adresa": "Botanická 783/16, 60200 Brno",
+"Městská část": "Brno-střed",
+"Kapacita lůžek (přesná)": null,
+"Zdroj kapacity": "",
+"Kapacita lůžek – pásmo ČSÚ": "",
+"Počet pokojů – pásmo ČSÚ": "",
+"Kapacita pro součty (odhad)": null,
+"Telefon": "",
+"E-mail": "",
+"Web": "",
+"Zdroje": "OSM",
+"Další názvy": "",
+"Poznámka": ""
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.602973,
+49.204201
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 156,
+"Název": "C7 Studio Industrial",
+"Druh zařízení": "apartmány",
+"Adresa": "Cejl 858/7, 60200 Brno",
+"Městská část": "Brno-střed",
+"Kapacita lůžek (přesná)": null,
+"Zdroj kapacity": "",
+"Kapacita lůžek – pásmo ČSÚ": "20 a méně",
+"Počet pokojů – pásmo ČSÚ": "10 a méně",
+"Kapacita pro součty (odhad)": 12,
+"Telefon": "",
+"E-mail": "",
+"Web": "",
+"Zdroje": "ČSÚ HUZ",
+"Další názvy": "",
+"Poznámka": ""
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.616272,
+49.197481
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 157,
+"Název": "Clarion Congress Hotel Brno",
+"Druh zařízení": "hotel ****",
+"Adresa": "Dornych 552/3, 60200 Brno",
+"Městská část": "Brno-střed",
+"Kapacita lůžek (přesná)": null,
+"Zdroj kapacity": "",
+"Kapacita lůžek – pásmo ČSÚ": "201 a více",
+"Počet pokojů – pásmo ČSÚ": "101 a více",
+"Kapacita pro součty (odhad)": 250,
+"Telefon": "+420 543 122 018",
+"E-mail": "",
+"Web": "https://www.clarioncongresshotelbrno.com/",
+"Zdroje": "ČSÚ HUZ, OSM",
+"Další názvy": "",
+"Poznámka": "pokojů (OSM): 201"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.615188,
+49.190616
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 158,
+"Název": "Courtyard By Mariott Brno",
+"Druh zařízení": "hotel ***",
+"Adresa": "Holandská 1022/12, 63900 Brno",
+"Městská část": "Brno-střed",
+"Kapacita lůžek (přesná)": null,
+"Zdroj kapacity": "",
+"Kapacita lůžek – pásmo ČSÚ": "201 a více",
+"Počet pokojů – pásmo ČSÚ": "101 a více",
+"Kapacita pro součty (odhad)": 250,
+"Telefon": "+420 515 519 519",
+"E-mail": "",
+"Web": "https://www.marriott.com/hotels/travel/brqcy-courtyard-brno/",
+"Zdroje": "ČSÚ HUZ, OSM",
+"Další názvy": "Hotel Courtyard by Marriott Brno",
+"Poznámka": ""
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.605952,
+49.182274
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 159,
+"Název": "Cyro",
+"Druh zařízení": "hotel",
+"Adresa": "Anenská 9/9, 60200 Brno",
+"Městská část": "Brno-střed",
+"Kapacita lůžek (přesná)": null,
+"Zdroj kapacity": "",
+"Kapacita lůžek – pásmo ČSÚ": "",
+"Počet pokojů – pásmo ČSÚ": "",
+"Kapacita pro součty (odhad)": null,
+"Telefon": "",
+"E-mail": "",
+"Web": "",
+"Zdroje": "OSM",
+"Další názvy": "",
+"Poznámka": "hvězdy: 3"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.602971,
+49.190896
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 160,
+"Název": "Církevní domov mládeže",
+"Druh zařízení": "kolej / domov mládeže / internát",
+"Adresa": "Grohova 107/12, 60200 Brno",
+"Městská část": "Brno-střed",
+"Kapacita lůžek (přesná)": null,
+"Zdroj kapacity": "",
+"Kapacita lůžek – pásmo ČSÚ": "",
+"Počet pokojů – pásmo ČSÚ": "",
+"Kapacita pro součty (odhad)": null,
+"Telefon": "",
+"E-mail": "",
+"Web": "",
+"Zdroje": "OSM",
+"Další názvy": "",
+"Poznámka": ""
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.597939,
+49.201098
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 161,
+"Název": "Design Apartments Lužánky",
+"Druh zařízení": "apartmány",
+"Adresa": "Drobného 1836/5, 60200 Brno",
+"Městská část": "Brno-střed",
+"Kapacita lůžek (přesná)": null,
+"Zdroj kapacity": "",
+"Kapacita lůžek – pásmo ČSÚ": "21 až 50",
+"Počet pokojů – pásmo ČSÚ": "11 až 25",
+"Kapacita pro součty (odhad)": 35,
+"Telefon": "+420 602 710 850",
+"E-mail": "info@design-luzanky.cz",
+"Web": "https://design-luzanky.cz",
+"Zdroje": "ČSÚ HUZ, OSM",
+"Další názvy": "",
+"Poznámka": ""
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.613219,
+49.204578
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 162,
+"Název": "Dům U Pikové 10",
+"Druh zařízení": "penzion",
+"Adresa": "Jakubská 124/7, 60200 Brno",
+"Městská část": "Brno-střed",
+"Kapacita lůžek (přesná)": null,
+"Zdroj kapacity": "",
+"Kapacita lůžek – pásmo ČSÚ": "20 a méně",
+"Počet pokojů – pásmo ČSÚ": "10 a méně",
+"Kapacita pro součty (odhad)": 12,
+"Telefon": "",
+"E-mail": "",
+"Web": "",
+"Zdroje": "ČSÚ HUZ, OSM",
+"Další názvy": "Dům U pikové desítky",
+"Poznámka": ""
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.607043,
+49.196586
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 163,
+"Název": "EEL accommodation Brno",
+"Druh zařízení": "hotel",
+"Adresa": "Vodní 970/1, 60200 Brno",
+"Městská část": "Brno-střed",
+"Kapacita lůžek (přesná)": null,
+"Zdroj kapacity": "",
+"Kapacita lůžek – pásmo ČSÚ": "",
+"Počet pokojů – pásmo ČSÚ": "",
+"Kapacita pro součty (odhad)": null,
+"Telefon": "+420 775636635; +420 722 275 337",
+"E-mail": "",
+"Web": "http://www.accommodationbrno.cz/; https://www.vcentrubrna.cz/",
+"Zdroje": "OSM",
+"Další názvy": "Apartmán na Vodní",
+"Poznámka": ""
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.605811,
+49.189612
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 164,
+"Název": "EFI Hotel",
+"Druh zařízení": "hotel ***",
+"Adresa": "Bratislavská 234/52, 60200 Brno",
+"Městská část": "Brno-střed",
+"Kapacita lůžek (přesná)": null,
+"Zdroj kapacity": "",
+"Kapacita lůžek – pásmo ČSÚ": "201 a více",
+"Počet pokojů – pásmo ČSÚ": "51 až 100",
+"Kapacita pro součty (odhad)": 250,
+"Telefon": "+420 515 555 500",
+"E-mail": "",
+"Web": "https://www.efihotel.cz/",
+"Zdroje": "ČSÚ HUZ, OSM",
+"Další názvy": "",
+"Poznámka": ""
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.620428,
+49.199657
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 165,
+"Název": "EFI SPA",
+"Druh zařízení": "hotel",
+"Adresa": "náměstí 28. října 1903/23, 60200 Brno",
+"Městská část": "Brno-střed",
+"Kapacita lůžek (přesná)": null,
+"Zdroj kapacity": "",
+"Kapacita lůžek – pásmo ČSÚ": "",
+"Počet pokojů – pásmo ČSÚ": "",
+"Kapacita pro součty (odhad)": null,
+"Telefon": "",
+"E-mail": "",
+"Web": "https://www.efihotel.cz/efispahotel",
+"Zdroje": "OSM",
+"Další názvy": "",
+"Poznámka": ""
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.613974,
+49.201885
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 166,
+"Název": "Euro Apartments",
+"Druh zařízení": "apartmány",
+"Adresa": "Křenová 274/75, 60200 Brno",
+"Městská část": "Brno-střed",
+"Kapacita lůžek (přesná)": null,
+"Zdroj kapacity": "",
+"Kapacita lůžek – pásmo ČSÚ": "",
+"Počet pokojů – pásmo ČSÚ": "",
+"Kapacita pro součty (odhad)": null,
+"Telefon": "",
+"E-mail": "",
+"Web": "",
+"Zdroje": "OSM",
+"Další názvy": "",
+"Poznámka": ""
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.62568,
+49.19138
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 167,
+"Název": "Fairhotel",
+"Druh zařízení": "hotel ****",
+"Adresa": "Rybářská 202/19, 60300 Brno",
+"Městská část": "Brno-střed",
+"Kapacita lůžek (přesná)": null,
+"Zdroj kapacity": "",
+"Kapacita lůžek – pásmo ČSÚ": "21 až 50",
+"Počet pokojů – pásmo ČSÚ": "26 až 50",
+"Kapacita pro součty (odhad)": 35,
+"Telefon": "+420 530 513 560",
+"E-mail": "",
+"Web": "https://www.fairhotel.cz/",
+"Zdroje": "ČSÚ HUZ, OSM",
+"Další názvy": "",
+"Poznámka": ""
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.587145,
+49.185853
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 168,
+"Název": "Grand Palace Brno",
+"Druh zařízení": "hotel *****",
+"Adresa": "Šilingrovo náměstí 265/2, 60200 Brno",
+"Městská část": "Brno-střed",
+"Kapacita lůžek (přesná)": null,
+"Zdroj kapacity": "",
+"Kapacita lůžek – pásmo ČSÚ": "201 a více",
+"Počet pokojů – pásmo ČSÚ": "101 a více",
+"Kapacita pro součty (odhad)": 250,
+"Telefon": "",
+"E-mail": "",
+"Web": "https://www.grandpalace.cz/",
+"Zdroje": "ČSÚ HUZ, OSM",
+"Další názvy": "",
+"Poznámka": "hvězdy: 5"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.605569,
+49.192236
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 169,
+"Název": "Grandhotel Brno",
+"Druh zařízení": "hotel ****",
+"Adresa": "Benešova 605/18, 60200 Brno",
+"Městská část": "Brno-střed",
+"Kapacita lůžek (přesná)": null,
+"Zdroj kapacity": "",
+"Kapacita lůžek – pásmo ČSÚ": "201 a více",
+"Počet pokojů – pásmo ČSÚ": "101 a více",
+"Kapacita pro součty (odhad)": 250,
+"Telefon": "+420 542 518 111",
+"E-mail": "reservation@grandhotelbrno.cz",
+"Web": "https://grandhotelbrno.cz/",
+"Zdroje": "ČSÚ HUZ, OSM",
+"Další názvy": "",
+"Poznámka": "hvězdy: 4"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.613054,
+49.192681
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 170,
+"Název": "Hostel Eleven",
+"Druh zařízení": "turistická ubytovna",
+"Adresa": "Dominikánská 347/11, 60200 Brno",
+"Městská část": "Brno-střed",
+"Kapacita lůžek (přesná)": null,
+"Zdroj kapacity": "",
+"Kapacita lůžek – pásmo ČSÚ": "21 až 50",
+"Počet pokojů – pásmo ČSÚ": "10 a méně",
+"Kapacita pro součty (odhad)": 35,
+"Telefon": "+420734622338",
+"E-mail": "info@hosteleleven.com",
+"Web": "https://www.hosteleleven.com/",
+"Zdroje": "ČSÚ HUZ, OSM",
+"Další názvy": "",
+"Poznámka": ""
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.606315,
+49.193126
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 171,
+"Název": "Hostel Franz Kafka Špitál",
+"Druh zařízení": "penzion",
+"Adresa": "Koliště 71/43, 60200 Brno",
+"Městská část": "Brno-střed",
+"Kapacita lůžek (přesná)": null,
+"Zdroj kapacity": "",
+"Kapacita lůžek – pásmo ČSÚ": "51 až 100",
+"Počet pokojů – pásmo ČSÚ": "11 až 25",
+"Kapacita pro součty (odhad)": 75,
+"Telefon": "+420 602 580 796",
+"E-mail": "husova10z@gmail.com",
+"Web": "https://franzkafkaspital.cz/",
+"Zdroje": "ČSÚ HUZ, OSM",
+"Další názvy": "",
+"Poznámka": ""
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.614789,
+49.197621
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 172,
+"Název": "Hostel Mitte",
+"Druh zařízení": "hostel",
+"Adresa": "Panská 362/11, 60200 Brno",
+"Městská část": "Brno-střed",
+"Kapacita lůžek (přesná)": null,
+"Zdroj kapacity": "",
+"Kapacita lůžek – pásmo ČSÚ": "20 a méně",
+"Počet pokojů – pásmo ČSÚ": "10 a méně",
+"Kapacita pro součty (odhad)": 12,
+"Telefon": "",
+"E-mail": "",
+"Web": "https://www.hostelmitte.com/",
+"Zdroje": "ČSÚ HUZ, OSM",
+"Další názvy": "",
+"Poznámka": ""
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.607929,
+49.193406
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 173,
+"Název": "Hostel U Minoritů",
+"Druh zařízení": "turistická ubytovna",
+"Adresa": "Minoritská 473/10, 60200 Brno",
+"Městská část": "Brno-střed",
+"Kapacita lůžek (přesná)": null,
+"Zdroj kapacity": "",
+"Kapacita lůžek – pásmo ČSÚ": "21 až 50",
+"Počet pokojů – pásmo ČSÚ": "10 a méně",
+"Kapacita pro součty (odhad)": 35,
+"Telefon": "+420 775 534 538",
+"E-mail": "",
+"Web": "https://www.hosteluminoritu.cz/",
+"Zdroje": "ČSÚ HUZ, OSM",
+"Další názvy": "",
+"Poznámka": ""
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.610976,
+49.1939
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 174,
+"Název": "Hotel & Apartments Jacob Brno",
+"Druh zařízení": "hotel ***",
+"Adresa": "Jakubské náměstí 129/7, 60200 Brno",
+"Městská část": "Brno-střed",
+"Kapacita lůžek (přesná)": null,
+"Zdroj kapacity": "",
+"Kapacita lůžek – pásmo ČSÚ": "51 až 100",
+"Počet pokojů – pásmo ČSÚ": "11 až 25",
+"Kapacita pro součty (odhad)": 75,
+"Telefon": "+420 722 275 337",
+"E-mail": "",
+"Web": "https://www.hosteljacob.cz/; https://www.vcentrubrna.cz/",
+"Zdroje": "ČSÚ HUZ, OSM",
+"Další názvy": "Apartmán Jakubské nám.",
+"Poznámka": ""
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.608857,
+49.197054
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 175,
+"Název": "Hotel 7 Nights",
+"Druh zařízení": "hotel",
+"Adresa": "Václavská 930/18a, 60300 Brno",
+"Městská část": "Brno-střed",
+"Kapacita lůžek (přesná)": null,
+"Zdroj kapacity": "",
+"Kapacita lůžek – pásmo ČSÚ": "",
+"Počet pokojů – pásmo ČSÚ": "",
+"Kapacita pro součty (odhad)": null,
+"Telefon": "",
+"E-mail": "",
+"Web": "http://www.7nights.cz/home_en/",
+"Zdroje": "OSM",
+"Další názvy": "",
+"Poznámka": ""
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.595425,
+49.18957
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 176,
+"Název": "Hotel Amphone",
+"Druh zařízení": "hotel ***",
+"Adresa": "třída Kpt. Jaroše 1942/29, 60200 Brno",
+"Městská část": "Brno-střed",
+"Kapacita lůžek (přesná)": null,
+"Zdroj kapacity": "",
+"Kapacita lůžek – pásmo ČSÚ": "101 až 200",
+"Počet pokojů – pásmo ČSÚ": "51 až 100",
+"Kapacita pro součty (odhad)": 150,
+"Telefon": "+420 545 428 310",
+"E-mail": "",
+"Web": "",
+"Zdroje": "ČSÚ HUZ, OSM",
+"Další názvy": "",
+"Poznámka": "hvězdy: 3"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.610369,
+49.202897
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 177,
+"Název": "Hotel Atomový Kryt 10-Z",
+"Druh zařízení": "penzion",
+"Adresa": "Husova, 60200 Brno",
+"Městská část": "Brno-střed",
+"Kapacita lůžek (přesná)": null,
+"Zdroj kapacity": "",
+"Kapacita lůžek – pásmo ČSÚ": "101 až 200",
+"Počet pokojů – pásmo ČSÚ": "11 až 25",
+"Kapacita pro součty (odhad)": 150,
+"Telefon": "",
+"E-mail": "husova10Z@gmail.com",
+"Web": "https://10-z.cz/",
+"Zdroje": "ČSÚ HUZ, OSM",
+"Další názvy": "10-Z",
+"Poznámka": ""
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.604423,
+49.194016
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 178,
+"Název": "Hotel Avion",
+"Druh zařízení": "hotel ***",
+"Adresa": "Česká 150/20, 60200 Brno",
+"Městská část": "Brno-střed",
+"Kapacita lůžek (přesná)": null,
+"Zdroj kapacity": "",
+"Kapacita lůžek – pásmo ČSÚ": "51 až 100",
+"Počet pokojů – pásmo ČSÚ": "26 až 50",
+"Kapacita pro součty (odhad)": 75,
+"Telefon": "+420 515 919 701",
+"E-mail": "",
+"Web": "https://www.avion-hotel.cz",
+"Zdroje": "ČSÚ HUZ, OSM",
+"Další názvy": "",
+"Poznámka": ""
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.606144,
+49.196775
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 179,
+"Název": "Hotel Continental",
+"Druh zařízení": "hotel ****",
+"Adresa": "Kounicova 680/6, 60200 Brno",
+"Městská část": "Brno-střed",
+"Kapacita lůžek (přesná)": null,
+"Zdroj kapacity": "",
+"Kapacita lůžek – pásmo ČSÚ": "201 a více",
+"Počet pokojů – pásmo ČSÚ": "101 a více",
+"Kapacita pro součty (odhad)": 250,
+"Telefon": "+420 541 519 305",
+"E-mail": "",
+"Web": "",
+"Zdroje": "ČSÚ HUZ, OSM",
+"Další názvy": "",
+"Poznámka": ""
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.604657,
+49.20058
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 180,
+"Název": "Hotel Europa",
+"Druh zařízení": "hotel ***",
+"Adresa": "třída Kpt. Jaroše 1941/27, 60200 Brno",
+"Městská část": "Brno-střed",
+"Kapacita lůžek (přesná)": null,
+"Zdroj kapacity": "",
+"Kapacita lůžek – pásmo ČSÚ": "51 až 100",
+"Počet pokojů – pásmo ČSÚ": "26 až 50",
+"Kapacita pro součty (odhad)": 75,
+"Telefon": "",
+"E-mail": "",
+"Web": "",
+"Zdroje": "ČSÚ HUZ, OSM",
+"Další názvy": "",
+"Poznámka": ""
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.610365,
+49.202752
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 181,
+"Název": "Hotel Garni",
+"Druh zařízení": "hotel",
+"Adresa": "Vinařská 470/5c, 60300 Brno",
+"Městská část": "Brno-střed",
+"Kapacita lůžek (přesná)": null,
+"Zdroj kapacity": "",
+"Kapacita lůžek – pásmo ČSÚ": "",
+"Počet pokojů – pásmo ČSÚ": "",
+"Kapacita pro součty (odhad)": null,
+"Telefon": "",
+"E-mail": "",
+"Web": "",
+"Zdroje": "OSM",
+"Další názvy": "",
+"Poznámka": ""
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.579067,
+49.192993
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 182,
+"Název": "Hotel Grandezza",
+"Druh zařízení": "hotel ****",
+"Adresa": "Zelný trh 314/2, 60200 Brno",
+"Městská část": "Brno-střed",
+"Kapacita lůžek (přesná)": null,
+"Zdroj kapacity": "",
+"Kapacita lůžek – pásmo ČSÚ": "101 až 200",
+"Počet pokojů – pásmo ČSÚ": "51 až 100",
+"Kapacita pro součty (odhad)": 150,
+"Telefon": "+420542106010;+420603888789",
+"E-mail": "info@grandezzahotel.cz",
+"Web": "https://www.grandezzahotel.com/",
+"Zdroje": "ČSÚ HUZ, OSM",
+"Další názvy": "",
+"Poznámka": ""
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.609704,
+49.192428
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 183,
+"Název": "Hotel Omega",
+"Druh zařízení": "hotel ***",
+"Adresa": "Křídlovická 333/19b, 60300 Brno",
+"Městská část": "Brno-střed",
+"Kapacita lůžek (přesná)": null,
+"Zdroj kapacity": "",
+"Kapacita lůžek – pásmo ČSÚ": "21 až 50",
+"Počet pokojů – pásmo ČSÚ": "11 až 25",
+"Kapacita pro součty (odhad)": 35,
+"Telefon": "",
+"E-mail": "",
+"Web": "",
+"Zdroje": "ČSÚ HUZ, OSM",
+"Další názvy": "",
+"Poznámka": ""
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.598994,
+49.18822
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 184,
+"Název": "Hotel Passage",
+"Druh zařízení": "hotel ****",
+"Adresa": "Lidická 702/23, 60200 Brno",
+"Městská část": "Brno-střed",
+"Kapacita lůžek (přesná)": null,
+"Zdroj kapacity": "",
+"Kapacita lůžek – pásmo ČSÚ": "201 a více",
+"Počet pokojů – pásmo ČSÚ": "101 a více",
+"Kapacita pro součty (odhad)": 250,
+"Telefon": "",
+"E-mail": "",
+"Web": "https://www.hotelpassage.eu/en/",
+"Zdroje": "ČSÚ HUZ, OSM",
+"Další názvy": "",
+"Poznámka": ""
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.606956,
+49.202126
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 185,
+"Název": "Hotel Pegas",
+"Druh zařízení": "hotel ****",
+"Adresa": "Jakubská 120/4, 60200 Brno",
+"Městská část": "Brno-střed",
+"Kapacita lůžek (přesná)": null,
+"Zdroj kapacity": "",
+"Kapacita lůžek – pásmo ČSÚ": "21 až 50",
+"Počet pokojů – pásmo ČSÚ": "11 až 25",
+"Kapacita pro součty (odhad)": 35,
+"Telefon": "",
+"E-mail": "",
+"Web": "https://hotelpegas.com",
+"Zdroje": "ČSÚ HUZ, OSM",
+"Další názvy": "",
+"Poznámka": ""
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.607239,
+49.196141
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 186,
+"Název": "Hotel Pyramida",
+"Druh zařízení": "hotel **",
+"Adresa": "Zahradnická 298/19, 60300 Brno",
+"Městská část": "Brno-střed",
+"Kapacita lůžek (přesná)": null,
+"Zdroj kapacity": "",
+"Kapacita lůžek – pásmo ČSÚ": "21 až 50",
+"Počet pokojů – pásmo ČSÚ": "11 až 25",
+"Kapacita pro součty (odhad)": 35,
+"Telefon": "",
+"E-mail": "",
+"Web": "https://www.goodnite.cz/",
+"Zdroje": "ČSÚ HUZ, OSM",
+"Další názvy": "Hotel Riverside",
+"Poznámka": ""
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.598175,
+49.186694
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 187,
+"Název": "Hotel Royal Ricc",
+"Druh zařízení": "hotel ****",
+"Adresa": "Starobrněnská 338/10, 60200 Brno",
+"Městská část": "Brno-střed",
+"Kapacita lůžek (přesná)": null,
+"Zdroj kapacity": "",
+"Kapacita lůžek – pásmo ČSÚ": "51 až 100",
+"Počet pokojů – pásmo ČSÚ": "26 až 50",
+"Kapacita pro součty (odhad)": 75,
+"Telefon": "+420 542 219 262",
+"E-mail": "",
+"Web": "https://www.royalricc.cz/",
+"Zdroje": "ČSÚ HUZ, OSM",
+"Další názvy": "",
+"Poznámka": "hvězdy: 4"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.607151,
+49.192676
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 188,
+"Název": "Hotel Sharingham",
+"Druh zařízení": "hotel ***",
+"Adresa": "Vídeňská 223/1, 63900 Brno",
+"Městská část": "Brno-střed",
+"Kapacita lůžek (přesná)": null,
+"Zdroj kapacity": "",
+"Kapacita lůžek – pásmo ČSÚ": "51 až 100",
+"Počet pokojů – pásmo ČSÚ": "11 až 25",
+"Kapacita pro součty (odhad)": 75,
+"Telefon": "+420 539 049 111",
+"E-mail": "",
+"Web": "https://www.sharingham.cz/",
+"Zdroje": "ČSÚ HUZ, OSM",
+"Další názvy": "",
+"Poznámka": "hvězdy: 3"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.595468,
+49.186113
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 189,
+"Název": "Hotel Slavia",
+"Druh zařízení": "hotel ****",
+"Adresa": "Solniční 243/15, 60200 Brno",
+"Městská část": "Brno-střed",
+"Kapacita lůžek (přesná)": null,
+"Zdroj kapacity": "",
+"Kapacita lůžek – pásmo ČSÚ": "101 až 200",
+"Počet pokojů – pásmo ČSÚ": "51 až 100",
+"Kapacita pro součty (odhad)": 150,
+"Telefon": "+420 542 321 249",
+"E-mail": "",
+"Web": "https://www.slaviabrno.cz/",
+"Zdroje": "ČSÚ HUZ, OSM",
+"Další názvy": "",
+"Poznámka": "hvězdy: 4"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.604899,
+49.196366
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 190,
+"Název": "Hotel Voro",
+"Druh zařízení": "hotel",
+"Adresa": "Křížkovského 488/49, 60300 Brno",
+"Městská část": "Brno-střed",
+"Kapacita lůžek (přesná)": null,
+"Zdroj kapacity": "",
+"Kapacita lůžek – pásmo ČSÚ": "",
+"Počet pokojů – pásmo ČSÚ": "",
+"Kapacita pro součty (odhad)": null,
+"Telefon": "420 543 142 035",
+"E-mail": "rezervace.voro@orea.cz",
+"Web": "https://www.orea.cz/hotel-voro",
+"Zdroje": "OSM",
+"Další názvy": "",
+"Poznámka": "pokojů (OSM): 110"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.583483,
+49.184825
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 191,
+"Název": "IVU Centrum Astorka",
+"Druh zařízení": "ostatní HUZ",
+"Adresa": "Novobranská 691/3, 60200 Brno",
+"Městská část": "Brno-střed",
+"Kapacita lůžek (přesná)": null,
+"Zdroj kapacity": "",
+"Kapacita lůžek – pásmo ČSÚ": "101 až 200",
+"Počet pokojů – pásmo ČSÚ": "51 až 100",
+"Kapacita pro součty (odhad)": 150,
+"Telefon": "",
+"E-mail": "",
+"Web": "",
+"Zdroje": "ČSÚ HUZ",
+"Další názvy": "",
+"Poznámka": ""
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.613233,
+49.194774
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 192,
+"Název": "Industrial Lofts Centrum",
+"Druh zařízení": "apartmány",
+"Adresa": "Cejl 858/7, 60200 Brno",
+"Městská část": "Brno-střed",
+"Kapacita lůžek (přesná)": null,
+"Zdroj kapacity": "",
+"Kapacita lůžek – pásmo ČSÚ": "21 až 50",
+"Počet pokojů – pásmo ČSÚ": "11 až 25",
+"Kapacita pro součty (odhad)": 35,
+"Telefon": "",
+"E-mail": "",
+"Web": "",
+"Zdroje": "ČSÚ HUZ",
+"Další názvy": "",
+"Poznámka": ""
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.616272,
+49.197481
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 193,
+"Název": "Internesto Apartments Downtown A Špilberk",
+"Druh zařízení": "penzion",
+"Adresa": "Veselá 164/14, 60200 Brno",
+"Městská část": "Brno-střed",
+"Kapacita lůžek (přesná)": 30,
+"Zdroj kapacity": "OSM",
+"Kapacita lůžek – pásmo ČSÚ": "51 až 100",
+"Počet pokojů – pásmo ČSÚ": "11 až 25",
+"Kapacita pro součty (odhad)": 75,
+"Telefon": "+420 605 287 127",
+"E-mail": "",
+"Web": "https://www.internesto.com/room/34",
+"Zdroje": "ČSÚ HUZ, OSM",
+"Další názvy": "internesto.com",
+"Poznámka": "rozpor: OSM uvádí 30 lůžek, ČSÚ pásmo 51 až 100 (pro součet použito pásmo ČSÚ)"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.606212,
+49.195638
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 194,
+"Název": "Internesto Brno Hub",
+"Druh zařízení": "penzion",
+"Adresa": "Vlhká 948/24, 60200 Brno",
+"Městská část": "Brno-střed",
+"Kapacita lůžek (přesná)": null,
+"Zdroj kapacity": "",
+"Kapacita lůžek – pásmo ČSÚ": "",
+"Počet pokojů – pásmo ČSÚ": "",
+"Kapacita pro součty (odhad)": null,
+"Telefon": "",
+"E-mail": "",
+"Web": "",
+"Zdroje": "OSM",
+"Další názvy": "",
+"Poznámka": ""
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.617827,
+49.194476
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 195,
+"Název": "Internát Tučkova",
+"Druh zařízení": "kolej / domov mládeže / internát",
+"Adresa": "Tučkova 964/23, 60200 Brno",
+"Městská část": "Brno-střed",
+"Kapacita lůžek (přesná)": null,
+"Zdroj kapacity": "",
+"Kapacita lůžek – pásmo ČSÚ": "201 a více",
+"Počet pokojů – pásmo ČSÚ": "101 a více",
+"Kapacita pro součty (odhad)": 250,
+"Telefon": "",
+"E-mail": "",
+"Web": "",
+"Zdroje": "ČSÚ HUZ",
+"Další názvy": "",
+"Poznámka": ""
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.597007,
+49.208054
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 196,
+"Název": "John Galt",
+"Druh zařízení": "hostel",
+"Adresa": "Novobranská 550/4, 60200 Brno",
+"Městská část": "Brno-střed",
+"Kapacita lůžek (přesná)": null,
+"Zdroj kapacity": "",
+"Kapacita lůžek – pásmo ČSÚ": "",
+"Počet pokojů – pásmo ČSÚ": "",
+"Kapacita pro součty (odhad)": null,
+"Telefon": "",
+"E-mail": "",
+"Web": "",
+"Zdroje": "OSM",
+"Další názvy": "",
+"Poznámka": ""
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.612719,
+49.194529
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 197,
+"Název": "Klafé Bed and Breakfast",
+"Druh zařízení": "penzion",
+"Adresa": "Klácelova 281/1a, 60200 Brno",
+"Městská část": "Brno-střed",
+"Kapacita lůžek (přesná)": null,
+"Zdroj kapacity": "",
+"Kapacita lůžek – pásmo ČSÚ": "",
+"Počet pokojů – pásmo ČSÚ": "",
+"Kapacita pro součty (odhad)": null,
+"Telefon": "",
+"E-mail": "",
+"Web": "",
+"Zdroje": "OSM",
+"Další názvy": "",
+"Poznámka": ""
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.58298,
+49.200769
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 198,
+"Název": "Koleje Klácelova (MU)",
+"Druh zařízení": "vysokoškolská kolej",
+"Adresa": "Klácelova 282/2, 60200 Brno",
+"Městská část": "Brno-střed",
+"Kapacita lůžek (přesná)": 313,
+"Zdroj kapacity": "web skm.muni.cz",
+"Kapacita lůžek – pásmo ČSÚ": "",
+"Počet pokojů – pásmo ČSÚ": "",
+"Kapacita pro součty (odhad)": 313,
+"Telefon": "",
+"E-mail": "",
+"Web": "",
+"Zdroje": "web skm.muni.cz, OSM",
+"Další názvy": "Vysokoškolské koleje Klácelova",
+"Poznámka": ""
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.582528,
+49.200943
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 199,
+"Název": "Koleje Veveří (MU)",
+"Druh zařízení": "vysokoškolská kolej",
+"Adresa": "Veveří 471/29, 60200 Brno",
+"Městská část": "Brno-střed",
+"Kapacita lůžek (přesná)": 74,
+"Zdroj kapacity": "web skm.muni.cz",
+"Kapacita lůžek – pásmo ČSÚ": "",
+"Počet pokojů – pásmo ČSÚ": "",
+"Kapacita pro součty (odhad)": 74,
+"Telefon": "",
+"E-mail": "koleje.veveri@skm.muni.cz",
+"Web": "https://www.skm.muni.cz/ubytovani/koleje-muni/koleje-veveri",
+"Zdroje": "web skm.muni.cz, OSM",
+"Další názvy": "Vysokoškolské koleje Veveří",
+"Poznámka": ""
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.599835,
+49.200897
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 200,
+"Název": "Koleje nám. Míru (MU)",
+"Druh zařízení": "vysokoškolská kolej",
+"Adresa": "náměstí Míru 376/4, 60200 Brno",
+"Městská část": "Brno-střed",
+"Kapacita lůžek (přesná)": 248,
+"Zdroj kapacity": "web skm.muni.cz",
+"Kapacita lůžek – pásmo ČSÚ": "",
+"Počet pokojů – pásmo ČSÚ": "",
+"Kapacita pro součty (odhad)": 248,
+"Telefon": "549 492 738",
+"E-mail": "koleje.nam.miru@skm.muni.cz",
+"Web": "",
+"Zdroje": "web skm.muni.cz, OSM",
+"Další názvy": "Vysokoškolské koleje nám. Míru",
+"Poznámka": ""
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.580861,
+49.20227
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 201,
+"Název": "Masarykova N°30",
+"Druh zařízení": "ostatní HUZ",
+"Adresa": "Kapucínské náměstí 307/15, 60200 Brno",
+"Městská část": "Brno-střed",
+"Kapacita lůžek (přesná)": null,
+"Zdroj kapacity": "",
+"Kapacita lůžek – pásmo ČSÚ": "21 až 50",
+"Počet pokojů – pásmo ČSÚ": "11 až 25",
+"Kapacita pro součty (odhad)": 35,
+"Telefon": "",
+"E-mail": "",
+"Web": "",
+"Zdroje": "ČSÚ HUZ",
+"Další názvy": "",
+"Poznámka": ""
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.610389,
+49.191747
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 202,
+"Název": "Masarykův Studentský Domov",
+"Druh zařízení": "kolej / domov mládeže / internát",
+"Adresa": "Cihlářská 604/21, 60200 Brno",
+"Městská část": "Brno-střed",
+"Kapacita lůžek (přesná)": null,
+"Zdroj kapacity": "",
+"Kapacita lůžek – pásmo ČSÚ": "101 až 200",
+"Počet pokojů – pásmo ČSÚ": "26 až 50",
+"Kapacita pro součty (odhad)": 150,
+"Telefon": "",
+"E-mail": "",
+"Web": "",
+"Zdroje": "ČSÚ HUZ",
+"Další názvy": "",
+"Poznámka": ""
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.602916,
+49.204689
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 203,
+"Název": "Morávka",
+"Druh zařízení": "hotel",
+"Adresa": "Bidláky 781/2, 63900 Brno",
+"Městská část": "Brno-střed",
+"Kapacita lůžek (přesná)": null,
+"Zdroj kapacity": "",
+"Kapacita lůžek – pásmo ČSÚ": "",
+"Počet pokojů – pásmo ČSÚ": "",
+"Kapacita pro součty (odhad)": null,
+"Telefon": "",
+"E-mail": "",
+"Web": "",
+"Zdroje": "OSM",
+"Další názvy": "",
+"Poznámka": ""
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.604205,
+49.176152
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 204,
+"Název": "NSL lidé s.r.o.",
+"Druh zařízení": "ubytovna",
+"Adresa": "Cejl 82/58, 60200 Brno",
+"Městská část": "Brno-střed",
+"Kapacita lůžek (přesná)": null,
+"Zdroj kapacity": "",
+"Kapacita lůžek – pásmo ČSÚ": "",
+"Počet pokojů – pásmo ČSÚ": "",
+"Kapacita pro součty (odhad)": null,
+"Telefon": "603 498 994",
+"E-mail": "",
+"Web": "",
+"Zdroje": "katalog zivefirmy.cz",
+"Další názvy": "",
+"Poznámka": ""
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.623599,
+49.198973
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 205,
+"Název": "Nika Centrum",
+"Druh zařízení": "hotel ***",
+"Adresa": "Lipová 449/24, 60200 Brno",
+"Městská část": "Brno-střed",
+"Kapacita lůžek (přesná)": null,
+"Zdroj kapacity": "",
+"Kapacita lůžek – pásmo ČSÚ": "21 až 50",
+"Počet pokojů – pásmo ČSÚ": "11 až 25",
+"Kapacita pro součty (odhad)": 35,
+"Telefon": "",
+"E-mail": "",
+"Web": "",
+"Zdroje": "ČSÚ HUZ",
+"Další názvy": "",
+"Poznámka": ""
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.577029,
+49.194742
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 206,
+"Název": "Noclehárna – Centrum sociálních služeb Josefa Korbela (Armáda spásy)",
+"Druh zařízení": "noclehárna (sociální služba)",
+"Adresa": "Mlýnská 316/25, 60200 Brno",
+"Městská část": "Brno-střed",
+"Kapacita lůžek (přesná)": 42,
+"Zdroj kapacity": "Analýza ETHOS 2025",
+"Kapacita lůžek – pásmo ČSÚ": "",
+"Počet pokojů – pásmo ČSÚ": "",
+"Kapacita pro součty (odhad)": 42,
+"Telefon": "",
+"E-mail": "",
+"Web": "",
+"Zdroje": "Analýza ETHOS 2025",
+"Další názvy": "",
+"Poznámka": ""
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.618677,
+49.190228
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 207,
+"Název": "Noclehárna – Dům sociální prevence (Centrum sociálních služeb, p. o.)",
+"Druh zařízení": "noclehárna (sociální služba)",
+"Adresa": "Podnásepní 384/20, 60200 Brno",
+"Městská část": "Brno-střed",
+"Kapacita lůžek (přesná)": 50,
+"Zdroj kapacity": "Analýza ETHOS 2025",
+"Kapacita lůžek – pásmo ČSÚ": "",
+"Počet pokojů – pásmo ČSÚ": "",
+"Kapacita pro součty (odhad)": 50,
+"Telefon": "",
+"E-mail": "",
+"Web": "",
+"Zdroje": "Analýza ETHOS 2025",
+"Další názvy": "",
+"Poznámka": ""
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.624371,
+49.193719
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 208,
+"Název": "Noclehárna – Městské středisko krizové sociální pomoci (Centrum sociálních služeb, p. o.)",
+"Druh zařízení": "noclehárna (sociální služba)",
+"Adresa": "Masná 134/3b, 60200 Brno",
+"Městská část": "Brno-střed",
+"Kapacita lůžek (přesná)": 50,
+"Zdroj kapacity": "Analýza ETHOS 2025",
+"Kapacita lůžek – pásmo ČSÚ": "",
+"Počet pokojů – pásmo ČSÚ": "",
+"Kapacita pro součty (odhad)": 50,
+"Telefon": "",
+"E-mail": "",
+"Web": "",
+"Zdroje": "Analýza ETHOS 2025",
+"Další názvy": "",
+"Poznámka": ""
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.626337,
+49.189054
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 209,
+"Název": "Národní Centrum Ošetřovatelství NZO",
+"Druh zařízení": "ostatní HUZ",
+"Adresa": "Vinařská 965/6, 60300 Brno",
+"Městská část": "Brno-střed",
+"Kapacita lůžek (přesná)": null,
+"Zdroj kapacity": "",
+"Kapacita lůžek – pásmo ČSÚ": "201 a více",
+"Počet pokojů – pásmo ČSÚ": "101 a více",
+"Kapacita pro součty (odhad)": 250,
+"Telefon": "543 559 151",
+"E-mail": "",
+"Web": "www.nconzo.cz",
+"Zdroje": "ČSÚ HUZ, katalog zivefirmy.cz",
+"Další názvy": "Národní centrum ošetřovatelství a nelékařských zdravotnických oborů",
+"Poznámka": ""
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.583588,
+49.191903
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 210,
+"Název": "Orea Congress Hotel Brno",
+"Druh zařízení": "hotel ****",
+"Adresa": "Křížkovského 458/47, 60300 Brno",
+"Městská část": "Brno-střed",
+"Kapacita lůžek (přesná)": null,
+"Zdroj kapacity": "",
+"Kapacita lůžek – pásmo ČSÚ": "201 a více",
+"Počet pokojů – pásmo ČSÚ": "101 a více",
+"Kapacita pro součty (odhad)": 250,
+"Telefon": "",
+"E-mail": "",
+"Web": "",
+"Zdroje": "ČSÚ HUZ, OSM",
+"Další názvy": "",
+"Poznámka": "hvězdy: 4"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.585379,
+49.185748
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 211,
+"Název": "Ossko, s.r.o.",
+"Druh zařízení": "hotel",
+"Adresa": "Hlinky 134/66, 60300 Brno",
+"Městská část": "Brno-střed",
+"Kapacita lůžek (přesná)": null,
+"Zdroj kapacity": "",
+"Kapacita lůžek – pásmo ČSÚ": "",
+"Počet pokojů – pásmo ČSÚ": "",
+"Kapacita pro součty (odhad)": null,
+"Telefon": "603 513 167",
+"E-mail": "",
+"Web": "",
+"Zdroje": "OSM",
+"Další názvy": "",
+"Poznámka": ""
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.584861,
+49.189839
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 212,
+"Název": "Pension U Heligonky",
+"Druh zařízení": "penzion",
+"Adresa": "Radlas 94/5, 60200 Brno",
+"Městská část": "Brno-střed",
+"Kapacita lůžek (přesná)": null,
+"Zdroj kapacity": "",
+"Kapacita lůžek – pásmo ČSÚ": "21 až 50",
+"Počet pokojů – pásmo ČSÚ": "11 až 25",
+"Kapacita pro součty (odhad)": 35,
+"Telefon": "+420 545 214 918",
+"E-mail": "info@uheligonky.cz",
+"Web": "https://www.uheligonky.cz/",
+"Zdroje": "ČSÚ HUZ, OSM",
+"Další názvy": "",
+"Poznámka": ""
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.624658,
+49.197948
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 213,
+"Název": "Penzion Dvořákova",
+"Druh zařízení": "penzion",
+"Adresa": "Dvořákova 24/1, 60200 Brno",
+"Městská část": "Brno-střed",
+"Kapacita lůžek (přesná)": null,
+"Zdroj kapacity": "",
+"Kapacita lůžek – pásmo ČSÚ": "21 až 50",
+"Počet pokojů – pásmo ČSÚ": "11 až 25",
+"Kapacita pro součty (odhad)": 35,
+"Telefon": "",
+"E-mail": "",
+"Web": "https://www.penziondvorakova.cz/",
+"Zdroje": "ČSÚ HUZ, OSM",
+"Další názvy": "Penzion Na Dvořákové",
+"Poznámka": ""
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.609838,
+49.195922
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 214,
+"Název": "Penzion Integrity",
+"Druh zařízení": "penzion",
+"Adresa": "Hlinky 50/128, 60300 Brno",
+"Městská část": "Brno-střed",
+"Kapacita lůžek (přesná)": null,
+"Zdroj kapacity": "",
+"Kapacita lůžek – pásmo ČSÚ": "21 až 50",
+"Počet pokojů – pásmo ČSÚ": "11 až 25",
+"Kapacita pro součty (odhad)": 35,
+"Telefon": "",
+"E-mail": "",
+"Web": "",
+"Zdroje": "ČSÚ HUZ, OSM",
+"Další názvy": "",
+"Poznámka": ""
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.577961,
+49.191331
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 215,
+"Název": "Penzion Locanda",
+"Druh zařízení": "penzion",
+"Adresa": "Hlinky 36/94, 60300 Brno",
+"Městská část": "Brno-střed",
+"Kapacita lůžek (přesná)": null,
+"Zdroj kapacity": "",
+"Kapacita lůžek – pásmo ČSÚ": "20 a méně",
+"Počet pokojů – pásmo ČSÚ": "10 a méně",
+"Kapacita pro součty (odhad)": 12,
+"Telefon": "",
+"E-mail": "",
+"Web": "",
+"Zdroje": "ČSÚ HUZ, OSM",
+"Další názvy": "",
+"Poznámka": ""
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.582299,
+49.190248
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 216,
+"Název": "Penzion Placzek",
+"Druh zařízení": "penzion",
+"Adresa": "Minoritská 470/4, 60200 Brno",
+"Městská část": "Brno-střed",
+"Kapacita lůžek (přesná)": null,
+"Zdroj kapacity": "",
+"Kapacita lůžek – pásmo ČSÚ": "",
+"Počet pokojů – pásmo ČSÚ": "",
+"Kapacita pro součty (odhad)": null,
+"Telefon": "+420 602 205 555",
+"E-mail": "penzion@penzionplaczek.cz",
+"Web": "http://www.penzionplaczek.cz/",
+"Zdroje": "OSM",
+"Další názvy": "",
+"Poznámka": ""
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.610717,
+49.19405
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 217,
+"Název": "Penzion Zahrada CČSH",
+"Druh zařízení": "penzion",
+"Adresa": "Lipová 166/26, 60200 Brno",
+"Městská část": "Brno-střed",
+"Kapacita lůžek (přesná)": null,
+"Zdroj kapacity": "",
+"Kapacita lůžek – pásmo ČSÚ": "21 až 50",
+"Počet pokojů – pásmo ČSÚ": "11 až 25",
+"Kapacita pro součty (odhad)": 35,
+"Telefon": "",
+"E-mail": "",
+"Web": "",
+"Zdroje": "ČSÚ HUZ, OSM",
+"Další názvy": "Zahrada",
+"Poznámka": ""
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.576534,
+49.194034
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 218,
+"Název": "Penzion na Starém Brně",
+"Druh zařízení": "penzion",
+"Adresa": "Mendlovo náměstí 907/1a, 60300 Brno",
+"Městská část": "Brno-střed",
+"Kapacita lůžek (přesná)": null,
+"Zdroj kapacity": "",
+"Kapacita lůžek – pásmo ČSÚ": "",
+"Počet pokojů – pásmo ČSÚ": "",
+"Kapacita pro součty (odhad)": null,
+"Telefon": "+420 543 247 872",
+"E-mail": "",
+"Web": "https://www.penzion-brno.com/",
+"Zdroje": "OSM",
+"Další názvy": "",
+"Poznámka": ""
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.594268,
+49.192286
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 219,
+"Název": "Quality Hotel Brno Exhibition Centre",
+"Druh zařízení": "hotel ****",
+"Adresa": "Křížkovského 496/20, 60300 Brno",
+"Městská část": "Brno-střed",
+"Kapacita lůžek (přesná)": null,
+"Zdroj kapacity": "",
+"Kapacita lůžek – pásmo ČSÚ": "201 a více",
+"Počet pokojů – pásmo ČSÚ": "101 a více",
+"Kapacita pro součty (odhad)": 250,
+"Telefon": "420 543 122 111",
+"E-mail": "reception.qbex@q-hotels.cz",
+"Web": "https://www.qualityhotelbrnoexhibitioncentre.com/",
+"Zdroje": "ČSÚ HUZ, OSM",
+"Další názvy": "",
+"Poznámka": "pokojů (OSM): 200; hvězdy: 4; pokojů (OSM): 200"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.58054,
+49.184397
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 220,
+"Název": "SVOMI-TRADING s.r.o.",
+"Druh zařízení": "ubytovna",
+"Adresa": "Křenová 292/12, 60200 Brno",
+"Městská část": "Brno-střed",
+"Kapacita lůžek (přesná)": null,
+"Zdroj kapacity": "",
+"Kapacita lůžek – pásmo ČSÚ": "",
+"Počet pokojů – pásmo ČSÚ": "",
+"Kapacita pro součty (odhad)": null,
+"Telefon": "777 945 625; 602 718 599",
+"E-mail": "",
+"Web": "www.svomi-ubytovani.cz",
+"Zdroje": "katalog zivefirmy.cz",
+"Další názvy": "UBYTOVNA ABC",
+"Poznámka": ""
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.616085,
+49.191606
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 221,
+"Název": "Satyam Pension & Restaurant",
+"Druh zařízení": "penzion",
+"Adresa": "Křížkovského 300/33, 60300 Brno",
+"Městská část": "Brno-střed",
+"Kapacita lůžek (přesná)": null,
+"Zdroj kapacity": "",
+"Kapacita lůžek – pásmo ČSÚ": "20 a méně",
+"Počet pokojů – pásmo ČSÚ": "10 a méně",
+"Kapacita pro součty (odhad)": 12,
+"Telefon": "+420 530 334 330",
+"E-mail": "",
+"Web": "https://goodnite.cz/stay/expo-dream-guesthouse-brno",
+"Zdroje": "ČSÚ HUZ, OSM",
+"Další názvy": "Expo Dream",
+"Poznámka": ""
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.586691,
+49.186923
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 222,
+"Název": "Starobrněnská ubytovna",
+"Druh zařízení": "hostel",
+"Adresa": "Hybešova 437/46, 60200 Brno",
+"Městská část": "Brno-střed",
+"Kapacita lůžek (přesná)": null,
+"Zdroj kapacity": "",
+"Kapacita lůžek – pásmo ČSÚ": "",
+"Počet pokojů – pásmo ČSÚ": "",
+"Kapacita pro součty (odhad)": null,
+"Telefon": "",
+"E-mail": "",
+"Web": "",
+"Zdroje": "OSM",
+"Další názvy": "",
+"Poznámka": ""
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.599218,
+49.189269
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 223,
+"Název": "Ubytovna Brno",
+"Druh zařízení": "hostel",
+"Adresa": "Horní 169/19, 63900 Brno",
+"Městská část": "Brno-střed",
+"Kapacita lůžek (přesná)": null,
+"Zdroj kapacity": "",
+"Kapacita lůžek – pásmo ČSÚ": "",
+"Počet pokojů – pásmo ČSÚ": "",
+"Kapacita pro součty (odhad)": null,
+"Telefon": "543 555 100",
+"E-mail": "",
+"Web": "https://www.ubytovnabrno.cz",
+"Zdroje": "OSM, katalog zivefirmy.cz",
+"Další názvy": "HOTEL BRNO A UBYTOVNA",
+"Poznámka": ""
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.592356,
+49.175263
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 224,
+"Název": "Ubytovna Havlenova",
+"Druh zařízení": "ubytovna (dlouhodobé ubytování)",
+"Adresa": "Havlenova 54/16, 63900 Brno",
+"Městská část": "Brno-střed",
+"Kapacita lůžek (přesná)": 122,
+"Zdroj kapacity": "Analýza ETHOS 2025",
+"Kapacita lůžek – pásmo ČSÚ": "",
+"Počet pokojů – pásmo ČSÚ": "",
+"Kapacita pro součty (odhad)": 122,
+"Telefon": "533 432 111",
+"E-mail": "",
+"Web": "www.imos-facility.cz",
+"Zdroje": "Analýza ETHOS 2025, katalog zivefirmy.cz",
+"Další názvy": "",
+"Poznámka": ""
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.596778,
+49.180197
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 225,
+"Název": "Ubytovna Moravan",
+"Druh zařízení": "ubytovna (dlouhodobé ubytování)",
+"Adresa": "Podnásepní 375/1, 60200 Brno",
+"Městská část": "Brno-střed",
+"Kapacita lůžek (přesná)": 70,
+"Zdroj kapacity": "Analýza ETHOS 2025",
+"Kapacita lůžek – pásmo ČSÚ": "",
+"Počet pokojů – pásmo ČSÚ": "",
+"Kapacita pro součty (odhad)": 70,
+"Telefon": "604 507 030",
+"E-mail": "",
+"Web": "",
+"Zdroje": "Analýza ETHOS 2025, OSM, katalog zivefirmy.cz",
+"Další názvy": "",
+"Poznámka": ""
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.624552,
+49.193891
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 226,
+"Název": "Ubytovna POHODA",
+"Druh zařízení": "ubytovna (dlouhodobé ubytování)",
+"Adresa": "Cejl 837/10a, 60200 Brno",
+"Městská část": "Brno-střed",
+"Kapacita lůžek (přesná)": 100,
+"Zdroj kapacity": "Analýza ETHOS 2025",
+"Kapacita lůžek – pásmo ČSÚ": "",
+"Počet pokojů – pásmo ČSÚ": "",
+"Kapacita pro součty (odhad)": 100,
+"Telefon": "",
+"E-mail": "",
+"Web": "",
+"Zdroje": "Analýza ETHOS 2025, OSM",
+"Další názvy": "",
+"Poznámka": ""
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.618056,
+49.195711
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 227,
+"Název": "Ubytovna Radlas",
+"Druh zařízení": "ubytovna (dlouhodobé ubytování)",
+"Adresa": "Radlas 905/5b, 60200 Brno",
+"Městská část": "Brno-střed",
+"Kapacita lůžek (přesná)": 40,
+"Zdroj kapacity": "Analýza ETHOS 2025",
+"Kapacita lůžek – pásmo ČSÚ": "",
+"Počet pokojů – pásmo ČSÚ": "",
+"Kapacita pro součty (odhad)": 40,
+"Telefon": "",
+"E-mail": "",
+"Web": "",
+"Zdroje": "Analýza ETHOS 2025, OSM",
+"Další názvy": "Radlas.cz ubytovna",
+"Poznámka": ""
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.624394,
+49.198146
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 228,
+"Název": "Ubytovny Brno",
+"Druh zařízení": "ubytovna (dlouhodobé ubytování)",
+"Adresa": "Podnásepní 377/4, 60200 Brno",
+"Městská část": "Brno-střed",
+"Kapacita lůžek (přesná)": null,
+"Zdroj kapacity": "",
+"Kapacita lůžek – pásmo ČSÚ": "",
+"Počet pokojů – pásmo ČSÚ": "",
+"Kapacita pro součty (odhad)": null,
+"Telefon": "",
+"E-mail": "",
+"Web": "",
+"Zdroje": "Analýza ETHOS 2025",
+"Další názvy": "",
+"Poznámka": ""
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.622768,
+49.194264
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 229,
+"Název": "VV Hotel Garni",
+"Druh zařízení": "hotel garni",
+"Adresa": "Mlýnská 495/8A, 60200 Brno",
+"Městská část": "Brno-střed",
+"Kapacita lůžek (přesná)": null,
+"Zdroj kapacity": "",
+"Kapacita lůžek – pásmo ČSÚ": "20 a méně",
+"Počet pokojů – pásmo ČSÚ": "10 a méně",
+"Kapacita pro součty (odhad)": 12,
+"Telefon": "",
+"E-mail": "",
+"Web": "",
+"Zdroje": "ČSÚ HUZ",
+"Další názvy": "",
+"Poznámka": ""
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.616043,
+49.190813
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 230,
+"Název": "VŠ Koleje Tvrdého",
+"Druh zařízení": "vysokoškolská kolej",
+"Adresa": "Tvrdého 501/5, 60200 Brno",
+"Městská část": "Brno-střed",
+"Kapacita lůžek (přesná)": 298,
+"Zdroj kapacity": "web skm.muni.cz",
+"Kapacita lůžek – pásmo ČSÚ": "201 a více",
+"Počet pokojů – pásmo ČSÚ": "101 a více",
+"Kapacita pro součty (odhad)": 298,
+"Telefon": "549 492 722",
+"E-mail": "koleje.tvrdeho@skm.muni.cz",
+"Web": "",
+"Zdroje": "ČSÚ HUZ, web skm.muni.cz, OSM",
+"Další názvy": "Koleje Tvrdého (MU) | Vysokoškolské koleje Tvrdého",
+"Poznámka": ""
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.593407,
+49.196897
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 231,
+"Název": "VŠ Koleje Vinařská",
+"Druh zařízení": "vysokoškolská kolej",
+"Adresa": "Vinařská 499/5, 60300 Brno",
+"Městská část": "Brno-střed",
+"Kapacita lůžek (přesná)": 1233,
+"Zdroj kapacity": "web skm.muni.cz",
+"Kapacita lůžek – pásmo ČSÚ": "201 a více",
+"Počet pokojů – pásmo ČSÚ": "101 a více",
+"Kapacita pro součty (odhad)": 1233,
+"Telefon": "549 492 711",
+"E-mail": "koleje.vinarska@skm.muni.cz",
+"Web": "https://www.skm.muni.cz/kolej/vinarska",
+"Zdroje": "ČSÚ HUZ, web skm.muni.cz, OSM",
+"Další názvy": "Koleje Vinařská (MU) | Vysokoškolské koleje Vinařská, Masarykova univerzita",
+"Poznámka": ""
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.581557,
+49.192132
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 232,
+"Název": "Wake Up Hostel",
+"Druh zařízení": "hostel",
+"Adresa": "Křenová 290/8, 60200 Brno",
+"Městská část": "Brno-střed",
+"Kapacita lůžek (přesná)": null,
+"Zdroj kapacity": "",
+"Kapacita lůžek – pásmo ČSÚ": "21 až 50",
+"Počet pokojů – pásmo ČSÚ": "10 a méně",
+"Kapacita pro součty (odhad)": 35,
+"Telefon": "604702199",
+"E-mail": "",
+"Web": "https://www.wakeuphostel.cz/",
+"Zdroje": "ČSÚ HUZ, OSM",
+"Další názvy": "Wake Up Wellness Hostel",
+"Poznámka": ""
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.615688,
+49.191475
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 233,
+"Název": "Penzion U Elišky",
+"Druh zařízení": "penzion",
+"Adresa": "Elišky Krásnohorské 753/51, 61800 Brno",
+"Městská část": "Brno-Černovice",
+"Kapacita lůžek (přesná)": null,
+"Zdroj kapacity": "",
+"Kapacita lůžek – pásmo ČSÚ": "20 a méně",
+"Počet pokojů – pásmo ČSÚ": "10 a méně",
+"Kapacita pro součty (odhad)": 12,
+"Telefon": "775 977 577",
+"E-mail": "",
+"Web": "www.penzionuelisky.cz",
+"Zdroje": "ČSÚ HUZ, katalog zivefirmy.cz",
+"Další názvy": "PENZION U ELIŠKY-UBYTOVNA JARDA",
+"Poznámka": ""
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.633595,
+49.1849
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 234,
+"Název": "Ubytovna Stella",
+"Druh zařízení": "hostel",
+"Adresa": "Tržní 144/5, 61800 Brno",
+"Městská část": "Brno-Černovice",
+"Kapacita lůžek (přesná)": null,
+"Zdroj kapacity": "",
+"Kapacita lůžek – pásmo ČSÚ": "",
+"Počet pokojů – pásmo ČSÚ": "",
+"Kapacita pro součty (odhad)": null,
+"Telefon": "",
+"E-mail": "",
+"Web": "",
+"Zdroje": "OSM",
+"Další názvy": "",
+"Poznámka": ""
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.630786,
+49.190424
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 235,
+"Název": "Ubytovna – Ekostavby Invest s.r.o.",
+"Druh zařízení": "ubytovna (dlouhodobé ubytování)",
+"Adresa": "U Svitavy 1077/2, 61800 Brno",
+"Městská část": "Brno-Černovice",
+"Kapacita lůžek (přesná)": 38,
+"Zdroj kapacity": "Analýza ETHOS 2025",
+"Kapacita lůžek – pásmo ČSÚ": "",
+"Počet pokojů – pásmo ČSÚ": "",
+"Kapacita pro součty (odhad)": 38,
+"Telefon": "",
+"E-mail": "",
+"Web": "",
+"Zdroje": "Analýza ETHOS 2025",
+"Další názvy": "",
+"Poznámka": ""
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.633762,
+49.17409
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 236,
+"Název": "Ubytovna Ječná",
+"Druh zařízení": "ubytovna (dlouhodobé ubytování)",
+"Adresa": "Ječná 1225/26, 62100 Brno",
+"Městská část": "Brno-Řečkovice a Mokrá Hora",
+"Kapacita lůžek (přesná)": 70,
+"Zdroj kapacity": "Analýza ETHOS 2025",
+"Kapacita lůžek – pásmo ČSÚ": "",
+"Počet pokojů – pásmo ČSÚ": "",
+"Kapacita pro součty (odhad)": 70,
+"Telefon": "549271298",
+"E-mail": "",
+"Web": "http://www.buildingcz.cz",
+"Zdroje": "Analýza ETHOS 2025, OSM",
+"Další názvy": "Building cz s.r.o. | Ubytovna",
+"Poznámka": ""
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.579699,
+49.242678
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 237,
+"Název": "Apartmán Brno",
+"Druh zařízení": "penzion",
+"Adresa": "Tábor 882/9, 61600 Brno",
+"Městská část": "Brno-Žabovřesky",
+"Kapacita lůžek (přesná)": 12,
+"Zdroj kapacity": "OSM",
+"Kapacita lůžek – pásmo ČSÚ": "",
+"Počet pokojů – pásmo ČSÚ": "",
+"Kapacita pro součty (odhad)": 12,
+"Telefon": "+420 778 753 136",
+"E-mail": "rezervace@1apartman-brno.cz",
+"Web": "http://www.1apartman-brno.cz/",
+"Zdroje": "OSM",
+"Další názvy": "",
+"Poznámka": "pokojů (OSM): 5; hvězdy: 3"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.587254,
+49.211054
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 238,
+"Název": "Hotel Kozák",
+"Druh zařízení": "hotel ****",
+"Adresa": "Horova 1622/30, 61600 Brno",
+"Městská část": "Brno-Žabovřesky",
+"Kapacita lůžek (přesná)": null,
+"Zdroj kapacity": "",
+"Kapacita lůžek – pásmo ČSÚ": "51 až 100",
+"Počet pokojů – pásmo ČSÚ": "11 až 25",
+"Kapacita pro součty (odhad)": 75,
+"Telefon": "",
+"E-mail": "",
+"Web": "",
+"Zdroje": "ČSÚ HUZ, OSM",
+"Další názvy": "",
+"Poznámka": ""
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.574318,
+49.213915
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 239,
+"Název": "Hotel Sono Centrum",
+"Druh zařízení": "hotel ****",
+"Adresa": "Veveří 3219/113, 61600 Brno",
+"Městská část": "Brno-Žabovřesky",
+"Kapacita lůžek (přesná)": null,
+"Zdroj kapacity": "",
+"Kapacita lůžek – pásmo ČSÚ": "51 až 100",
+"Počet pokojů – pásmo ČSÚ": "26 až 50",
+"Kapacita pro součty (odhad)": 75,
+"Telefon": "",
+"E-mail": "",
+"Web": "https://www.sono.cz/",
+"Zdroje": "ČSÚ HUZ, OSM",
+"Další názvy": "",
+"Poznámka": ""
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.58867,
+49.209531
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 240,
+"Název": "Kaunicovy Studentské Koleje",
+"Druh zařízení": "kolej / domov mládeže / internát",
+"Adresa": "Králova 643/45, 61600 Brno",
+"Městská část": "Brno-Žabovřesky",
+"Kapacita lůžek (přesná)": null,
+"Zdroj kapacity": "",
+"Kapacita lůžek – pásmo ČSÚ": "21 až 50",
+"Počet pokojů – pásmo ČSÚ": "11 až 25",
+"Kapacita pro součty (odhad)": 35,
+"Telefon": "",
+"E-mail": "",
+"Web": "",
+"Zdroje": "ČSÚ HUZ, OSM",
+"Další názvy": "Kounicovy koleje",
+"Poznámka": ""
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.582333,
+49.208185
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 241,
+"Název": "Lighthouse-apartmány v Žabinách",
+"Druh zařízení": "apartmány",
+"Adresa": "Královopolská 3285/139a, 61200 Brno",
+"Městská část": "Brno-Žabovřesky",
+"Kapacita lůžek (přesná)": null,
+"Zdroj kapacity": "",
+"Kapacita lůžek – pásmo ČSÚ": "",
+"Počet pokojů – pásmo ČSÚ": "",
+"Kapacita pro součty (odhad)": null,
+"Telefon": "",
+"E-mail": "",
+"Web": "",
+"Zdroje": "OSM",
+"Další názvy": "",
+"Poznámka": ""
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.581468,
+49.220731
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 242,
+"Název": "Pension Nicol",
+"Druh zařízení": "penzion",
+"Adresa": "Stránského 1283/14a, 61600 Brno",
+"Městská část": "Brno-Žabovřesky",
+"Kapacita lůžek (přesná)": null,
+"Zdroj kapacity": "",
+"Kapacita lůžek – pásmo ČSÚ": "",
+"Počet pokojů – pásmo ČSÚ": "",
+"Kapacita pro součty (odhad)": null,
+"Telefon": "",
+"E-mail": "",
+"Web": "",
+"Zdroje": "OSM",
+"Další názvy": "",
+"Poznámka": ""
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.569131,
+49.213646
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 243,
+"Název": "Penzion Černá",
+"Druh zařízení": "penzion",
+"Adresa": "Minská 261/23, 61600 Brno",
+"Městská část": "Brno-Žabovřesky",
+"Kapacita lůžek (přesná)": null,
+"Zdroj kapacity": "",
+"Kapacita lůžek – pásmo ČSÚ": "",
+"Počet pokojů – pásmo ČSÚ": "",
+"Kapacita pro součty (odhad)": null,
+"Telefon": "",
+"E-mail": "",
+"Web": "",
+"Zdroje": "OSM",
+"Další názvy": "",
+"Poznámka": ""
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.585114,
+49.210594
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 244,
+"Název": "GRID Hotel",
+"Druh zařízení": "hotel ****",
+"Adresa": "Ostrovačická 936/65, 64100 Brno",
+"Městská část": "Brno-Žebětín",
+"Kapacita lůžek (přesná)": null,
+"Zdroj kapacity": "",
+"Kapacita lůžek – pásmo ČSÚ": "101 až 200",
+"Počet pokojů – pásmo ČSÚ": "51 až 100",
+"Kapacita pro součty (odhad)": 150,
+"Telefon": "",
+"E-mail": "",
+"Web": "",
+"Zdroje": "ČSÚ HUZ, OSM",
+"Další názvy": "",
+"Poznámka": ""
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.447204,
+49.204439
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 245,
+"Název": "Pension Eliot",
+"Druh zařízení": "penzion",
+"Adresa": "Kohoutovická 177/117, 64100 Brno",
+"Městská část": "Brno-Žebětín",
+"Kapacita lůžek (přesná)": null,
+"Zdroj kapacity": "",
+"Kapacita lůžek – pásmo ČSÚ": "21 až 50",
+"Počet pokojů – pásmo ČSÚ": "11 až 25",
+"Kapacita pro součty (odhad)": 35,
+"Telefon": "",
+"E-mail": "",
+"Web": "",
+"Zdroje": "ČSÚ HUZ, OSM",
+"Další názvy": "",
+"Poznámka": ""
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.503285,
+49.210614
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 246,
+"Název": "Penzion Cihelna",
+"Druh zařízení": "penzion",
+"Adresa": "Klobouček 296/2, 64100 Brno",
+"Městská část": "Brno-Žebětín",
+"Kapacita lůžek (přesná)": null,
+"Zdroj kapacity": "",
+"Kapacita lůžek – pásmo ČSÚ": "20 a méně",
+"Počet pokojů – pásmo ČSÚ": "10 a méně",
+"Kapacita pro součty (odhad)": 12,
+"Telefon": "",
+"E-mail": "",
+"Web": "",
+"Zdroje": "ČSÚ HUZ",
+"Další názvy": "",
+"Poznámka": ""
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.484744,
+49.208973
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 247,
+"Název": "Žebětínský Dvůr",
+"Druh zařízení": "hotel ***",
+"Adresa": "Křivánkovo náměstí 641/33a, 64100 Brno",
+"Městská část": "Brno-Žebětín",
+"Kapacita lůžek (přesná)": null,
+"Zdroj kapacity": "",
+"Kapacita lůžek – pásmo ČSÚ": "101 až 200",
+"Počet pokojů – pásmo ČSÚ": "51 až 100",
+"Kapacita pro součty (odhad)": 150,
+"Telefon": "",
+"E-mail": "",
+"Web": "",
+"Zdroje": "ČSÚ HUZ",
+"Další názvy": "",
+"Poznámka": ""
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.487517,
+49.207549
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 248,
+"Název": "Albellus",
+"Druh zařízení": "hotel",
+"Adresa": "Rokycanova 4358/21, 61500 Brno",
+"Městská část": "Brno-Židenice",
+"Kapacita lůžek (přesná)": null,
+"Zdroj kapacity": "",
+"Kapacita lůžek – pásmo ČSÚ": "",
+"Počet pokojů – pásmo ČSÚ": "",
+"Kapacita pro součty (odhad)": null,
+"Telefon": "",
+"E-mail": "",
+"Web": "",
+"Zdroje": "OSM",
+"Další názvy": "",
+"Poznámka": ""
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.64216,
+49.199801
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 249,
+"Název": "Hotel Lazaretní Brno",
+"Druh zařízení": "ubytovna (dlouhodobé ubytování)",
+"Adresa": "Lazaretní 902/6, 61500 Brno",
+"Městská část": "Brno-Židenice",
+"Kapacita lůžek (přesná)": 32,
+"Zdroj kapacity": "Analýza ETHOS 2025",
+"Kapacita lůžek – pásmo ČSÚ": "101 až 200",
+"Počet pokojů – pásmo ČSÚ": "26 až 50",
+"Kapacita pro součty (odhad)": 150,
+"Telefon": "+420 608 595 634",
+"E-mail": "",
+"Web": "https://hotel-lazaretni.cz/",
+"Zdroje": "ČSÚ HUZ, Analýza ETHOS 2025, OSM",
+"Další názvy": "",
+"Poznámka": "pokojů (OSM): 30; rozpor: Analýza ETHOS 2025 uvádí 32 lůžek, ČSÚ pásmo 101 až 200 (pro součet použito pásmo ČSÚ)"
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.632926,
+49.202841
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 250,
+"Název": "Máma",
+"Druh zařízení": "hostel",
+"Adresa": "Gebauerova 588/6, 61500 Brno",
+"Městská část": "Brno-Židenice",
+"Kapacita lůžek (přesná)": null,
+"Zdroj kapacity": "",
+"Kapacita lůžek – pásmo ČSÚ": "",
+"Počet pokojů – pásmo ČSÚ": "",
+"Kapacita pro součty (odhad)": null,
+"Telefon": "",
+"E-mail": "",
+"Web": "",
+"Zdroje": "OSM",
+"Další názvy": "",
+"Poznámka": ""
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.637814,
+49.200735
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 251,
+"Název": "Noclehárna pro lidi bez domova (Diecézní charita Brno)",
+"Druh zařízení": "noclehárna (sociální služba)",
+"Adresa": "Táborská 684/190, 61500 Brno",
+"Městská část": "Brno-Židenice",
+"Kapacita lůžek (přesná)": 34,
+"Zdroj kapacity": "Analýza ETHOS 2025",
+"Kapacita lůžek – pásmo ČSÚ": "",
+"Počet pokojů – pásmo ČSÚ": "",
+"Kapacita pro součty (odhad)": 34,
+"Telefon": "",
+"E-mail": "",
+"Web": "",
+"Zdroje": "Analýza ETHOS 2025",
+"Další názvy": "",
+"Poznámka": ""
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.638686,
+49.193476
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 252,
+"Název": "PENZION LUCIE",
+"Druh zařízení": "ubytovna",
+"Adresa": "Šámalova 1537/60a, 61500 Brno",
+"Městská část": "Brno-Židenice",
+"Kapacita lůžek (přesná)": null,
+"Zdroj kapacity": "",
+"Kapacita lůžek – pásmo ČSÚ": "",
+"Počet pokojů – pásmo ČSÚ": "",
+"Kapacita pro součty (odhad)": null,
+"Telefon": "548 216 696",
+"E-mail": "",
+"Web": "www.ubytovani-lucie.cz",
+"Zdroje": "katalog zivefirmy.cz",
+"Další názvy": "",
+"Poznámka": ""
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.636526,
+49.196095
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 253,
+"Název": "Penzion Janka",
+"Druh zařízení": "penzion",
+"Adresa": "Vaníčkova 585/34, 61500 Brno",
+"Městská část": "Brno-Židenice",
+"Kapacita lůžek (přesná)": null,
+"Zdroj kapacity": "",
+"Kapacita lůžek – pásmo ČSÚ": "20 a méně",
+"Počet pokojů – pásmo ČSÚ": "10 a méně",
+"Kapacita pro součty (odhad)": 12,
+"Telefon": "",
+"E-mail": "",
+"Web": "",
+"Zdroje": "ČSÚ HUZ",
+"Další názvy": "",
+"Poznámka": ""
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.631183,
+49.197463
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 254,
+"Název": "Penzion Slunce",
+"Druh zařízení": "penzion",
+"Adresa": "Podpísečná 2988/6, 61500 Brno",
+"Městská část": "Brno-Židenice",
+"Kapacita lůžek (přesná)": null,
+"Zdroj kapacity": "",
+"Kapacita lůžek – pásmo ČSÚ": "20 a méně",
+"Počet pokojů – pásmo ČSÚ": "11 až 25",
+"Kapacita pro součty (odhad)": 12,
+"Telefon": "",
+"E-mail": "",
+"Web": "",
+"Zdroje": "ČSÚ HUZ",
+"Další názvy": "",
+"Poznámka": ""
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.646625,
+49.198225
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 255,
+"Název": "Penzion U Doležalů",
+"Druh zařízení": "penzion",
+"Adresa": "Buzkova 1904/44, 61500 Brno",
+"Městská část": "Brno-Židenice",
+"Kapacita lůžek (přesná)": null,
+"Zdroj kapacity": "",
+"Kapacita lůžek – pásmo ČSÚ": "",
+"Počet pokojů – pásmo ČSÚ": "",
+"Kapacita pro součty (odhad)": null,
+"Telefon": "",
+"E-mail": "",
+"Web": "",
+"Zdroje": "OSM",
+"Další názvy": "",
+"Poznámka": ""
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.641202,
+49.192147
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 256,
+"Název": "Penzion U Holubů",
+"Druh zařízení": "penzion",
+"Adresa": "Táborská 274/254, 61500 Brno",
+"Městská část": "Brno-Židenice",
+"Kapacita lůžek (přesná)": null,
+"Zdroj kapacity": "",
+"Kapacita lůžek – pásmo ČSÚ": "21 až 50",
+"Počet pokojů – pásmo ČSÚ": "10 a méně",
+"Kapacita pro součty (odhad)": 35,
+"Telefon": "",
+"E-mail": "",
+"Web": "",
+"Zdroje": "ČSÚ HUZ",
+"Další názvy": "",
+"Poznámka": ""
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.633258,
+49.192801
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 257,
+"Název": "Ubytovna Ekopon",
+"Druh zařízení": "ubytovna (dlouhodobé ubytování)",
+"Adresa": "Šámalova 4299/64, 61500 Brno",
+"Městská část": "Brno-Židenice",
+"Kapacita lůžek (přesná)": 60,
+"Zdroj kapacity": "Analýza ETHOS 2025",
+"Kapacita lůžek – pásmo ČSÚ": "",
+"Počet pokojů – pásmo ČSÚ": "",
+"Kapacita pro součty (odhad)": 60,
+"Telefon": "",
+"E-mail": "",
+"Web": "",
+"Zdroje": "Analýza ETHOS 2025",
+"Další názvy": "",
+"Poznámka": ""
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.633137,
+49.197635
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 258,
+"Název": "Ubytovna LUCIE",
+"Druh zařízení": "ubytovna (dlouhodobé ubytování)",
+"Adresa": "Filipínského 1517/61, 61500 Brno",
+"Městská část": "Brno-Židenice",
+"Kapacita lůžek (přesná)": 30,
+"Zdroj kapacity": "Analýza ETHOS 2025",
+"Kapacita lůžek – pásmo ČSÚ": "",
+"Počet pokojů – pásmo ČSÚ": "",
+"Kapacita pro součty (odhad)": 30,
+"Telefon": "",
+"E-mail": "",
+"Web": "",
+"Zdroje": "Analýza ETHOS 2025, OSM",
+"Další názvy": "",
+"Poznámka": ""
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.634033,
+49.196735
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 259,
+"Název": "Ubytovna Rokytova",
+"Druh zařízení": "ubytovna (dlouhodobé ubytování)",
+"Adresa": "Rokytova 3949/28, 61500 Brno",
+"Městská část": "Brno-Židenice",
+"Kapacita lůžek (přesná)": 25,
+"Zdroj kapacity": "Analýza ETHOS 2025",
+"Kapacita lůžek – pásmo ČSÚ": "",
+"Počet pokojů – pásmo ČSÚ": "",
+"Kapacita pro součty (odhad)": 25,
+"Telefon": "",
+"E-mail": "",
+"Web": "",
+"Zdroje": "Analýza ETHOS 2025",
+"Další názvy": "",
+"Poznámka": ""
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.647174,
+49.206324
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 260,
+"Název": "Ubytovna Táborská",
+"Druh zařízení": "ubytovna (dlouhodobé ubytování)",
+"Adresa": "Táborská 186/163, 61500 Brno",
+"Městská část": "Brno-Židenice",
+"Kapacita lůžek (přesná)": 7,
+"Zdroj kapacity": "Analýza ETHOS 2025",
+"Kapacita lůžek – pásmo ČSÚ": "",
+"Počet pokojů – pásmo ČSÚ": "",
+"Kapacita pro součty (odhad)": 7,
+"Telefon": "",
+"E-mail": "",
+"Web": "",
+"Zdroje": "Analýza ETHOS 2025",
+"Další názvy": "",
+"Poznámka": ""
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.63879,
+49.193313
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 261,
+"Název": "Ubytovna při TJ Sokol Brno – Židenice",
+"Druh zařízení": "ubytovna (dlouhodobé ubytování)",
+"Adresa": "Gajdošova 1300/22, 61500 Brno",
+"Městská část": "Brno-Židenice",
+"Kapacita lůžek (přesná)": 8,
+"Zdroj kapacity": "Analýza ETHOS 2025",
+"Kapacita lůžek – pásmo ČSÚ": "",
+"Počet pokojů – pásmo ČSÚ": "",
+"Kapacita pro součty (odhad)": 8,
+"Telefon": "",
+"E-mail": "",
+"Web": "",
+"Zdroje": "Analýza ETHOS 2025",
+"Další názvy": "",
+"Poznámka": ""
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.643716,
+49.200916
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 262,
+"Název": "Ubytování Šámalova",
+"Druh zařízení": "ubytovna (dlouhodobé ubytování)",
+"Adresa": "Šámalova 1130/62, 61500 Brno",
+"Městská část": "Brno-Židenice",
+"Kapacita lůžek (přesná)": 20,
+"Zdroj kapacity": "Analýza ETHOS 2025",
+"Kapacita lůžek – pásmo ČSÚ": "",
+"Počet pokojů – pásmo ČSÚ": "",
+"Kapacita pro součty (odhad)": 20,
+"Telefon": "",
+"E-mail": "",
+"Web": "",
+"Zdroje": "Analýza ETHOS 2025, OSM",
+"Další názvy": "Ubytování Šámalka",
+"Poznámka": ""
+},
+"geometry": {
+"type": "Point",
+"coordinates": [
+16.633514,
+49.196942
+]
+}
+},
+{
+"type": "Feature",
+"properties": {
+"ID": 263,
+"Název": "KOPR UBYTOVACÍ SLUŽBY",
+"Druh zařízení": "ubytovna",
+"Adresa": "Sokolova 23/51, Brno",
+"Městská část": "neověřeno (adresu se nepodařilo dohledat)",
+"Kapacita lůžek (přesná)": null,
+"Zdroj kapacity": "",
+"Kapacita lůžek – pásmo ČSÚ": "",
+"Počet pokojů – pásmo ČSÚ": "",
+"Kapacita pro součty (odhad)": null,
+"Telefon": "731 056 856",
+"E-mail": "",
+"Web": "www.brno-ubytovani.wz.cz",
+"Zdroje": "katalog zivefirmy.cz",
+"Další názvy": "",
+"Poznámka": ""
+},
+"geometry": null
+}
+]
+}
