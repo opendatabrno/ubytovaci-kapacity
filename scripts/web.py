@@ -12,6 +12,7 @@ PAGES = 'https://opendatabrno.github.io/ubytovaci-kapacity/'
 df = pd.read_pickle(os.path.join(ROOT, 'cache', 'df.pkl'))
 meta = json.load(open(os.path.join(DATA, 'meta.json'), encoding='utf-8'))
 ku = json.load(open(os.path.join(DATA, 'zdroje', 'katastralni_uzemi.geojson'), encoding='utf-8'))['features']
+mcf = json.load(open(os.path.join(DATA, 'zdroje', 'hranice_mc.geojson'), encoding='utf-8'))['features']
 
 CATS = ['Vysokoškolské koleje', 'Hotely a motely', 'Ubytovny', 'Penziony', 'Apartmány, hostely, ostatní',
         'Domovy mládeže a internáty', 'Noclehárny']
@@ -35,26 +36,37 @@ def fmt(n):
     return f'{int(round(n)):,}'.replace(',', ' ')
 
 
-# ---------------- mapa: ku.json + pts.json
+# ---------------- mapa: ku.json + mc.json + pts.json
 os.makedirs(SITE, exist_ok=True)
 shp = [(shape(f['geometry']), f['properties']['nazev']) for f in ku]
+mshp = [(shape(f['geometry']), f['properties']['nazev']) for f in mcf]
 pts = []; agg = {n: [0, 0] for _, n in shp}
 for _, r in df.iterrows():
     lat, lon = r['Zeměpisná šířka'], r['Zeměpisná délka']
     if pd.isna(lat): continue
     k = next((n for g, n in shp if g.contains(Point(lon, lat))), '')
+    mc_ = next((n for g, n in mshp if g.contains(Point(lon, lat))), '')
     odh = nz(r['Kapacita pro součty (odhad)']); ex = nz(r['Kapacita lůžek (přesná)'])
     if k: agg[k][0] += 1; agg[k][1] += odh or 0
     pts.append({'n': r['Název'], 'd': r['Druh zařízení'], 'c': cat(r['Druh zařízení']), 'a': r['Adresa'],
                 'x': int(ex) if ex != '' else None, 'r': r['Kapacita lůžek – pásmo ČSÚ'] or '',
                 'o': int(odh) if odh != '' else None, 't': r['Telefon'], 'e': r['E-mail'], 'w': r['Web'],
-                'z': r['Zdroje'], 'la': round(lat, 5), 'lo': round(lon, 5)})
+                'z': r['Zdroje'], 'la': round(lat, 5), 'lo': round(lon, 5), 'k': k, 'm': mc_})
 
 
 def rnd(c):
     return [rnd(x) for x in c] if isinstance(c[0], (list, tuple)) else [round(c[0], 5), round(c[1], 5)]
 
 
+def polys(shapes):
+    out = []
+    for g, n in shapes:
+        gj = mapping(g.simplify(0.00015, preserve_topology=True))
+        out.append({'type': 'Feature', 'properties': {'n': n}, 'geometry': {'type': gj['type'], 'coordinates': rnd(gj['coordinates'])}})
+    return {'type': 'FeatureCollection', 'features': out}
+
+
+json.dump(polys(mshp), open(os.path.join(SITE, 'mc.json'), 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
 feats = []
 for g, n in shp:
     gj = mapping(g.simplify(0.00015, preserve_topology=True))
